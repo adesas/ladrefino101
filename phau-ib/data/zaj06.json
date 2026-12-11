@@ -1,0 +1,984 @@
+{
+ "slug": "zaj06",
+ "title_hm": "Zaj 6: Tub Ntsuag Ntaj Hnab Tawv Plis",
+ "title_en": "Orphan Boy of the Wildcat-Skin Sword Sheath",
+ "author": "Yaj Mas",
+ "names_literal": true,
+ "names": {
+  "Tub Ntsuag": "Orphan Boy",
+  "Ntaj Hnab Tawv Plis": "Wildcat-Skin Sword Sheath",
+  "Yawm Saub": "Grandfather Creator",
+  "Xeev Laus": "Awakened Elder (?)",
+  "Nkauj Ntxawm": "Youngest Maiden",
+  "Ntxawm": "Youngest",
+  "Xob": "Thunder",
+  "Huab Tais Nyav": "Smiling King (?)",
+  "Nyav teb": "Smiling Land (?)",
+  "Plis": "Wildcat"
+ },
+ "segments": [
+  {
+   "page": "book_086.png",
+   "rotate": true,
+   "silent": true,
+   "duration": 5.0
+  },
+  {
+   "page": "book_088.png",
+   "hm": [
+    "Puag thaum ov, ib tug Hmoob nws muaj peb tug tub.",
+    "Leej txiv niaj hnub coj nws peb tug tub mus xyuas teb.",
+    "Tiam sis yog leej txiv coj nws peb tug tub mus xyuas nws lub qua ntxa xwb, tab sis leej txiv tias yog mus xyuas teb.",
+    "Ces leej txiv mus xyuas tau ib lub qua ntxa zoo lawm lauj!",
+    "Nws rov los txog tsev, nws txawm hais rau nws peb tug tub tias:"
+   ],
+   "en": [
+    "Long ago, there was a Hmong man who had three sons.",
+    "Every day, the father took his three sons out to inspect the fields.",
+    "In truth, the father was taking his three sons to look for his own burial site, though he told them they were inspecting the fields.",
+    "At last, the father found a truly auspicious gravesite!",
+    "When he returned home, he spoke to his three sons:"
+   ]
+  },
+  {
+   "page": "book_088.png",
+   "hm": [
+    "\"Kuv hais rau nej peb tug tub os! Yog tias hnub twg kuv tuag no,",
+    "nej peb tug tub mus yuav ib tug twm dawb, ib tug twm ntsuab los tua pam kuv ua txiv os mog.",
+    "Tiam sis nej tsis txhob kwv kuv nawd!",
+    "Nej yuav muab kuv los kauv rau hauv daim tawv twm dawb, nej muab xaws rau.",
+    "Nej peb tug kwv tij tuaj tom taub hau cab xwb.",
+    "Mas nej cab kuv mus taug txoj kev uas kuv coj nej, peb mus xyuas teb ntawd.",
+    "Nej cab kuv mus mus. Yog thaum twg lub taub hau twm ntawd tu rau qhov twg, ces nej li muab kuv faus rau qhov ntawd nawd!\""
+   ],
+   "en": [
+    "\"Listen to me, my three sons! Whenever the day comes that I die,",
+    "you three sons must buy a white water buffalo and a dark water buffalo to slaughter for my funeral as your father.",
+    "However, you must not carry me on your shoulders!",
+    "You shall wrap me inside the white buffalo's hide and sew it tightly shut.",
+    "Then you three brothers are simply to take hold of the head end and drag me along.",
+    "Drag me along the very trail where I led you three when we went to inspect the fields.",
+    "Keep dragging me onward. Wherever that buffalo head tears loose, you shall bury me in that exact spot!\""
+   ]
+  },
+  {
+   "page": "book_088.png",
+   "hm": [
+    "Lawv txiv nyuam qhuav hais tas li ntawd xwb.",
+    "Ua ciav, hnub tsis ntev hmo tsis ntau, leej txiv txawm tuag lawm tiag lauj!",
+    "Peb tug tub quaj quaj nyiav nyiav tas.",
+    "Lawv txawm mus muas tau ib tug twm dawb, ib tug twm ntsuab, raws li leej txiv tau hais.",
+    "Lawv muab tus twm dawb los tua laws daim tawv tseg, hos muab tus twm ntsuab tua laws daim tawv faib rau zej zog.",
+    "Muab ob tug twm ntawd tua pam leej txiv tas. Ces yuav txog hnub coj leej txiv mus faus.",
+    "Peb tug tub txawm coj leej txiv lub cev los kauv rau hauv daim tawv twm dawb, muab xaws zoo zoo tas.",
+    "Peb tug tub txawm cab cab leej txiv mus taug txoj kev uas thaud nws coj lawv mus xyuas teb ntag.",
+    "Cab cab mus ib niag tav su lawm, daim tawv twm pheej tsis txawj tu li.",
+    "Tus tij laug hlob txawm hais rau ob tug kwv tias:"
+   ],
+   "en": [
+    "Their father had scarcely finished saying this.",
+    "Before many days or nights had passed, their father truly died!",
+    "The three sons wept and mourned bitterly.",
+    "Then they went and bought a white water buffalo and a dark water buffalo, just as their father had instructed.",
+    "They slaughtered the white buffalo and flayed its hide to keep, while they slaughtered the dark buffalo, skinned it, and divided it among the villagers.",
+    "After slaughtering both buffaloes for their father's funeral, the day came to take him out for burial.",
+    "The three sons wrapped their father's body inside the white buffalo hide and sewed it securely shut.",
+    "Then the three sons dragged their father along the very path where he had led them to inspect the fields.",
+    "They dragged him on and on until well past midday, yet the buffalo hide refused to tear.",
+    "The eldest brother then said to his two younger brothers:"
+   ]
+  },
+  {
+   "page": "book_088.png",
+   "hm": [
+    "\"Aub! Kwv nrab thiab kwv ntxawg lauj. Hnyav ua luaj. Txog tav no lawm tsis tu li.",
+    "Ces peb muab faus rau qhov no lauv! Yog neb tsis faus ces neb cab neb mus. Kuv yuav rov qab.\"",
+    "Tus tij laug hlob txawm khiav los lawm lauj!",
+    "Tus kwv thiab tij laug nrab nkawd ho cab. Mus mus hnub twb qaij nrus lawm."
+   ],
+   "en": [
+    "\"Oh! Middle brother and youngest brother! This is so heavy, and by this hour it still hasn't torn.",
+    "Let's just bury him right here! If you two won't bury him, then drag him yourselves. I'm going back.\"",
+    "And with that, the eldest brother bolted back home!",
+    "So the youngest brother and the middle brother kept dragging. They dragged on and on until the sun was slanting low in the afternoon."
+   ]
+  },
+  {
+   "page": "book_089.png",
+   "hm": [
+    "Daim tawv xij tsis txawj tu li thiab. Tus kwv nrab txawm hais rau tus kwv ntxawg tias:",
+    "\"Kwv ntxawg! Tav nov tij laug los nws khiav nws lawm thiab. Tshuav wb xwb. Niag yuav tsaus ntuj.",
+    "Ces wb muab txiv faus rau ntawm no laub! Yog koj tsis faus ces koj cab koj mus xwb.\"",
+    "Ces tus tub ntxawg quaj quaj nws hais tias:",
+    "\"Aub! Ua cas neb ob tug tij laug, neb yuav tsis mloog txiv lus ua luaj!",
+    "Txiv twb hais tias thaum twg lub taub hau twm tu peb mam li faus. Tsis tau tu, neb khiav lawm, los kuv mam cab.\""
+   ],
+   "en": [
+    "Still the hide would not tear. The middle brother then said to the youngest brother:",
+    "\"Youngest brother! By now our eldest brother has run off too, leaving only the two of us, and night is about to fall.",
+    "Let's bury Father right here! If you won't bury him, then you can drag him on by yourself.\"",
+    "Then the youngest son wept and wept and said:",
+    "\"Oh! Why do you two elder brothers refuse so stubbornly to obey Father's words?",
+    "Father clearly said we should only bury him when the buffalo head tears loose. Since it hasn't torn, even if you both run away, I will drag him myself.\""
+   ]
+  },
+  {
+   "page": "book_089.png",
+   "hm": [
+    "Tus kwv ntxawg txawm quaj quaj. Nws maj mam cab nws ib leeg lawm xwb lauj.",
+    "Nws cab cab mus me ntsis, daim niag tawv twm txawm tu nrho lawm tiag.",
+    "Nws cia li khawb tsuag tsuag ib lub qhov, nws muab nws txiv faus rau ntawd."
+   ],
+   "en": [
+    "Weeping bitterly, the youngest brother slowly dragged his father along all by himself.",
+    "He had dragged him only a little way farther when the thick buffalo hide tore completely loose.",
+    "Right away, he quickly dug a grave and buried his father in that very spot."
+   ]
+  },
+  {
+   "page": "book_089.png",
+   "hm": [
+    "Ces txawm faus tau leej txiv rau qhov chaw zoo looj mem. Nws txawm muaj txuj muaj ci loj ntag los laiv.",
+    "Tus kwv los nyob nyob tau ib ntus. Cas Xeev Laus niag ntxhais Nkauj Ntxawm mob kav hlaub heev heev li.",
+    "Xeev Laus hu tas neeg ntiaj teb tuaj kho los tsis zoo li.",
+    "Ces muaj ib hnub, Yawm Saub txawm los ua npau suav rau Ntxawm tias:",
+    "\"Ntxawd! Koj mas ntuj yeej tiam ntawv los kom koj tau yuav peb tug tub ntsuag uas nyob pem roob ped ib tug.",
+    "Mas koj kom koj txiv mus hu lawv tuaj. Tus twg kho tau koj ces koj yuav tus ntawd nawd.\""
+   ],
+   "en": [
+    "Thus he buried his father in a place of supreme geomantic fortune, and he gained great spiritual power.",
+    "The youngest brother lived on for a while. Meanwhile, Awakened Elder's daughter Youngest Maiden fell gravely ill with a terrible affliction in her lower leg.",
+    "Awakened Elder summoned healers from all over the world to treat her, yet none could cure her.",
+    "Then one day, Grandfather Creator appeared to Youngest in a dream and said:",
+    "\"Youngest! Heaven has truly decreed in the book of fate that you shall marry one of the three orphan brothers living up on that mountain.",
+    "So tell your father to go summon them here. Whichever one can cure you, you shall marry him.\""
+   ]
+  },
+  {
+   "page": "book_089.png",
+   "hm": [
+    "Ces tus ntxhais thiaj li hais rau nws txiv tias:",
+    "\"Txiv! Kuv ua npau suav hais tias nyob pem roob ped muaj peb tug tub ntsuag.",
+    "Mas koj mus hu lawv tuaj kho kuv. Peb tug ntawd muaj ib tug yuav kho tau kuv no laiv!\"",
+    "Ces Xeev Laus txawm tuaj hu tau peb tug tub ntsuag mus txog. Ob tug hlob kho tas, kuj tsis zoo.",
+    "Tus tub ntxawg ho los kho, nws hais rau Xeev Laus tias:",
+    "\"Sais! Kuv kho koj ntxhais Ntxawm zoo, dab tsi los kuv tsis yuav. Kuv thov yuav koj lub zuag ntsis plaub hau nawd.\"",
+    "Xeev Laus teb tias: \"Awd! Tub, tsuav yog koj kho tau kuv ntxhais zoo, mas koj yuav los muab xwb los mas.\"",
+    "Ces tub ntsuag muab kiag txwm kub twm dawb uas tua rau nws txiv, coj los peb yom saum ntuj, peb yom nruab teb."
+   ],
+   "en": [
+    "So the daughter told her father:",
+    "\"Father! I dreamed that up on that mountain live three orphan brothers.",
+    "Go summon them to come treat me. One of those three will surely be able to cure me!\"",
+    "Awakened Elder went and brought the three orphan brothers to his home. The two elder brothers tried to heal her, but it did no good.",
+    "Then the youngest son stepped forward to heal her, and he said to Awakened Elder:",
+    "\"Listen! If I cure your daughter Youngest, I ask for nothing else. I only ask for your hair comb.\"",
+    "Awakened Elder replied: \"Yes, my boy! As long as you can cure my daughter, whatever you want I will gladly give you.\"",
+    "Then Orphan Boy took the pair of horns from the white buffalo slaughtered for his father, and waved them three times toward the sky and three times toward the earth."
+   ]
+  },
+  {
+   "page": "book_090.png",
+   "hm": [
+    "Coj los yaug kiag dej ntxuav Xeev Laus ntxhais Nkauj Ntxawm lub plab hlaub.",
+    "Ces Xeev Laus Ntxhais Nkauj Ntxawm cia li zoo hlo lawm, ua taus hauj lwm ncig tag dhau rau txuas lawm ntag.",
+    "Tus kwv ntxawg txawm hais tias: \"Txiv Xeev Laus! Nyiam no, kuv kho koj ntxhais zoo lawm.",
+    "Ces kuv yuav yuav koj lub zuag hais plaub hau xwb.\"",
+    "Yawg Xeev Laus txawm teb tub ntsuag tias:",
+    "\"Tsis tau laus! Kuv lub zuag ntsis plaub hau mas kuv yuav cia yug ncauj yug lo rov tom qab hos.",
+    "Kuv muab rau koj lawm, kuv yuav muab dab tsi coj los yug ncauj nab, kuv ho yuav tsis muab rau koj, nyuag Hmoob ntawm kos laud!\""
+   ],
+   "en": [
+    "He rinsed them in water and washed the calf of Awakened Elder's daughter Youngest Maiden's leg.",
+    "Instantly, Awakened Elder's daughter Youngest Maiden was completely healed, able to move about and do her chores from the front room right through to the back room!",
+    "The youngest brother then said: \"Father Awakened Elder! Now I have cured your daughter.",
+    "So I will simply take your hair comb.\"",
+    "Grandfather Awakened Elder replied to Orphan Boy:",
+    "\"No way! My hair comb is what I am keeping to feed and sustain me in my old age.",
+    "If I gave it to you, what would I have left to feed myself with? I certainly won't give it to a worthless little Hmong like you!\""
+   ]
+  },
+  {
+   "page": "book_090.png",
+   "hm": [
+    "Ces kwv Ntxawg rov loo los txog ntua tsev.",
+    "Nws nqa loo nws tus kub twm mus pov rau nraum qab khav, txuas zis laws rau.",
+    "Mas tam sim ntawd Xeev Laus ntxhais nkauj Ntxawm rov mob plab hlaub ceev ceev rov tuaj yuav tuag li xwb lauj.",
+    "Xeev Laus tub hlob saib zoj. Ua ciav yuav tsis tsum, nws muam Ntxawm mob heev dhau hwv lawm tiag, ntshai yuav tuag xwb.",
+    "Tub hlob txawm hais rau nws txiv tias:",
+    "\"Txiv! Koj tsis txhob hais li zaud lawm. Tus me Hmoob ntawd yuav yuav koj lub zuag. Cas koj ho yuav tsi muab rau?",
+    "Cia li muab xwb las mas! Kawg nyiam no kuv muam Ntxawm yuav tuag. Saib, koj yuav hais li cas?\""
+   ],
+   "en": [
+    "So the youngest brother turned straight around and went back home.",
+    "He carried his buffalo horn out behind the raised porch, tossed it down, and urinated all over it.",
+    "At that very instant, Awakened Elder's daughter Youngest Maiden's leg affliction flared up violently again, bringing her to the brink of death!",
+    "Awakened Elder's eldest son looked on. Seeing that it would not stop and that his sister Youngest was critically ill and likely to die,",
+    "the eldest son spoke to his father:",
+    "\"Father! Don't talk the way you did before. That little Hmong man only wanted your comb—why wouldn't you give it to him?",
+    "Just give it to him! Now my sister Youngest is on the verge of death. Well, what do you have to say now?\""
+   ]
+  },
+  {
+   "page": "book_090.png",
+   "hm": [
+    "Xeev Laus thiaj teb nws tus tub tias:",
+    "\"Aub! Yog li. Mas koj ua tub hlob, koj cia li rov mus thov nws kom nws cia li rov tuaj kho kom zoo.",
+    "Mas kuv yeej yuav muab rau nws xwb xwb no nawd.\"",
+    "Xeev Laus tub hlob khiav rov tuaj txog ntua. Nws hais tias:",
+    "\"Aub! Leej npawg lauj! Nyiam no, kuv muam Ntxawm mas nws rov mob plab hlaub heev heev tuaj. Kawg yuav tuag xwb li.",
+    "Ces kuv txiv hais tias kom kuv tuaj thov koj tso. Koj rov pab mus kho.",
+    "Koj kho zaum no zoo thiab, koj xav yuav qhov twg, los kuv txiv yuav muab rau koj!\""
+   ],
+   "en": [
+    "Awakened Elder then answered his son:",
+    "\"Oh! If that's how it is, then as my eldest son, hurry back and beg him to come heal her completely.",
+    "Tell him I will truly give it to him without fail.\"",
+    "Awakened Elder's eldest son ran straight back to them and said:",
+    "\"Oh, my good friend! Right now, my sister Youngest's leg has flared up terribly again—she is sure to die.",
+    "So my father told me to come beg you to help heal her once more.",
+    "If you cure her again this time, whatever you want, my father will give it to you!\""
+   ]
+  },
+  {
+   "page": "book_090.png",
+   "hm": [
+    "Kwv Ntxawg txawm teb tias: \"Aub! Ntshai kuv tsis txawj lawm xwb. Kuv muaj ib nyuag yam thiab ntag.",
+    "Kuv twb kho tas lawm, koj txiv niag dag kuv xwb las. Mas zaum no kuv tsis txawj kho lawm nev. Tsam kuv kho los yuav tsis zoo pov.\"",
+    "Xeev Laus tub hlob nim thov thov tias: \"Aub! Zaud, mas yog kuv txiv hais xwb. Mas zaum no yog kuv hais nrog koj ntag."
+   ],
+   "en": [
+    "The youngest brother replied: \"Oh, I'm afraid I can't do it anymore. I only had one little remedy.",
+    "I already cured her once, and your father flat-out cheated me! So this time I don't know how to cure her anymore—even if I tried, it probably wouldn't work.\"",
+    "Awakened Elder's eldest son pleaded earnestly: \"Oh! Earlier, that was only my father speaking. This time, it is I myself giving you my word."
+   ]
+  },
+  {
+   "page": "book_091.png",
+   "hm": [
+    "Thov koj mus kho. Zaum no zoo, kuv txiv tseem tsis muab rau koj thiab no, ces kuv mam li muab.",
+    "Kuv no, pom xeeb yog ib tug tub hlob, yuav los nres lub cuab lub yig ntag. Kuv yeej muab tau rau koj xwb xwb li ntag nawd.",
+    "Thov koj me Hmoob! Cia li mus pab kho kuv muam Ntxawm xwb li.\"",
+    "Ces kwv Ntxawg thiaj li rov loo mus muab txwm kub twm coj los, raus tsuag tsuag tau ib nyuag ntim dej, nqa loo mus nram Xeev Laus tsev.",
+    "Coj mus ntxuav tsuag tsuag muam Ntxawm txhais kav hlaub tas nrho xwb, mas Ntxawm nim khiav luag haws him rau tom ub tom no lawm ntag lauj."
+   ],
+   "en": [
+    "Please come heal her. If she recovers this time and my father still won't give it to you, then I will give it to you myself.",
+    "As the eldest son, I am the one who will uphold our household and family. I can truly promise to give it to you without fail!",
+    "I beg you, little Hmong! Please just come help cure my sister Youngest!\"",
+    "So the youngest brother turned back, fetched the pair of buffalo horns, quickly dipped them into a small bowl of water, and carried it down to Awakened Elder's house.",
+    "The moment he hastily washed Youngest's lower leg with it, Youngest jumped up and ran about here and there, laughing and beaming with joy!"
+   ]
+  },
+  {
+   "page": "book_091.png",
+   "hm": [
+    "Ces zaum ntawd Xeev Laus ua tsis tau tes lawm lauj! Xeev Laus txawm muab nws lub zuag hais plaub hau rau tub ntsuag laud!",
+    "Lub zuag ntawd mas yog nws Ntxawm ntag!",
+    "Xeev Laus muab lub zuag rau lawv peb kwv tij, nws hais rau lawv tias:",
+    "\"Aub! Zaum no kuv muab lub zuag no rau nej. Mas koj yog tus tub ntxawg.",
+    "Koj tau coj koj txiv mus faus tau zoo looj mem mas koj txuj ci hlob. Koj nqa xwb.",
+    "Koj tsis txhob muab rau koj ob tug tij laug nqa nawd! Nyob ntsis, nkawd txuj ci tsis hlob, tsam Xob ho tuaj txeeb lawm nawd.\""
+   ],
+   "en": [
+    "This time Awakened Elder had no way out! So Awakened Elder handed over his hair comb to Orphan Boy!",
+    "Now that comb was, in fact, his daughter Youngest herself!",
+    "As Awakened Elder gave the comb to the three brothers, he warned them:",
+    "\"Oh! Now I am giving this comb to you. You are the youngest son.",
+    "Because you buried your father in a place of great geomantic fortune, your spiritual power is great. You alone must carry it.",
+    "Do not let your two elder brothers carry it! Beware, their spiritual power is not strong, lest Thunder come and snatch it away!\""
+   ]
+  },
+  {
+   "page": "book_091.png",
+   "hm": [
+    "Ces Xeev Laus txawm muab lub zuag rau lawv peb tug kwv tij. Lawv nqa los txog tom kev.",
+    "Tij laug hlob thiab tij laug nrab nkawd txawm hais tias:",
+    "\"Aub yauj! Xeev Laus lam hais li ntawd xwb uas. Yog tias koj ua kwv, koj twb nqa tau.",
+    "Ces wb ua tij los wb ham tsis yuav nqa taus ib yam thiab las mas? Muab los rau wb saib saib.",
+    "Xeev Laus lub niag zuag nim ho yuav zoo npaum li cas diam es ho yuav tsis pub rau wb nqa?\"",
+    "Tus me kwv ntxawg txawm teb hais tias:",
+    "\"Aub! Tsis tau nawd! Xeev Laus twb yeej hais tias kom tsis txhob pub rau neb nqa, nyob ntsis Xob ho tuaj txeeb.",
+    "Kuv mas kuv coj peb txiv mus faus tau zoo looj mem, kuv muaj txuj ci, luag thiaj tuaj txeeb tsis tau no laiv.\""
+   ],
+   "en": [
+    "So Awakened Elder gave the comb to the three brothers, and they set off along the road.",
+    "Along the way, the eldest brother and the middle brother said:",
+    "\"Oh, nonsense! Awakened Elder was just making that up. If you, the younger brother, can carry it,",
+    "then surely we elder brothers can carry it just the same! Hand it over so we can take a look.",
+    "Just how wonderful could Awakened Elder's comb possibly be that we aren't even allowed to hold it?\"",
+    "The little youngest brother answered:",
+    "\"Oh, no, you can't! Awakened Elder strictly warned me not to let either of you hold it, lest Thunder come and snatch it away.",
+    "I buried our father in an auspicious geomantic grave, so I have spiritual power and no one can take it from me!\""
+   ]
+  },
+  {
+   "page": "book_091.png",
+   "hm": [
+    "Ob tug tij laug hlob cia li nchua ntia los saib lawm lauj.",
+    "Ob tug tij laug nyuam qhuav txais nkaus tau los saib zoj xwb.",
+    "Ces Xob cia li quaj tib nthw nrov nrov tim qab ntug tuaj, ua rau lawv peb tug kwv tij ntawd cia li ploj ntais lawm lauj."
+   ],
+   "en": [
+    "Even so, the two elder brothers simply snatched it away to look at it.",
+    "No sooner had the two elder brothers grabbed hold of it to examine it,",
+    "than Thunder boomed with a deafening clap from the far horizon, sweeping all three brothers cleanly out of sight!"
+   ]
+  },
+  {
+   "page": "book_092.png",
+   "hm": [
+    "Tus tij laug hlob, ces nws tsis muaj txuj ci, nws cia li tuag kiag lawm.",
+    "Tus tij laug nrab, ces nws coj nws txiv mus yuav luag txog chaw faus, nws ho muaj txuj ci ho loj zog, nws txawm ho tsis tuag.",
+    "Tiam sis Xob ho muab nws nqa mus pov rau puag tim qab ntug lawm, mus nrog Huab Tais Nyav nyob lawm lauj.",
+    "Hos tus kwv Ntxawg ces nws coj nws txiv mus faus tau zoo looj mem, nws txawm tsis tuag.",
+    "Nws txia ntshis mus ua ib tug nyuag Plis zaum caws vos nram ntug dej."
+   ],
+   "en": [
+    "As for the eldest brother, he had no spiritual power, so he died on the spot.",
+    "As for the middle brother, because he had dragged his father nearly to the burial place, he had somewhat greater spiritual power and did not die.",
+    "However, Thunder carried him off and cast him far away to the edge of the sky, where he went to live with the Smiling King.",
+    "And as for the youngest brother, because he had buried his father in the auspicious geomantic grave, he did not die either.",
+    "Instead, he transformed completely into a scruffy little Wildcat sitting all hunched up down by the riverbank."
+   ]
+  },
+  {
+   "page": "book_092.png",
+   "hm": [
+    "Leej txiv mas tuag lawm tiag. Tiam sis mas nws mus tau zoo looj mem, ces nws txawm xav zoj hais tias:",
+    "\"Aub! Zaum no Xob txeeb kuv peb tug tub poj niam lawm lauj.\"",
+    "Leej txiv ua zoj Xeev Laus siab kom nws tso nws cov ntxhais nrhiav txiv yuav, kom ib tug mus yuav kuv tus tub Ntxawg.",
+    "Xeev Laus los txog tsev, nws txawm hais rau cov ntxhais tias:",
+    "\"Nej peb tug ntxhais no! Kuv yuav tsuam peb lub phuaj rau nej. Mas nej caij raws dej nce toj mus.",
+    "Nej mus pom Nab los nej yuav ua nej tus txiv. Pom Qav pom Plis los yuav. Pom Tsov pom Dais los yuav.",
+    "Mas yus xub pom tus twg, yus yuav tus ntawd los ua yus tus txiv nawv! Nyob ntawm yus txoj hmoov raug tus twg. Mas yus yuav tus ntawd nawv.\""
+   ],
+   "en": [
+    "Now the father was truly dead, yet because he rested in an auspicious geomantic grave, his spirit perceived what had happened and thought:",
+    "\"Oh! Now Thunder has snatched away my three sons' bride!\"",
+    "So the father's spirit moved Awakened Elder's heart to send his daughters out to find husbands, so that one of them would marry his youngest son.",
+    "When Awakened Elder returned home, he said to his daughters:",
+    "\"My three daughters! I am going to lash together three rafts for you, and you shall ride them upstream along the river.",
+    "If you come across a Snake, take him as your husband. If you see a Frog or a Wildcat, take him. If you see a Tiger or a Bear, take him.",
+    "Whichever one you see first, you must take him as your husband! It all depends on whom your destiny decrees. Whomever fate brings you, you must marry him!\""
+   ]
+  },
+  {
+   "page": "book_092.png",
+   "hm": [
+    "Ces Xeev Laus peb tug ntxhais ib leeg lub phuaj nquam swb sis taug dej tuaj laud.",
+    "Tus ntxhais hlob tuaj ua ntej. Tuaj txog ntawd txawm pom niag Plis zaum ntawm ntug dej.",
+    "Niag Plis txawm thab tus ntxhais hlob tias:",
+    "\"Ab! Koj mus dab tsi os, leej muam hlob? Yog koj tsis xyeej no, lam yuav kuv nyuag Plis no los ua koj tus txiv los pov?\"",
+    "Xeev Laus ntxhais hlob txawm cem tias:",
+    "\"Awb yawj! Koj nyuag Plis zoo li kod xwb, es kuv lam mus yuav yuav nad?",
+    "Kuv pom xeeb tuaj mus xaiv txiv diam. Mas kuv yuav yuav tus zoo nraug cuag nraug suav tiag hos.",
+    "Kuv yuav maj lawm pem zos suav tam sim no mus xaiv txiv.\""
+   ],
+   "en": [
+    "So Awakened Elder's three daughters each paddled their own raft steadily upstream along the river.",
+    "The eldest daughter came first. Reaching that bend, she spotted Wildcat sitting by the water's edge.",
+    "Wildcat called out to the eldest daughter:",
+    "\"Hey! Where are you going, eldest sister? If you aren't too picky, why not just take poor little Wildcat here to be your husband?\"",
+    "Awakened Elder's eldest daughter scolded him fiercely:",
+    "\"Ugh, my goodness! A scruffy little Wildcat like you—and you think I'd ever marry you?",
+    "I came all this way to choose a husband! I am going to marry a man as handsome as a real Chinese gentleman.",
+    "I'm hurrying straight up to the Chinese village right now to choose my husband!\""
+   ]
+  },
+  {
+   "page": "book_092.png",
+   "hm": [
+    "Ntxhais hlob txawm lawm dub muag txig.",
+    "Nyob nyob me ntsis ntxhais nrab ho tuaj txog ntawd. Plis txawm tsis cia li, nws ho thab ntxhais nrab hais tias:",
+    "\"Ab, leej muam nrab! Yog koj tsis xyeej no, lam yuav kuv nyuag Plis no los ua koj tus txiv maj yuad.\""
+   ],
+   "en": [
+    "And the eldest daughter stormed off with a dark, furious scowl.",
+    "A little while later, the middle daughter arrived at the same spot. Wildcat did not let her pass quietly, but called out to her as well:",
+    "\"Hey, middle sister! If you aren't too picky, please just take poor little Wildcat here to be your husband!\""
+   ]
+  },
+  {
+   "page": "book_093.png",
+   "hm": [
+    "Xeev Laus ntxhais nrab txawm cem tias:",
+    "\"Aub yaud! Kuv nim yuav yuav koj nyuag zoo li koj hwv nav?",
+    "Kuv muaj kuv hluas zoo, zoo npaum nraug Zaj hos! Es yuav kom kuv yuav koj nyuag Plis ko nab?\"",
+    "Ntxhais nrab lias ua ntsej muag dub txig tuaj lawm thiab."
+   ],
+   "en": [
+    "Awakened Elder's middle daughter scolded him sharply:",
+    "\"Oh, please! Would I ever marry a wretched creature like you?",
+    "I have a fine young man of my own, handsome as a Dragon youth! And you expect me to marry a scruffy Wildcat like you?\"",
+    "With a dark, angry scowl on her face, the middle daughter went on her way too."
+   ]
+  },
+  {
+   "page": "book_093.png",
+   "hm": [
+    "Ces ib ntsis Xeev Laus ntxhais Ntxawm tuaj txog lauj!",
+    "Ntxhais Ntxawm txawm nug tias: \"Leej nus! Koj tuaj nyob dab tsi ntawm ko nab?\"",
+    "Niag Plis txawm teb tias: \"Aub! Kuv tuaj nyob ntawm no tos saib puas yuav muaj cov ntxhais tuaj mus xaiv txiv.",
+    "Es tuaj ncaj no, ces nws puas lam yuav kuv no nad, leej muad! Yog koj tsis xyeej no, lam yuav kuv nyuag Plis no los ua koj tus txiv luv?\""
+   ],
+   "en": [
+    "Then before long, Awakened Elder's daughter Youngest came along!",
+    "Youngest asked gently: \"Elder brother! What brings you sitting right here?\"",
+    "Wildcat answered her: \"Oh! I am sitting here waiting to see if any maidens come by looking to choose a husband,",
+    "wondering if one passing right this way might be willing to take me, dear sister! If you don't disdain me, would you just take poor little Wildcat here to be your husband?\""
+   ]
+  },
+  {
+   "page": "book_093.png",
+   "hm": [
+    "Ntxawm xav xav. Ab, thaum yus yuav tuaj, yus txiv twb hais kom tuaj ntsib dab tsi los yuav dab tsi, ntawm yus txoj hmoov raug no.",
+    "Ab, lam yuav niag Plis no lauv!",
+    "Xeev Laus ntxhais Nkauj Ntxawm txawm cia li tsaws niag Plis rau hauv nws lub phuaj, ces txawm nquam niag Plis ntawd rov los tsev.",
+    "Hos ntawm tus ntxhais hlob, nws mus yuav tau ib tug txiv zoo zoo npaum nraug suav lawm tiag.",
+    "Ua ciav tus ntxhais nrab nws kuj tau ib tug zoo nraug npaum nraug Nab lawm thiab lauj!",
+    "Cas Ntxawm mas tau ib tug nyuag Plis zaum caws vos ntawm nws nraub qaum xwb."
+   ],
+   "en": [
+    "Youngest thought it over carefully. Before she set out, her father had clearly told them that whatever creature they met, they must marry it, according to their fate.",
+    "Well then, she would simply take Wildcat!",
+    "So Awakened Elder's daughter Youngest Maiden lifted Wildcat right onto her raft and paddled Wildcat back home.",
+    "Meanwhile, the eldest daughter went and married a husband truly as handsome as a Chinese youth.",
+    "And the middle daughter likewise got a husband as handsome as a Snake youth!",
+    "Only Youngest came back with a scruffy little Wildcat sitting all hunched up behind her back."
+   ]
+  },
+  {
+   "page": "book_093.png",
+   "hm": [
+    "Cov ntxhais los txog nram qab tsev, Xeev Laus ntsia.",
+    "Mas tus ntxhais hlob tau ib tug hluas zoo zoo, caj so nciav xwb ntag coj los ua txiv lawm.",
+    "Tus ntxhais nrab mas tau ib tug hluas mas zoo zoo npaum nraug Zaj, caj so nciav luaj ko taus, muag luaj nkhob, ntsej luaj ntxuam tiag lauj.",
+    "Cas Ntxawm mas tau ib tug nyuag txiv Plis zaum ntawm Ntxawm nraub qaum xwb.",
+    "Los txog, ces Xeev Laus txawm cem hnya vog rau Ntxawm hais tias:",
+    "\"Aub yauj! Ntxawm lauj, koj lub neej ces tas li kod lauj!",
+    "Kuv kom koj mus yuav txiv no, cas koj yuav tsis mus yuav luag tej neeg zoo li ntxhais hlob thiab ntxhais nrab nkawd tej?",
+    "Cas koj yuav yuav ib tug niag txiv Plis txaij nkaus li hluav taws hlawv li kod? Koj mas yuav tas koj lub neej li kod lov!\""
+   ],
+   "en": [
+    "When the daughters arrived down below the house, Awakened Elder looked out at them.",
+    "The eldest daughter had brought home a very handsome, strapping young man as her husband.",
+    "The middle daughter had brought home a young man as grand as a Dragon youth, with a broad neck thick as an axe handle, eyes wide as cups, and ears big as winnowing fans!",
+    "Yet Youngest only had a scruffy little Wildcat husband hunched behind her back.",
+    "As soon as she arrived, Awakened Elder scowled fiercely and berated Youngest:",
+    "\"Oh, heavens! Youngest, your whole life is ruined like this!",
+    "When I sent you to find a husband, why didn't you marry a fine man like your eldest sister and middle sister did?",
+    "How could you marry a scruffy Wildcat husband all streaked and mottled as if scorched by fire? Your life is completely ruined!\""
+   ]
+  },
+  {
+   "page": "book_093.png",
+   "hm": [
+    "Ntxawm xav xav. Nws thiaj li teb nws txiv hais tias:",
+    "\"Txiv! Koj ua txiv, koj twb hais tias kom mus ntsib tus dab tsi ces yuav tus ntawd los ua yus tus txiv no."
+   ],
+   "en": [
+    "Youngest thought for a moment, and then answered her father:",
+    "\"Father! You yourself told us that whichever creature we met first, we must take that one as our husband."
+   ]
+  },
+  {
+   "page": "book_094.png",
+   "hm": [
+    "Yus txoj hmoov raug tus ntawd ces yuav xwb. Ces kuv mus mus. Na has, kuv txawm ntsib tug niag Plis xwb.",
+    "Koj ua txiv los koj tsis txhob lam thuam thiab.",
+    "Nyaj tej zaud luag txiv nraug suav hlub taus luag. Kuv txiv Plis kuj yuav hlub taus kuv thiab los pauj?",
+    "Yog kuv txoj hmoov raug kuv txiv Plis lawm, ces kuv lam yuav.\""
+   ],
+   "en": [
+    "Whomever our destiny falls upon, we must simply marry him. So I went on and on, and as it happened, I met Wildcat.",
+    "As our father, you shouldn't just scorn him like that.",
+    "Perhaps their Chinese-like husbands will cherish them, and maybe my Wildcat husband will cherish me too, won't he?",
+    "Since my destiny fell upon my Wildcat husband, I gladly accept him.\""
+   ]
+  },
+  {
+   "page": "book_094.png",
+   "hm": [
+    "Ces Xeev Laus txawm coj nws peb tug vauv los nrog nws nyob ua ib tse lauj.",
+    "Xeev Laus txawm saib tsis tshua taus nws ntxhais Ntxawm thiab nws vauv Plis nkawd.",
+    "Muaj ib hnub Xeev Laus txawm hais rau nws ntxhais Ntxawm tias:",
+    "\"Aub! Me Ntxawm lauj! Kuv xav nyob ib lub tsev cuaj ceg ruv.",
+    "Mas kuv yuav kom kuv peb tug vauv mus ua leeg lub tsev rau kuv nyob. Saib leej twg lub thiaj yuav ua tau zoo nkauj dua.\""
+   ],
+   "en": [
+    "So Awakened Elder brought his three sons-in-law to live together under his roof.",
+    "Yet Awakened Elder looked down upon his daughter Youngest and his Son-in-Law Wildcat.",
+    "One day, Awakened Elder said to his daughter Youngest:",
+    "\"Oh, little Youngest! I want to live in a grand house with nine roof ridges.",
+    "So I am going to have my three sons-in-law each build a house for me to live in, to see whose house turns out the finest.\""
+   ]
+  },
+  {
+   "page": "book_094.png",
+   "hm": [
+    "Xeev Laus hais li ntawd tas, vauv hlob thiab vauv nrab nkawd mas nim khav khav kes tes kes taw dhia tej niag plhaw tias:",
+    "\"Tam tseeb! Wb mas ua tau xwb las mas! Wb pom xeeb txawj thiab muaj tsim npaum no diam, tsis txhawj kiag li ntag.\"",
+    "Hos vauv Plis ces nws xyu ib nyuag suab hais tias:",
+    "\"Aub yauj! Kuv yuav laj tis mus kwv taus ntoo los ua ib lub tsev cuaj ceg ruv rau koj nyob lauj, txiv aw.\""
+   ],
+   "en": [
+    "As soon as Awakened Elder said this, the eldest son-in-law and middle son-in-law boasted loudly, flexing their arms and legs and leaping into the air:",
+    "\"Naturally! Of course we can build it! As skilled and capable as we are, there's nothing to worry about at all!\"",
+    "As for Son-in-Law Wildcat, he let out a soft little sigh and said:",
+    "\"Oh dear! How could I ever manage to haul heavy timber to build a nine-ridge house for you to live in, Father?\""
+   ]
+  },
+  {
+   "page": "book_094.png",
+   "hm": [
+    "Lawv nyuam qhuav sib tham hais li ntawd tas, peb tug vauv tawm dua nraum zoov lawm. Xeev Laus txawm cem hais tias:",
+    "\"Nyuag vauv Plis txaij kub hnyab nyob li ntawd, txhob hais tias yuav mus txiav ntoo.",
+    "Nyob ntsis ntshai tsam ntoo tseem yuav muab nws tais tuag, nws twb tseem tsis paub thiab auj!",
+    "Txhob hais tias yuav mus kwv xyoob, tsam duav dam daws. Kuv tsuas lam hais kom nws txhob tu siab xwb.",
+    "Qhov yuav tau tsev los nyob tiag, mas yog kuv vauv hlob thiab vauv nrab nkawd thiaj yuav ua tau xwb las mas.\""
+   ],
+   "en": [
+    "No sooner had they finished talking than the three sons-in-law stepped outside, and Awakened Elder scoffed:",
+    "\"That scrawny, mottled little Son-in-Law Wildcat—don't even talk about him felling trees!",
+    "I'm afraid a falling tree would crush him to death before he even knew what hit him!",
+    "Don't even talk about him carrying bamboo, lest his back snap right in two! I only included him so he wouldn't feel hurt.",
+    "If I'm actually going to get a house to live in, only my eldest son-in-law and middle son-in-law will be able to build it!\""
+   ]
+  },
+  {
+   "page": "book_094.png",
+   "hm": [
+    "Ces tag kis kaj ntug, vauv hlob thiab vauv nrab nkawd mas nim rau rau siab mus txiav xyoob txiav ntoo los ua tsev ib hnub tsaus ntuj ntais.",
+    "Ib leeg lias ua tau ib lub nyuag cuaj ceg ruv tiag los mas. Tiam sis niag ncej xyoob qeeg xwb. Hos vov niag nplooj tsawb.",
+    "Ob nyuag vauv los txog tsev, nkawd txawm los hais rau Xeev Laus hais tias:",
+    "\"Txiv! Koj yuav nyob tsev cuaj ceg ruv no. Hnub no, wb kuj lias leeg ua tau lub lawm thiab."
+   ],
+   "en": [
+    "The next morning at daybreak, the eldest and middle sons-in-law worked furiously, cutting bamboo and timber to build all day until pitch dark.",
+    "Indeed, each of them threw together a little nine-ridge shack—yet the posts were nothing but flimsy reed-pipe bamboo, and the roof was thatched with banana leaves!",
+    "When the two sons-in-law returned home, they announced to Awakened Elder:",
+    "\"Father! You wanted to live in a nine-ridge house, and today each of us has built one for you."
+   ]
+  },
+  {
+   "page": "book_095.png",
+   "hm": [
+    "Es ib me ntsis tsaus ntuj no, ces niam neb mus pw zov nawd.\"",
+    "Ib me ntsis noj hmo tas nrho ov, Xeev Laus thiab niam Xeev Laus nkawd ob leeg txawm mus pw hauv zov tsev lawm thiab tiag lauj.",
+    "Ces ib me tsam nkawd ob niam txiv tsaug tsaug zog lawm. Tas zej zog nyuj nees los muab lub niag tsev cov nplooj tsawb lauj los noj.",
+    "Ib chim ces yawm txiv tsim los. Ciav niag tsev khoob ntshuv, pom ntuj hnub qub dawb vog.",
+    "Yawm txiv mas nim qw ceev ceev tias:",
+    "\"Aub! Vauv hlob thiab vauv nrab lauj! Cas neb ua tsev rau kuv nyob,",
+    "es ib ntsis kuv tsim los no, niag teb nqha taw, ntuj daj hlaw xwb os, ob tug vauv e.\""
+   ],
+   "en": [
+    "So in a little while when night falls, you and Mother should go sleep inside to guard it.\"",
+    "Shortly after finishing supper, Awakened Elder and Awakened Elder's wife did indeed go sleep inside to watch over the house.",
+    "Before long, the husband and wife fell fast asleep. Then all the village's cattle and horses came and pulled down the house's banana leaves to eat them!",
+    "A little later, the father-in-law woke up—and behold, the whole house was stripped bare, with the open sky and stars shining white above!",
+    "The father-in-law shouted out in alarm:",
+    "\"Oh! Eldest son-in-law and middle son-in-law! What sort of house did you build for me,",
+    "that when I wake up, the ground is bare beneath my feet and the open sky blazes right overhead, my two sons-in-law?\""
+   ]
+  },
+  {
+   "page": "book_095.png",
+   "hm": [
+    "Vauv hlob thiab vauv nrab nkawd txawm hais tias:",
+    "\"Txiv lauj! Lub tsev no, mas koj pw, yuav tsum kom niam zov hod. Niam pw lawm, koj ua txiv koj yuav tsum zov.",
+    "Nyem no niam neb ob leeg pw huv si lawm, ces nyuj nees kuj los lauj nplooj mus noj tas.",
+    "Ces pem teb kawg yuav nqha taw, pem ntuj kuj kawg yuav daj hlaw xwb las as.\""
+   ],
+   "en": [
+    "The eldest and middle sons-in-law replied:",
+    "\"Oh, Father! In this house, when you sleep, Mother must stay awake to keep watch; and when Mother sleeps, you must stay awake to keep watch!",
+    "Just now you and Mother both fell sound asleep, so the cattle and horses came and stripped all the leaves off to eat.",
+    "Naturally the ground is bare and the sky is wide open overhead!\""
+   ]
+  },
+  {
+   "page": "book_095.png",
+   "hm": [
+    "Hos vauv Plis ces nws xav xav hauv nws nruab siab, nws txawm xav tau tias:",
+    "\"Ab! Yawm txiv yuav kom peb peb tug vauv no ua tsev rau yawm txiv nyob.",
+    "Nkawd ob tug vauv hlob twb ua tas lawm. Tshuav kuv los kuv mam ua saib.\"",
+    "Ces tag kis tom qab ov, qaib qua ob tsig xwb, vauv Plis tawm plaws nraum zoov, hle hlo ntaj hnab tawv plis pov tseg.",
+    "Ces vauv Plis peb npuag teg peb ntaug taw rau tim qab ntug.",
+    "Ua ciav, nrov qev puag tim qab ntug tuaj, txawb nkaus rau nram ntug dej tib lub tsev puab pob zeb xwb lauj!",
+    "Lub tsev ci ntsa iab cuaj ceg ruv tiag las."
+   ],
+   "en": [
+    "Meanwhile, Son-in-Law Wildcat thought deeply to himself and decided:",
+    "\"Well! Father-in-law asked all three of us sons-in-law to build a house for him.",
+    "The two elder sons-in-law have already built theirs. Only I remain, so let me try building mine.\"",
+    "So the next morning, just at the second crow of the rooster, Son-in-Law Wildcat slipped outside, stripped off his wildcat-skin sword sheath, and tossed it aside.",
+    "Then Son-in-Law Wildcat clapped his hands three times and stamped his feet three times toward the horizon.",
+    "Suddenly, a thunderous roar rolled in from the far horizon, and a magnificent house built of solid stone landed right down by the riverbank!",
+    "The house gleamed brilliantly, a true nine-ridge mansion!"
+   ]
+  },
+  {
+   "page": "book_095.png",
+   "hm": [
+    "Ces ib ntsis pom kev, vauv Plis txawm los hais rau Xeev Laus hais tias:",
+    "\"Txiv lauj! Koj ua txiv, koj yuav kom ua tsev no. Ces kuv ua tau ib lub tsev los txawb rau nram hav dej nrad.",
+    "Kuv tseem tsis tau tu txoj qia hlua. Cia koj ua txiv, koj sim mus xyuas saib.",
+    "Koj yuav nyiam coj los txawb rau qhov twg, ces kuv li mus nqa los txawb rau qhov ntawd.\"",
+    "Ces yawm txiv txawm hais lus saib tsis tshua taus vauv Plis rau niam Xeev Laus tias:",
+    "\"Koj niad, ua tshais tsuag tsuag rau kuv noj tso."
+   ],
+   "en": [
+    "A little later at daylight, Son-in-Law Wildcat came and told Awakened Elder:",
+    "\"Father! You asked us to build a house, so I have built one and set it down in the river valley below.",
+    "I haven't even untied the binding ropes yet. Please go down and inspect it first.",
+    "Wherever you'd like to have it placed, I will lift it up and set it right on that spot.\"",
+    "Still looking down on Son-in-Law Wildcat, the father-in-law spoke scornfully to Awakened Elder's wife:",
+    "\"Wife, hurry and cook breakfast for me to eat first."
+   ]
+  },
+  {
+   "page": "book_096.png",
+   "hm": [
+    "Koj mus daws tus txiv ntxhw loj tshaj nram nkuaj los rau kuv caij mus xyuas nyuag vauv Plis lub tsev, uas nws ua rau kuv nyob saib!\"",
+    "Ces niam Xeev Laus ua tshais tsuag tsuag rau Xeev Laus noj tas.",
+    "Nws mus daws tsuag tsuag tus txiv ntxhw loj tshaj nram nkuaj los rau Xeev Laus caij mus xyuas vauv Plis lub tsev ntag.",
+    "Cav, caij caij ntxhw mus tawm plaws nram qab tw roob xwb, niag ntxhw pom lub tsev uas vauv Plis ua, mas ci ntsa iab xwb lauj!",
+    "Ntxhw ceeb nkaus, ces ntxhw khiav ob peb niag plhaw, ua nwg Xeev Laus poob tsis yeej ntxhw.",
+    "Xeev Laus mas niam khiav khiav los txog tsev. Xeev Laus hais tias:"
+   ],
+   "en": [
+    "Then go untie our biggest bull elephant from the pen so I can ride down and see that pathetic little house Son-in-Law Wildcat built for me!\"",
+    "So Awakened Elder's wife quickly cooked breakfast for Awakened Elder to eat.",
+    "Then she hurried to untie the biggest bull elephant from the pen for Awakened Elder to ride down to inspect Son-in-Law Wildcat's house.",
+    "Yet no sooner had he ridden the elephant out past the foot of the mountain ridge than the great elephant beheld the house Son-in-Law Wildcat had built, blazing and glittering with light!",
+    "The elephant bolted in terror, taking several huge leaps that threw Awakened Elder clean off its back!",
+    "Awakened Elder ran all the way back home in a panic and cried out:"
+   ]
+  },
+  {
+   "page": "book_096.png",
+   "hm": [
+    "\"Aub! Koj niam lauj! Tsis tsum ntag, tsis tsum ntag. Xyov yog leej twg tseem tuaj ua tau ib lub tsev rau nrad.",
+    "Ntshai luag yuav nqus rog tuaj ntaus kuv, es txeeb kuv tus Huab Tais xwb. Tsis tau kuv mas khiav ntag nawv.\"",
+    "Xeev Laus mas tso sas ntws khiav lawm lauj. Nws mam li kom poj niam me nyuam sau nra lawv qab.",
+    "Vauv Plis thiaj li los hais rau Ntxawm tias:",
+    "\"Ntxawd! Koj cia li sai sai mus caum koj txiv nws khiav lawm laiv.",
+    "Tshuav koj niam lawv xwb. Lawv twb yuav sau nra yuav mus thiab. Yog koj tsis mus caum mas lawv khiav ntag hos.\""
+   ],
+   "en": [
+    "\"Oh, Wife! We are done for, we are done for! Who knows who has come and built a palace down there!",
+    "Surely they are bringing an army to attack me and seize my kingship! I can't stay—I am fleeing right now!\"",
+    "Awakened Elder took to his heels and fled pell-mell, shouting for his wife and children to pack up their belongings and follow behind.",
+    "Son-in-Law Wildcat then came and told Youngest:",
+    "\"Youngest! Hurry and run after your father—he has fled!",
+    "Only your mother and the rest are still here, and they are already packing their bundles to leave too. If you don't chase after him, they will really flee!\""
+   ]
+  },
+  {
+   "page": "book_096.png",
+   "hm": [
+    "Ntxawm thiaj li khiav khiav mus caum tau. Ntxawm hais tias:",
+    "\"Txiv es! Koj tsis txhob khiav! Tsis txhob ntshai! Tsis yog leej twg yuav tuaj txeeb koj tus Huab Tais.",
+    "Yog koj kom koj vauv Plis ua ib lub tsev rau koj nyob no, es yog koj vauv Plis los ua rau koj nyob xwb. Es koj tseem yuav khiav thiab.",
+    "Lub tsev ntawd, mas yog lub uas koj vauv Plis yuav cia rau koj nyob ntag. Es koj txawm siv tso tes khiav lawm thiab.\""
+   ],
+   "en": [
+    "So Youngest ran and ran until she caught up with him, and she said:",
+    "\"Father! Don't run away! Don't be afraid! Nobody is coming to seize your kingship!",
+    "You told your Son-in-Law Wildcat to build a house for you, and it was simply your Son-in-Law Wildcat who built it for you—and yet here you are running away!",
+    "That house is the very one your Son-in-Law Wildcat made for you to live in, and you dropped everything and bolted!\""
+   ]
+  },
+  {
+   "page": "book_096.png",
+   "hm": [
+    "Xeev Laus thiaj rov qab los txog tsev, nws hais tias:",
+    "\"Aub! Yog hais tias vauv Plis nws muaj txuj ci hlob npaum li no lawm, mas cia tag kis tso,",
+    "kuv yuav kom nej peb tug vauv no mus nrhiav ntses los rau kuv noj saib.",
+    "Kuv mas yuav noj cov ntses loj loj xwb. Cov me me mas kuv tsis noj li nawd.",
+    "Nej yuav tsum mus nrhiav taug dej nce toj xwb nej thiaj yuav nrhiav tau ntses los rau kuv noj.",
+    "Yog nej leej twg nrhiav tau tus loj tshaj, tus ntawd thiaj yuav ua tau kuv tus Huab Tais.\""
+   ],
+   "en": [
+    "So Awakened Elder returned home and announced:",
+    "\"Oh! If Son-in-Law Wildcat really has such great spiritual power, then tomorrow,",
+    "I will send all three of you sons-in-law out to catch fish for me to eat.",
+    "I will only eat huge fish—I won't touch any small ones!",
+    "You must go search upstream along the river to find fish for me.",
+    "Whichever one of you catches the biggest fish, that one shall succeed to my kingship!\""
+   ]
+  },
+  {
+   "page": "book_097.png",
+   "hm": [
+    "Ces tag kis mas ob tug vauv hlob nim leeg lub vas.",
+    "Hos vauv Plis ces maj mam nkag mus txog nram qab tsev taug, nws mus hle hlo nws Ntaj Hnab tawv Plis tseg.",
+    "Vauv Plis ntag rau tim ub ntag rau tim no, ua nws dej nqhuab loo lauj.",
+    "Nws khaws tsuag tsuag tau tej niag tus ntses luaj nkaus cov niag maum npua qhuav xwb lauj!",
+    "Tab sis ob niag vauv hlob ho tsis paub vauv Plis lawm nws muab nws ntaj hnab tawv Plis hle tas. Ces nkawd tsis paub yawg lawm.",
+    "Nkawd mus ntaus ntaus ntses ib tag kis los nkawd tau ib co niag ntses me me quav xwb lauj.",
+    "Nkawd los pom vauv Plis cov mas tej niag tus luaj nkaus maum npua qhuav xwb. Nkawd txawm nug hais tias:"
+   ],
+   "en": [
+    "The next morning, the two elder sons-in-law each grabbed a fishing net.",
+    "As for Son-in-Law Wildcat, he crept quietly down behind the house along the path, slipped off his Wildcat-Skin Sword Sheath, and set it aside.",
+    "Son-in-Law Wildcat dammed the stream on this side and dammed it on that side, making the water run completely dry!",
+    "He quickly gathered up giant fish every bit as huge as full-grown barren sows!",
+    "Now the two elder sons-in-law did not recognize Son-in-Law Wildcat because he had taken off his Wildcat-Skin Sword Sheath, so they had no idea who he was.",
+    "They had cast their nets all morning long and caught only a handful of tiny worthless minnows.",
+    "Coming upon Son-in-Law Wildcat's catch, with every fish as massive as a full-grown sow, they asked him:"
+   ]
+  },
+  {
+   "page": "book_097.png",
+   "hm": [
+    "\"Aub! Npawg, koj cov ntses ntawd kod, koj puas muag naj?\"",
+    "Vauv Plis teb hais tias: \"Aub! Yog neb yuav los muag thiab tiag, ob tug npawg.\"",
+    "Ob tug vauv hlob hais tias: \"Ua li koj muag no koj yuav yuav dab tsi os, npawg?\"",
+    "Vauv Plis teb tias: \"Aub! Yog kuv muag mas kuv yuav yuav ntaj hnab tawv Plis ib lub pob ntseg thiab ib lub qhov muag xwb.\""
+   ],
+   "en": [
+    "\"Hey, friend! Are you willing to sell those fish of yours?\"",
+    "Son-in-Law Wildcat replied: \"Why, if you two want to buy them, I'll gladly sell them, my two friends!\"",
+    "The two elder sons-in-law asked: \"Well, if you'll sell them, what do you want in return, friend?\"",
+    "Son-in-Law Wildcat answered: \"Oh! If I sell them, all I want for the Wildcat-Skin Sword Sheath is one ear and one eye.\""
+   ]
+  },
+  {
+   "page": "book_097.png",
+   "hm": [
+    "Ob tug vauv hlob txawm sib tham sib tham, niag vauv nrab txawm hais rau niag vauv hlob hais tias:",
+    "\"Ab! Yog li no ces koj yog vauv hlob, cia kaus koj ib lub qhov muag.",
+    "Kuv yog vauv yau, ces cia hlais kuv ib lub pob ntseg es wb coj mus pauv tsuav tau ntses loj los rau wb txiv noj.",
+    "Ces nws yeej yuav qhuas wb thiab nws yeej yuav tso nws tus Huab Tais rau wb ua. Koj puas kam ua li ntawd?\"",
+    "Niag vauv hlob txawm teb tias: \"Aub! Yuav ua li los ua li tiag.\"",
+    "Ces vauv hlob txawm kaus nws ib sab qhov muag, vauv yau txawm hlais nws ib sab pob ntseg, coj los pauv ntses."
+   ],
+   "en": [
+    "The two elder sons-in-law talked it over intently, and the middle son-in-law said to the eldest son-in-law:",
+    "\"Look! Since you are the elder son-in-law, let's gouge out one of your eyes.",
+    "I am the younger of us two, so let's slice off one of my ears and trade them, just so we can bring big fish back for our father to eat.",
+    "Then he will surely praise us and hand over his kingship to us! Do you agree to do that?\"",
+    "The eldest son-in-law answered: \"Oh, if that's what it takes, let's truly do it!\"",
+    "So the eldest son-in-law gouged out one of his eyes, and the younger of the two sliced off one of his ears, and they traded them for the fish."
+   ]
+  },
+  {
+   "page": "book_097.png",
+   "hm": [
+    "Ces vauv Plis thiaj li muab tus ntses loj tshaj plaws rau vauv hlob thiab vauv nrab nkawd. Ces nkawd muab kwv los txog.",
+    "Xeev Laus nim qhuas qhuas tias: \"Aub! Kuv tus vauv hlob thiab tus vauv nrab no mas thiaj tau hauj lwm os.",
+    "Nyob li vauv Plis ces lam mus kom tas kev tas cai xwb lauj!",
+    "Ntshai yuav nrhiav tsis tau ib tug los ua tshuaj. Sim cia ib ntsis nws los saib maj.\""
+   ],
+   "en": [
+    "Son-in-Law Wildcat then gave the very biggest fish to the eldest and middle sons-in-law, and they hoisted it onto their shoulders and carried it home.",
+    "Awakened Elder praised them lavishly: \"Oh! My eldest son-in-law and middle son-in-law are the ones who truly get things done!",
+    "As for Son-in-Law Wildcat, he only went along just for show!",
+    "I bet he won't even catch a single fish big enough to make medicine. Just wait and see when he gets back!\""
+   ]
+  },
+  {
+   "page": "book_098.png",
+   "hm": [
+    "Cas ib ntsis vauv Plis los txog ntua, nws lias sis nqa ob tug nyuag luaj nkaus thav npua los thiab.",
+    "Coj los txog mas Xeev Laus nim qhuas qhuas tias:",
+    "\"Nev! Koj saib maj, koj niad! Vauv Plis cov yeej tsis luaj vauv hlob thiab vauv nrab nkawd cov thiab los pov.\"",
+    "Vauv Plis txawm teb nws yawm txiv hais tias:",
+    "\"Yog kawg los mas. Tiam sis cov loj loj ntawd mas yog kuv muag rau nkawd, kom nkawd nqa los rau koj ua txiv, kom koj qhuas nkawd ntag no.\""
+   ],
+   "en": [
+    "A short while later, Son-in-Law Wildcat arrived, carrying two smaller fish about the size of young pigs.",
+    "As soon as he brought them in, Awakened Elder gloated:",
+    "\"See! Look here, Wife! Son-in-Law Wildcat's fish aren't nearly as big as the eldest and middle sons-in-law's, are they!\"",
+    "Son-in-Law Wildcat then replied to his father-in-law:",
+    "\"That's certainly true. However, those huge ones were the ones I sold to them, so they could carry them back to you and earn your praise.\""
+   ]
+  },
+  {
+   "page": "book_098.png",
+   "hm": [
+    "Xeev Laus saib zoj. Cas vauv Plis muaj ntsis thuam Xeev Laus. Xeev Laus txawm teb tias:",
+    "\"Ua li, koj muag no, koj tau nkawd dab tsi?\"",
+    "Vauv Plis thiaj li teb hais tias: \"Kuv muag rau nkawd, mas kuv yuav pob ntseg thiab yuav qhov muag xwb. Kuv tsis yuav dab tsi li.\"",
+    "Xeev Laus thiaj hais tias: \"Aub! Yog li no. Sim mus hu kuv vauv nrab thiab vauv hlob nkawd los rau kuv saib saib?\"",
+    "Thiaj li mus hu tau vauv nrab thiab vauv hlob nkawd los txog.",
+    "Cas, vauv hlob tsis muaj ib lub qhov muag lawm tiag. Hos vauv nrab kuj tsis muaj ib lub pob ntseg lawm thiab tiag lauj."
+   ],
+   "en": [
+    "Awakened Elder looked sharply at him, sensing that Son-in-Law Wildcat was mocking him a bit, and asked:",
+    "\"Well then, if you sold them, what did you get from them?\"",
+    "Son-in-Law Wildcat answered: \"When I sold them to those two, I only took an ear and an eye. I took nothing else at all.\"",
+    "Awakened Elder said: \"Oh! Is that so? Go call my middle son-in-law and eldest son-in-law here so I can see for myself!\"",
+    "So they went and summoned the middle and eldest sons-in-law.",
+    "And sure enough, the eldest son-in-law was missing one eye, while the middle son-in-law was indeed missing one ear!"
+   ]
+  },
+  {
+   "page": "book_098.png",
+   "hm": [
+    "Xeev Laus mas nim cem cem tias: \"Aub! Koj niam lauj! Koj ob nyuag vauv no, ces txuj tsis luaj li vauv Plis lauj!",
+    "Vauv Plis tseem ntxias tau muab pob ntseg hlais thiab muab qhov muag kaus tas lawm.",
+    "Vauv Plis no, nws siab tsis zoo. Nws txawm ntxias tau kuv ob tug vauv no ua li ntawd lawm los tsis ntshai.\"",
+    "Ces yawm txiv txawm tsis tshua hlub vauv Plis lawm lauj."
+   ],
+   "en": [
+    "Awakened Elder raged and scolded: \"Oh, Wife! These two poor sons-in-law of yours are no match at all for Son-in-Law Wildcat's cleverness!",
+    "Son-in-Law Wildcat even tricked them into slicing off an ear and gouging out an eye!",
+    "This Son-in-Law Wildcat has a wicked heart—he didn't even fear tricking my two sons-in-law into doing such a thing!\"",
+    "From then on, the father-in-law had little love left for Son-in-Law Wildcat."
+   ]
+  },
+  {
+   "page": "book_098.png",
+   "hm": [
+    "Vauv Plis txawm hais rau nws txiv hais tias:",
+    "\"Aub! Txiv lauj, nyiam no kuv ua tau ib lub tsev rau koj nyob lawm. Tag kis tso, kuv yuav mus ua ib lub rau kuv nyob.\"",
+    "Ces tag kis kaj ntug txoog ov, vauv Plis thiaj li tawm plaws mus nraum zoov.",
+    "Nws hle hlo ntaj hnab tawv plis tseg, nws peb npuag teg rau tim qab ntug.",
+    "Cas cia li nrov qev puag tim qab ntug tuaj txawb nkaus pem roob ntag lauj. Tib lub tsev mas cuaj ceg ruv zoo zoo nkauj li lauj.",
+    "Ces vauv Plis txawm los nyob rau pem roob. Vauv Plis hais rau nws poj niam tias:",
+    "\"Ntxawd! Lub qhov rooj tag ua tsis tau tiav zoo, es koj tsis txhob qhib nawd."
+   ],
+   "en": [
+    "Son-in-Law Wildcat then said to his father-in-law:",
+    "\"Oh, Father, now I have built a house for you to live in. Tomorrow, I am going to build one for myself to live in.\"",
+    "So the next morning at early dawn, Son-in-Law Wildcat slipped outside.",
+    "He stripped off his wildcat-skin sword sheath, set it aside, and clapped his hands three times toward the horizon.",
+    "Suddenly, a thunderous roar rolled in from the far horizon, and a palace landed right up on the mountain—a single magnificent mansion with nine roof ridges!",
+    "So Son-in-Law Wildcat moved up onto the mountain to live, and he warned his wife:",
+    "\"Youngest! The main front door is not yet properly finished, so you must not open it."
+   ]
+  },
+  {
+   "page": "book_099.png",
+   "hm": [
+    "Cia kom puv ib tsug kaum peb hnub tso mam li qhib. Lub tsev tseem tshiab tshiab mas txhob rawm qhib?\"",
+    "Ces muaj ib tag kis, Ntxawm sawv los ua tshais. Vauv Plis tseem tsis tau sawv.",
+    "Ntxawm cia li mus qhib plho lub qhov rooj tag lawm lauj. Ces nrov mus txog ntua Huab Tais Nyav teb.",
+    "Huab Tais Nyav txawm tso tau ob tug tshiab tuaj xyuas.",
+    "Ob tug tshiab tuaj tshuaj tau ib hlis thiaj los txog rau ntawm vauv Plis lub tsev. Ob tug tshiab thiaj sib tham tias:",
+    "\"Ab! Tus sim zeej dab tsi es yuav ua tau ib lub tsev zoo nkauj ua luaj no?",
+    "Ntshai yuav yog lub tsev no ntag, thiaj yuav nrov txog peb Huab Tais Nyav teb.\""
+   ],
+   "en": [
+    "Wait until a full cycle of thirteen days has passed before opening it. The house is still brand new, so don't rush to open it, alright?\"",
+    "Yet one morning, Youngest got up to cook breakfast while Son-in-Law Wildcat was still asleep.",
+    "Youngest went right over and flung open the front door—and its boom echoed all the way to the Smiling King's land!",
+    "The Smiling King immediately dispatched two retainers to investigate.",
+    "The two retainers searched for a full month before finally reaching Son-in-Law Wildcat's house, and they conferred with one another:",
+    "\"My! What sort of extraordinary mortal could build a house as magnificent as this?",
+    "Surely this must be the very house whose sound resounded all the way to our Smiling King's land!\""
+   ]
+  },
+  {
+   "page": "book_099.png",
+   "hm": [
+    "Ob tug tshiab thiaj li los ncig loo lub tsev ib lwm xwb. Ob tug tshiab hais tias: \"Aub! Lub tsev no zoo nkauj hwv lawm tiag.\"",
+    "Ob tug tshiab thiaj li rov loo mus txog rau Huab Tais Nyav. Ob tug tshiab hais tias:",
+    "\"Aub! Txiv Huab Tais, xyov yog tus sim zeej qas tsi yuav ua tau ib lub tsev muaj cuaj ceg ruv tiag.",
+    "Lub tsev ntawd zoo dhau hwv lawm. Ntshai nws yeej yuav npaj rog tuaj ntaus koj, txiv Huab Tais ntag.",
+    "Nws thiaj li qw kom ncha tuaj txog koj txiv Huab Tais teb no. Ntshai koj yuav tsum mus xyuas xwb lauj.\""
+   ],
+   "en": [
+    "The two retainers circled the house just once and exclaimed: \"Oh! This house is truly beyond magnificent!\"",
+    "Then the two retainers hurried straight back to the Smiling King and reported:",
+    "\"Oh, Father King! We do not know what extraordinary hero could have built a real house with nine roof ridges.",
+    "That house is far too grand! We fear he is surely preparing war to come attack you, Father King!",
+    "That must be why he sent that boom resounding all the way to your royal land. You surely must send someone to deal with it!\""
+   ]
+  },
+  {
+   "page": "book_099.png",
+   "hm": [
+    "Ces Huab Tais Nyav txawm tso loo vauv Plis tus tij laug uas thaum ub Xob tua es ya rau Nyav teb lawm tuaj ntag lauj.",
+    "Txawm nqa rab hmuv tooj hmuv hlau tuaj txog ntua nram tiaj. Nws txuj ci kuj loj lawm thiab.",
+    "Nws txawm tib nkaug hmuv tooj hmuv hlau tua raug kiag vauv Plis nruab duav lawm lauj.",
+    "Vauv Plis ntsaj ceev ceev tias: \"Aub! Zaum no ces kuv tuag xwb lauj.\"",
+    "Vauv Plis poj niam thiaj khiav loo los diaj vauv Plis tias:",
+    "\"Kuv me txiv Plis, koj yuav mus tuag ua tus dab tsi? Koj nco ntsoov koj ntaj hnab tawv plis mas mog.\""
+   ],
+   "en": [
+    "So the Smiling King dispatched Son-in-Law Wildcat's very own elder brother—the one whom long ago Thunder had struck and blown away to the Smiling Land!",
+    "Carrying a spear of bronze and iron, he arrived down in the clearing; his spiritual power had grown great too.",
+    "With one mighty thrust of his bronze-and-iron spear, he struck Son-in-Law Wildcat straight in the middle of the back!",
+    "Son-in-Law Wildcat groaned aloud: \"Oh! This time I am surely dead!\"",
+    "Son-in-Law Wildcat's wife ran straight over, shaking him awake and crying:",
+    "\"My dear husband Wildcat, why are you going to die? Please remember your wildcat-skin sword sheath!\""
+   ]
+  },
+  {
+   "page": "book_099.png",
+   "hm": [
+    "Ces vauv Plis thiaj li nco dheev txog. Vauv Plis hle hlo ntaj hnab tawv plis tseg.",
+    "Vauv Plis tib nchos ua hmuv hle hlo lawm thiab lauj.",
+    "Vauv Plis khiav ntsuj mus txog, vauv Plis cem tias: \"Tus sim zeej dab tsi es yuav tuaj tua kuv hauv kuv tsev?\"",
+    "Vauv Plis muab tij laug nrab tsuj nthi rau hauv av lawm lauj."
+   ],
+   "en": [
+    "At once, Son-in-Law Wildcat suddenly remembered! He stripped off his wildcat-skin sword sheath and tossed it aside.",
+    "With a single shake of his body, Son-in-Law Wildcat shook the spear clean out!",
+    "Charging fiercely right up to his attacker, Son-in-Law Wildcat shouted: \"What sort of mortal dares come kill me in my own house?\"",
+    "And Son-in-Law Wildcat pinned his middle elder brother flat to the ground underfoot!"
+   ]
+  },
+  {
+   "page": "book_100.png",
+   "hm": [
+    "Ces tij laug nrab thiaj li tsa hlo suab hu tias:",
+    "\"Aub! Kuv me kwv ntxawg es! Thaud koj cab kuv txiv mus txog tau zoo looj mem es koj txuj ci hlob.",
+    "Zaum no, yog koj nyob qhov twg no, los pab kuv lauj!\"",
+    "Vauv Plis los tsis paub nws tij laug lawm thiab. Rau qhov nkawd sib ncaim tau ntev xyoo lawm.",
+    "Vauv Plis mloog no. Ua ciav, hais nkaus li thaud lawv peb tug kwv tij. Vauv Plis thiaj li nug zoj hais tias:",
+    "\"Ua li, koj yog tus sim zeej dab tsi thiab koj yog leej twg? Koj sim rov hais koj cov lus no ib zaug rau kuv mloog saib.\""
+   ],
+   "en": [
+    "Then the middle elder brother raised his voice and cried out:",
+    "\"Oh, my little youngest brother! Long ago you dragged our father all the way to the auspicious geomantic grave, so your spiritual power is great.",
+    "Now, wherever you are, come save me!\"",
+    "Son-in-Law Wildcat did not recognize his elder brother either, because the two of them had been parted for so many years.",
+    "Yet as Son-in-Law Wildcat listened, those words sounded exactly like the story of the three brothers long ago! So Son-in-Law Wildcat immediately asked:",
+    "\"Wait—what sort of man are you, and who are you? Repeat those words of yours one more time so I can hear!\""
+   ]
+  },
+  {
+   "page": "book_100.png",
+   "hm": [
+    "Niag tij laug thiaj rov hais tias: \"Aub! Kuv mas thaud, peb muaj peb leeg kwv tij.",
+    "Kuv txiv coj peb peb tug mus xyuas ib hnub teb.",
+    "Kuv txiv hais tias yog thaum twg kuv txiv tuag lawm no, kom peb peb tug kwv tij cab kuv txiv mus.",
+    "Yog tias niag taub hau twm tu rau qhov twg, mas mam muab kuv txiv faus rau ntawd no.",
+    "Tab sis thaum kuv txiv tuag, tij laug hlob wb cab kuv txiv mus tsis tau txog chaw.",
+    "Hos kuv tus kwv ntxawg nws thiaj cab kuv txiv mus tau zoo looj mem. Nyiam no kuv thiaj hu tias nws nyob qhov twg no ces nws los pab kuv.\""
+   ],
+   "en": [
+    "So the elder brother spoke again: \"Oh! Long ago, there were three of us brothers.",
+    "My father took the three of us out to inspect the fields.",
+    "My father told us that whenever he died, we three brothers were to drag his body along.",
+    "Wherever the buffalo head tore loose, we were to bury our father in that exact spot.",
+    "But when our father died, my eldest brother and I failed to drag him all the way there.",
+    "Only my youngest brother dragged our father all the way to the auspicious geomantic grave. That is why I am calling out now, praying that wherever he is, he will come save me.\""
+   ]
+  },
+  {
+   "page": "book_100.png",
+   "hm": [
+    "Vauv Plis thiaj hais tias: \"Aub! Yog li ces koj yog kuv tij laug nrab ntag. Ua cas koj siab yuav phem ua luaj?",
+    "Koj tseem yuav tuaj tua kuv, tso koj yuav yuav kuv poj niam. Tseem yuav muaj txoj cai tij laug yuav niam ntxawm thiab lov?\"",
+    "Ces vauv Plis thiaj li coj tij laug nrab los pem tsev, thiaj los sib tham. Ces sib qawg quaj sib qawg quaj.",
+    "Thiaj sib tham txog thaud lawv peb kwv tij cab lawv txiv mus faus. Ces thiaj paub tias yog kwv tij tiag lauj.",
+    "Txij ntawd los, tij laug nrab thiaj li ua ib siab los nrog tus kwv nyob.",
+    "Nkawd thiaj rov sib sau ua tau ib yig neej nyob tsis muaj tag."
+   ],
+   "en": [
+    "Son-in-Law Wildcat then said: \"Oh! If that is so, then you are truly my middle elder brother! How could your heart be so wicked?",
+    "You actually came here to kill me, and then take my wife! Since when is there any custom allowing an elder brother to marry his younger brother's wife?\"",
+    "Then Son-in-Law Wildcat led his middle elder brother up into the house to talk, and they threw their arms around each other and wept and wept.",
+    "They spoke of how the three of them had dragged their father out for burial long ago, and they knew beyond a doubt that they were truly brothers.",
+    "From that day on, the middle elder brother gave himself wholeheartedly to living together with his youngest brother.",
+    "And so the two of them reunited as one family and lived happily without end."
+   ]
+  }
+ ]
+}

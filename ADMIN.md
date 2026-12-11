@@ -7,7 +7,9 @@ Everything you'll ever need to change about this site, in one place. The site is
 | Want to change… | Edit… |
 |---|---|
 | Main page text / sections | `index.html` |
-| Colors, fonts, layout | `css/style.css` (CSS variables at top of file are the main dials: `--bg-top`, `--accent-green`, `--accent-orange`) |
+| Colors, fonts, layout | `css/retro.css` (CSS variables at top of file: light theme in `:root`, dark theme in `html.dark`) |
+| Theme toggle behavior | `js/theme.js` (localStorage key `ladrefino-theme`; default = light) |
+| Phau Ib book list / stories | `phau-ib/data/zajNN.json` (text) + `js/phauib-data.js` (index, auto-generated from `~/Documents/phau_ib/*.json`) |
 | Scroll gradient behavior | `js/main.js` → `SCROLL_STOPS` array + `applyGradient()` |
 | Album list / tracklist in the jukebox | `js/music-data.js` |
 | Music files themselves | `music/<album>/NN-title.mp3`, covers in `covers/` |

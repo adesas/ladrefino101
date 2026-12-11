@@ -3,165 +3,150 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Electrical Engineer · KO6ITO · Garage — ladrefino101</title>
-  <meta name="description" content="KO6ITO, EIT — electrical engineer, amateur radio operator, and garage builder. Projects in automotive electronics, off-grid solar, and a music archive from another decade of my life.">
+  <title>~*~ ladrefino101's homepage ~*~</title>
+  <meta name="description" content="The personal homepage of ladrefino101 / KO6ITO — electrical engineer, amateur radio operator, garage builder, Hmong folktale translator, and maker of questionable but sincere music.">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/retro.css">
+  <script src="js/theme.js"></script>
 </head>
 <body>
 
-<div class="grid-layer" aria-hidden="true"></div>
-<div class="progress" aria-hidden="true"></div>
+<div class="page">
 
-<!-- ================= NAV ================= -->
-<nav class="nav">
-  <div class="wrap nav-inner">
-    <a class="brand" href="index.html">
-      <svg width="26" height="26" viewBox="0 0 26 26" fill="none" aria-hidden="true">
-        <defs><linearGradient id="lg" x1="0" y1="0" x2="26" y2="26"><stop stop-color="#5b8cff"/><stop offset=".55" stop-color="#34d399"/><stop offset="1" stop-color="#ff8e3c"/></linearGradient></defs>
-        <rect x="1.5" y="1.5" width="23" height="23" rx="6" stroke="url(#lg)" stroke-width="2"/>
-        <path d="M7 19 L10 8 H14 M12 19 H19" stroke="url(#lg)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      ladrefino<span style="color:var(--acc)">101</span>
-    </a>
-    <ul class="nav-links" id="navLinks">
-      <li><a href="#about">About</a></li>
-      <li><a href="#engineering">Engineering</a></li>
-      <li><a href="#radio">Radio</a></li>
-      <li><a href="#garage">Garage</a></li>
-      <li><a href="music.html">Music</a></li>
-      <li><a href="blog/">Blog</a></li>
-    </ul>
+  <!-- ================= BANNER ================= -->
+  <div class="site-banner">
+    <h1>★ ladrefino101's homepage ★</h1>
+    <div class="tagline">electrical engineer &middot; amateur radio <b>KO6ITO</b> &middot; garage mechanic &middot; storyteller</div>
+    <div class="tagline"><span class="blink">▶ NEW!</span> Phau Ib translations — see below!</div>
+  </div>
+
+  <marquee class="retro-mq" scrollamount="4">Welcome to my corner of the internet!! Est. 3rd grade, still under construction since then... sign my guestbook (soon&trade;) ... best viewed with an open mind ... 73 de KO6ITO ...</marquee>
+
+  <div class="counter-wrap">
+    you are visitor number<span class="hit-counter" id="hitCounter">0001337</span>
+  </div>
+
+  <!-- ================= NAV ================= -->
+  <div class="nav">
+    <a href="#about">About</a><span class="nav-sep">|</span>
+    <a href="#engineering">Engineering</a><span class="nav-sep">|</span>
+    <a href="#radio">Radio</a><span class="nav-sep">|</span>
+    <a href="#garage">Garage</a><span class="nav-sep">|</span>
+    <a href="phau-ib/">Phau Ib</a><span class="nav-sep">|</span>
+    <a href="music.html">Music</a><span class="nav-sep">|</span>
+    <a href="blog/">Blog</a>
     <a class="callsign-chip" href="#radio" title="Amateur radio callsign">KO6ITO</a>
-    <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">≡</button>
   </div>
-</nav>
 
-<!-- ================= HERO ================= -->
-<header class="hero wrap">
-  <div>
-    <p class="hero-formal">EIT — Electrical Engineer in Training</p>
-    <h1 class="hero-name">KO6ITO<span style="color:var(--acc)">.</span></h1>
-    <div class="hero-role" role="list">
-      <span class="role-chip" role="listitem"><b>/</b> Electrical &amp; automotive engineering</span>
-      <span class="role-chip" role="listitem"><b>/</b> Amateur radio · KO6ITO</span>
-      <span class="role-chip" role="listitem"><b>/</b> Garage builds &amp; off-grid power</span>
+  <hr>
+
+  <!-- ================= ABOUT ================= -->
+  <section id="about">
+    <h2>~*~ Who is this guy? ~*~</h2>
+    <p style="text-align:center">Hi, I'm an electrical engineer in training (EIT) who lives at the intersection of power electronics,
+    embedded systems, and things with wheels. By day: circuit boards, CAN buses, and battery math.
+    By evening: soldering stations, 2 m antennas, and whatever project is currently upside down in the garage.</p>
+    <p style="text-align:center">This site is a continuation of my old personal page from ~20 years ago — same person, newer decade.
+    The music I made as a kid lives here too. Go check it out, it slaps (probably).</p>
+    <table class="spec-table" style="max-width:520px;margin:14px auto 0;">
+      <tr><td>handle</td><td>ladrefino101</td></tr>
+      <tr><td>era</td><td>3rd grade, RuneScape</td></tr>
+      <tr><td>origin story</td><td>A friend of mine helped me set up my first account. His in-game display name was &ldquo;Ladref&rdquo;, so he coined <b>ladrefino101</b> for me on the spot.</td></tr>
+      <tr><td>status</td><td>still in use 20+ years later. Commitment level: high.</td></tr>
+    </table>
+  </section>
+
+  <hr>
+
+  <!-- ================= ENGINEERING ================= -->
+  <section id="engineering">
+    <h2>~*~ Engineering ~*~</h2>
+    <p style="text-align:center">Embedded C, custom CAN interfaces, power electronics — and enough multimeter hours to be dangerous.</p>
+    <div class="card">
+      <h3 style="text-align:left">► Featured project: Steer-to-0 on a 2018 Kia Niro PHEV</h3>
+      <p>The Comma 4 can read the steering CAN, but it's deliberately isolated from writing to it — safety first.
+      The goal is low-speed autonomous steering using the car's own Smart MDPS system: steer-to-zero with a standalone
+      Panda running <span class="mono">sunnypilot_smdps</span> firmware and a custom harness into the EPS bus.</p>
+      <p style="text-align:center;margin-bottom:0">
+        <a class="btn" href="https://community.sunnypilot.ai/t/implementing-smart-mdps-steer-to-0-on-2018-kia-niro-phev-with-comma-4-and-standalone-panda/6451" target="_blank" rel="noopener">Community thread &nearr;</a>
+        <a class="btn btn-primary" href="blog/smdps-steer-to-zero-kia-niro.html">Build log &gt;&gt;</a>
+      </p>
     </div>
-    <p class="status-line mono"><span class="dot"></span>STATUS: still into gradients.</p>
-  </div>
-  <div class="scroll-cue" aria-hidden="true">Scroll</div>
-</header>
+  </section>
 
-<!-- ================= ABOUT ================= -->
-<section id="about">
-  <div class="wrap">
-    <p class="kicker">// 01 · about</p>
-    <h2 class="sec-title">Who is this guy?</h2>
-    <div class="grid-2" style="align-items:start">
-      <div>
-        <p class="lede">I'm an electrical engineer in training (EIT) who works on the interesting intersection of power electronics, embedded systems, and things with wheels. By day it's circuit boards, CAN buses, and battery math; by evening it's soldering stations, 2 m antennas, and whatever project is currently upside down in the garage.</p>
-        <p class="lede">This site is a continuation of my old personal page from ~20 years ago — same person, newer decade. The music I made as a kid lives here too, under its own roof. More on that when you scroll to the bottom.</p>
-      </div>
-      <div class="card" style="margin-top:18px">
-        <span class="meta">Origin file · ladrefino101</span>
-        <table class="spec-table">
-          <tr><td>handle</td><td>ladrefino101</td></tr>
-          <tr><td>era</td><td>3rd grade, RuneScape</td></tr>
-          <tr><td>origin story</td><td>A friend of mine helped me set up my first account. His in-game display name was “Ladref”, so he coined <b>ladrefino101</b> for me on the spot.</td></tr>
-          <tr><td>status</td><td>still in use 20+ years later. Commitment level: high.</td></tr>
-        </table>
-      </div>
-    </div>
-  </div>
-</section>
+  <hr>
 
-<div class="divider" aria-hidden="true">
-  <svg viewBox="0 0 520 34" fill="none"><path d="M0 17 H150 L162 17 L168 4 L176 30 L184 10 L190 24 L196 17 H280 M240 17 l8 -10 l8 20 l8 -14 l8 6 H520" stroke="var(--acc)" stroke-width="1.6"/></svg>
-</div>
-
-<!-- ================= ENGINEERING ================= -->
-<section id="engineering">
-  <div class="wrap">
-    <p class="kicker">// 02 · engineering</p>
-    <h2 class="sec-title">Electrical &amp; automotive EE</h2>
-    <p class="lede" style="margin-bottom:34px">Embedded C, implementing custom CAN interfaces, power electronics — and enough multimeter hours to be dangerous. Current featured build:</p>
-
-    <div class="card" style="padding:0; overflow:hidden; display:grid; grid-template-columns: 1.2fr .8fr;">
-      <div style="padding:30px">
-        <span class="meta">Featured project · in progress</span>
-        <h3 style="font-size:1.5rem">Steer-to-0 on a 2018 Kia Niro PHEV (Smart MDPS)</h3>
-        <p>Comma 4 can read the steering CAN, but it's deliberately isolated from writing to it — safety first. The goal is low-speed autonomous steering using the car's own Smart MDPS system: implementing steer-to-zero with a standalone Panda running <span class="mono">sunnypilot_smdps</span> firmware and a custom harness into the EPS bus.</p>
-        <div style="margin-top:18px; display:flex; gap:12px; flex-wrap:wrap">
-          <a class="btn" href="https://community.sunnypilot.ai/t/implementing-smart-mdps-steer-to-0-on-2018-kia-niro-phev-with-comma-4-and-standalone-panda/6451" target="_blank" rel="noopener">Community thread ↗</a>
-          <a class="btn btn-primary" href="blog/smdps-steer-to-zero-kia-niro.html">Build log →</a>
-        </div>
-      </div>
-      <div style="background:rgba(255,255,255,.02); border-left:1px solid var(--line); padding:30px; display:flex; flex-direction:column; justify-content:center;">
-        <span class="meta">Stack / focus</span>
-        <div style="display:flex; flex-wrap:wrap; gap:8px;">
-          <span class="chip" style="cursor:default">CAN bus implementation</span><span class="chip" style="cursor:default">Embedded C</span>
-          <span class="chip" style="cursor:default">Power electronics</span><span class="chip" style="cursor:default">Battery &amp; solar systems</span>
-          <span class="chip" style="cursor:default">Custom harnesses</span><span class="chip" style="cursor:default">Oscilloscopes &amp; DMMs</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ================= RADIO ================= -->
-<section id="radio">
-  <div class="wrap">
-    <p class="kicker">// 03 · amateur radio</p>
-    <h2 class="sec-title" style="font-size:1.5rem; font-family:var(--font-mono); letter-spacing:.1em;">Licensed under the callsign</h2>
+  <!-- ================= RADIO ================= -->
+  <section id="radio">
+    <h2>~*~ Amateur Radio ~*~</h2>
     <div class="callsign-display">KO6ITO</div>
     <p class="morse" id="morseRow" aria-hidden="true"></p>
     <!-- EDIT ME: tell your radio story — license class/year, rig(s), bands you work, repeaters, projects. -->
-    <p class="lede">Amateur radio is where the engineering hobby and the tinkerer in me collide hardest: antennas on roofs, radios that need coax before breakfast, and a worldwide community that treats "73" like a handshake.</p>
-    <!-- EDIT ME: add your rig / antenna list or ham projects here as cards. -->
-    <div style="margin-top:22px">
-      <a class="btn" href="https://www.qrz.com/db/KO6ITO" target="_blank" rel="noopener">Look up KO6ITO on QRZ ↗</a>
-    </div>
-  </div>
-</section>
+    <p style="text-align:center">Amateur radio is where the engineering hobby and the tinkerer in me collide hardest:
+    antennas on roofs, radios that need coax before breakfast, and a worldwide community that treats &ldquo;73&rdquo; like a handshake.</p>
+    <p style="text-align:center"><a class="btn" href="https://www.qrz.com/db/KO6ITO" target="_blank" rel="noopener">Look up KO6ITO on QRZ &nearr;</a></p>
+  </section>
 
-<!-- ================= GARAGE ================= -->
-<section id="garage">
-  <div class="wrap">
-    <p class="kicker">// 04 · garage</p>
-    <h2 class="sec-title">Cars &amp; the shop</h2>
-    <div class="grid-2" style="margin-top:30px">
+  <hr>
+
+  <!-- ================= GARAGE ================= -->
+  <section id="garage">
+    <h2>~*~ Cars &amp; the Shop ~*~</h2>
+    <div class="grid-2">
       <div class="card">
-        <span class="meta">Project · ongoing</span>
-        <h3>1984 Nissan 720 4×4 — carb → fuel injection</h3>
-        <p>A classic hardtop truck that still runs on a carburetor. The plan: full conversion to electronic fuel injection for driveability, cold starts, and hill climbs without the choke dance.</p>
-        <div style="margin-top:16px"><a class="btn" href="blog/nissan720-carb-to-fi.html">Conversion notes →</a></div>
+        <h3 style="text-align:left">► 1984 Nissan 720 4&times;4</h3>
+        <p>Classic hardtop truck that still runs on a carburetor. The plan: full conversion to electronic fuel
+        injection for driveability, cold starts, and hill climbs without the choke dance.</p>
+        <p style="margin-bottom:0"><a class="btn" href="blog/nissan720-carb-to-fi.html">Conversion notes &gt;&gt;</a></p>
       </div>
       <div class="card">
-        <span class="meta">Project · off-grid</span>
-        <h3>1978 Toyota Pickup “Easy-Ryder” RV</h3>
-        <p>A full camper conversion: new carpet, dinette cushions, a proper sound system, and a real shower with hot water — powered entirely by the sun and a lithium bank.</p>
+        <h3 style="text-align:left">► 1978 Toyota Pickup &ldquo;Easy-Ryder&rdquo; RV</h3>
+        <p>Full camper conversion: new carpet, dinette cushions, a proper sound system, and a real shower with hot
+        water — powered entirely by the sun and a lithium bank.</p>
         <div class="spec-grid">
-          <div class="spec-cell"><div class="v">320 W</div><div class="k">Solar array</div></div>
-          <div class="spec-cell"><div class="v">300 Ah</div><div class="k">LiFePO₄ bank</div></div>
-          <div class="spec-cell"><div class="v">Victron</div><div class="k">Solar charge controller</div></div>
-          <div class="spec-cell"><div class="v">Renogy</div><div class="k">DC-DC alternator charger</div></div>
+          <div class="spec-cell"><div class="v">320 W</div><div class="k">solar array</div></div>
+          <div class="spec-cell"><div class="v">300 Ah</div><div class="k">LiFePO&#8324; bank</div></div>
         </div>
       </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<!-- ================= MUSIC ARCHIVE ================= -->
-<section id="music">
-  <div class="wrap">
-    <p class="kicker">// 05 · the archives</p>
-    <h2 class="sec-title">Music — a different decade of my life</h2>
-    <p class="lede" style="margin-bottom:30px">I started making music around age 12 and dropped albums for about a decade, releasing under the name Aenite (and a few other handles you'd find on old Bandcamp diggs). It all still lives here — self-hosted, playable, no redirects. Buy what you like on <a href="https://aenite.bandcamp.com/" target="_blank" rel="noopener" style="color:var(--acc)">Bandcamp</a> if it brings you joy.</p>
+  <hr>
 
-    <!-- covers are downloaded locally; full tracklists + player live in music.html -->
+  <!-- ================= PHAU IB TRANSLATIONS ================= -->
+  <section id="phauib">
+    <h2>~*~ Dab Neeg Phau Ib — Hmong Folk Tales ~*~</h2>
+    <p style="text-align:center"><b><i>Dab Neeg Phau Ib</i> (Contes et légendes, Vol.&nbsp;1)</b> is a collection of Hmong folk
+    tales published in 1986 by Fr.&nbsp;Yves Bertrais (Txiv&nbsp;Plig&nbsp;Nyiaj&nbsp;Pov) with the Hmong Community of
+    French&nbsp;Guiana, as part of their <i>Patrimoine Culturel Hmong</i> series. The stories are the classic material of the
+    genre: talking animals, orphan boys, mountain spirits, tricky younger siblings, and the kings whose youngest daughters
+    always show up.</p>
+    <p style="text-align:center">I translated the collection from Hmong into English — <b>literally, but faithfully</b>:
+    keeping the original sentence structure and word choice wherever English allows, so the translation stays close to
+    the Hmong rather than paraphrasing it into a smooth modern retelling. The full narrated collection, with Hmong RPA
+    subtitles and English subtitles, is on YouTube:</p>
+    <p style="text-align:center"><a class="btn btn-primary" href="https://youtube.com/playlist?list=PLVk4ecSCC_-c" target="_blank" rel="noopener">▶ Watch the narration playlist on YouTube &nearr;</a></p>
+    <p style="text-align:center">Twelve books done so far, with more in progress:</p>
+    <table class="phauib-table" id="phauibTable">
+      <thead>
+        <tr><th>#</th><th>English title</th><th>Original Hmong title</th><th>Pages</th><th>Scenes</th></tr>
+      </thead>
+      <tbody><!-- filled by js below from js/phauib-data.js --></tbody>
+    </table>
+    <p style="text-align:center;margin-top:12px">
+      <a class="btn btn-primary" href="phau-ib/">&#9654; Read the translations side-by-side (Hmong &amp; English) &gt;&gt;</a>
+    </p>
+    <p style="text-align:center;margin-top:12px"><span class="blink">★</span> Listen to the narrated versions — see the <a href="phau-ib/">Phau Ib page</a> for the YouTube playlist.</p>
+  </section>
+
+  <hr>
+
+  <!-- ================= MUSIC ================= -->
+  <section id="music">
+    <h2>~*~ The Music Archives ~*~</h2>
+    <p style="text-align:center">I started making music around age 12 and dropped albums for about a decade,
+    releasing as <b>Aenite</b>. It all still lives here — self-hosted and playable, no redirects.
+    Buy what you like on <a href="https://aenite.bandcamp.com/" target="_blank" rel="noopener">Bandcamp</a> if it brings you joy.</p>
     <div class="album-strip">
       <a class="album-tile" href="music.html#some-and-others"><img src="covers/some-and-others.jpg" alt="Some and Others cover" loading="lazy"><div class="cap">Some &amp; Others</div></a>
       <a class="album-tile" href="music.html#humanity-is-a-beast"><img src="covers/humanity-is-a-beast.jpg" alt="Humanity is a Beast cover" loading="lazy"><div class="cap">Humanity is a Beast</div></a>
@@ -171,54 +156,71 @@
       <a class="album-tile" href="music.html#nauleadew"><img src="covers/nauleadew.jpg" alt="Nauleadew cover" loading="lazy"><div class="cap">Nauleadew</div></a>
       <a class="album-tile" href="music.html#little-banger"><img src="covers/little-banger.jpg" alt="Little Banger cover" loading="lazy"><div class="cap">Little Banger</div></a>
     </div>
+    <p style="text-align:center;margin-top:14px">
+      <a class="btn btn-primary" href="music.html">&#9654; Open the jukebox — 7 albums, all playable here</a>
+      <a class="btn" href="https://aenite.bandcamp.com/" target="_blank" rel="noopener">Support on Bandcamp &nearr;</a>
+    </p>
+  </section>
 
-    <div style="margin-top:28px; display:flex; gap:14px; flex-wrap:wrap;">
-      <a class="btn btn-primary" href="music.html">▶ Open the jukebox — 7 albums, all playable here</a>
-      <a class="btn" href="https://aenite.bandcamp.com/" target="_blank" rel="noopener">Support on Bandcamp ↗</a>
-    </div>
-  </div>
-</section>
+  <hr>
 
-<!-- ================= BLOG TEASER ================= -->
-<section id="blog-teaser">
-  <div class="wrap">
-    <p class="kicker">// 06 · logbook</p>
-    <h2 class="sec-title">Recent entries</h2>
-    <div class="grid-3" id="blogTeaser"><!-- filled by blog/data.js --></div>
-    <div style="margin-top:24px"><a class="btn" href="blog/">All posts →</a></div>
-  </div>
-</section>
+  <!-- ================= LOGBOOK ================= -->
+  <section id="blog-teaser">
+    <h2>~*~ The Logbook ~*~</h2>
+    <p style="text-align:center">Build notes &amp; project logs. <span class="blink">NEW!!</span></p>
+    <div id="blogTeaser"><!-- filled by blog/data.js --></div>
+    <p style="text-align:center"><a class="btn" href="blog/">All posts &gt;&gt;</a></p>
+  </section>
 
-<!-- ================= FOOTER ================= -->
-<footer>
-  <div class="wrap foot-grid">
-    <div>
-      <div class="foot-name">KO6ITO · EIT</div>
-      <div class="foot-sub">Electrical engineer in training. Garage permanent resident.</div>
-      <!-- EDIT ME: add socials -->
-    </div>
-    <div class="fine">
-      ladrefino101.com · est. 3rd grade<br><br>
-      © <span data-year>2026</span> · “Still into gradients.”
-    </div>
-  </div>
-</footer>
+  <div class="construction"><span>🚧 This homepage is ALWAYS under construction 🚧</span></div>
+
+  <!-- ================= FOOTER ================= -->
+  <footer>
+    <div class="foot-name">KO6ITO &middot; EIT &middot; garage permanent resident</div>
+    <div class="foot-sub">ladrefino101.com &middot; est. 3rd grade</div>
+    <div class="fine">&copy; <span data-year>2026</span> ladrefino101 &middot; &ldquo;Still into gradients.&rdquo;
+    &middot; made with notepad &amp; stubbornness</div>
+    <div class="fine" style="margin-top:6px">This page is Y2K compliant &middot; best viewed at any resolution you like</div>
+  </footer>
+
+</div>
 
 <script src="blog/data.js"></script>
+<script src="js/phauib-data.js"></script>
 <script src="js/main.js"></script>
 <script>
+/* hit counter — nostalgic odometer */
+(function(){
+  var el = document.getElementById('hitCounter');
+  if (!el) return;
+  var n = 1337 + Math.floor((Date.now() - 1577836800000) / 86400000) * 7; /* grows ~7/day since 2020 */
+  el.textContent = String(n).padStart(7, '0');
+})();
+
 /* blog teaser — latest 3 posts */
 (function(){
-  const el = document.getElementById('blogTeaser');
+  var el = document.getElementById('blogTeaser');
   if (!el || !window.BLOG_POSTS) return;
-  const posts = [...window.BLOG_POSTS].sort((a,b)=> b.date.localeCompare(a.date)).slice(0,3);
-  el.innerHTML = posts.map(p => `
-    <a class="card post-card" href="${p.file}">
-      <span class="post-date">${p.date}</span>
-      <h3>${p.title}</h3>
-      <div style="margin:10px 0">${p.tags.map(t=>`<span class="chip" style="cursor:default">#${t}</span>`).join('')}</div>
-      <div class="post-excerpt">${p.excerpt}</div>
-    </a>`).join('');
+  var posts = window.BLOG_POSTS.slice().sort(function(a,b){ return b.date.localeCompare(a.date); }).slice(0,3);
+  el.innerHTML = '<div style="max-width:560px;margin:0 auto">' + posts.map(function(p){
+    return '<a class="card post-card" href="' + p.file + '">' +
+      '<span class="post-date">' + p.date + '</span>' +
+      '<h3>' + p.title + '</h3>' +
+      '<div class="post-excerpt">' + p.excerpt + '</div></a>';
+  }).join('') + '</div>';
+})();
+
+/* Phau Ib book table */
+(function(){
+  var tb = document.querySelector('#phauibTable tbody');
+  if (!tb || !window.PHAU_IB_BOOKS) return;
+  tb.innerHTML = window.PHAU_IB_BOOKS.map(function(b, i){
+    return '<tr><td class="nums">' + (i + 1) + '</td>' +
+      '<td>' + b.title_en + '</td>' +
+      '<td><i>' + b.title_hm + '</i></td>' +
+      '<td class="nums">' + b.pages + '</td>' +
+      '<td class="nums">' + b.segments + '</td></tr>';
+  }).join('');
 })();
 </script>
 </body>

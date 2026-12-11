@@ -6,10 +6,9 @@
   <title>Logbook — ladrefino101</title>
   <meta name="description" content="Project logs and build notes from KO6ITO: engineering, amateur radio, garage builds, and the occasional music post. Filter by topic with hashtag-style tags.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../css/style.css">
+  <link rel="stylesheet" href="../css/retro.css">
+  <script src="../js/theme.js"></script>
+  
 </head>
 <body>
 
@@ -81,17 +80,27 @@
     const tag = currentTag();
     const valid = !tag || allTags.includes(tag);
     const shown = posts
-      .filter(p => !valid ? true : p.tags.includes(tag))
+      .filter(p => !tag || !valid ? true : p.tags.includes(tag))
       .sort((a,b) => b.date.localeCompare(a.date));
 
     listEl.innerHTML = shown.map(p => `
       <a class="card post-card" href="${p.file}">
         <span class="post-date">${new Date(p.date + 'T00:00:00Z').toLocaleDateString('en-US', {year:'numeric', month:'short', day:'numeric'})}</span>
         <h3>${p.title}</h3>
-        <div style="margin:10px 0">${p.tags.map(t => `<a class="chip" href="#${t}" onclick="event.stopPropagation()">#${t}</a>`).join('')}</div>
+        <div style="margin:10px 0">${p.tags.map(t => `<span class="chip" data-taglink="${t}">#${t}</span>`).join('')}</div>
         <div class="post-excerpt">${p.excerpt}</div>
       </a>`).join('');
     emptyEl.style.display = shown.length ? 'none' : 'block';
+
+    /* tag chips inside cards: filter the list instead of navigating */
+    listEl.querySelectorAll('[data-taglink]').forEach(c => {
+      c.addEventListener('click', e => {
+        e.preventDefault();
+        e.stopPropagation();
+        history.replaceState(null, '', '#' + c.dataset.taglink);
+        render();
+      });
+    });
 
     filterEl.querySelectorAll('.chip').forEach(c => {
       c.classList.toggle('active', (c.dataset.tag || '') === tag);

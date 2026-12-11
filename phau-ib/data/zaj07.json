@@ -1,0 +1,740 @@
+{
+ "slug": "zaj07",
+ "title_hm": "Zaj 7: Tub Nplaig Nyiaj Thiab Tub Nplaig Kub",
+ "title_en": "Silver Tongue Boy and Gold Tongue Boy",
+ "author": "Vaj Mas",
+ "names_literal": true,
+ "names": {
+  "Tub Nplaig Nyiaj": "Silver Tongue Boy",
+  "Nplaig Nyiaj": "Silver Tongue",
+  "Tub Nplaig Kub": "Gold Tongue Boy",
+  "Nplaig Kub": "Gold Tongue",
+  "Xeev Laus": "Awakened Elder (?)",
+  "Huab Tais qaum Ntuj": "Upper Sky King",
+  "Nkauj Ntxawm": "Youngest Maiden",
+  "Ntxawm": "Youngest",
+  "Ntxawd": "Youngest",
+  "Huab Tais Nyav Liab": "Red Smiling King (?)",
+  "Nyav Liab": "Red Smile (?)",
+  "Huab Tais Nyav": "Smiling King (?)",
+  "Huab Tais Mab Dawb": "White Plains-Folk King",
+  "txiv nees Zag": "Dragon Stallion",
+  "Nplog": "Lao"
+ },
+ "segments": [
+  {
+   "page": "book_102.png",
+   "rotate": true,
+   "silent": true,
+   "duration": 5.0
+  },
+  {
+   "page": "book_104.png",
+   "hm": [
+    "Puag thaum ub ov, muaj ob tug Xeev Laus.",
+    "Ib tug mas yog Xeev Laus qab zog, ib tug yog Xeev Laus hauv zos.",
+    "Nkawd ib leeg muaj ib tug poj niam.",
+    "Nyob nyob nkawd ob niag poj niam txawm ib leeg muaj ib plab me nyuam lauj.",
+    "Muaj ib tag kis, cas qaib nyuam qhuav qua lag rhe xwb, nkawd ob tug poj niam tib txhij yug tau ob tug me nyuam tub.",
+    "Xeev Laus hauv zos tus me nyuam tus nplaig yog nplaig kub.",
+    "Xeev Laus qab zog, tus nws tus nplaig txawm yog nplaig nyiaj lauj."
+   ],
+   "en": [
+    "Long, long ago, there were two Awakened Elders.",
+    "One was the Lower-Village Awakened Elder, and one was the Upper-Village Awakened Elder.",
+    "Each of them had a wife.",
+    "After some time, both of their wives each became pregnant with a child.",
+    "One morning, just as the roosters crowed loud and clear, both of their wives gave birth at the very same moment to two baby boys.",
+    "The Upper-Village Awakened Elder's child had a tongue of gold.",
+    "As for the Lower-Village Awakened Elder's child, his tongue was a tongue of silver."
+   ]
+  },
+  {
+   "page": "book_104.png",
+   "hm": [
+    "Ces ob yawg Xeev Laus thiaj los sib tham tias: \"Aub! Ua cas wb ob tug me nyuam no yug tau los tsis xws teb xws chaw.",
+    "Mas nyem no wb yog ob tug txiv, wb tsis txhob pub ob tug me nyuam no los sib pom nawd.\""
+   ],
+   "en": [
+    "So the two Awakened Elders came together to talk, saying: \"Oh! Why were these two children of ours born unlike anyone else in the land?",
+    "Now that we are their two fathers, we must never let these two children meet each other!\""
+   ]
+  },
+  {
+   "page": "book_104.png",
+   "hm": [
+    "Cas ob tug me nyuam ntawd, hnub nyoog nyuam qhuav muaj peb hlis xwb, twb txawj txawj hais lus lawm.",
+    "Tsis ntev ntawd ob tug me nyuam muaj ib xyoos. Muaj ib hnub ob yawg Xeev Laus tsis nyob hauv tsev lawm.",
+    "Ob tug me nyuam txawm nqa ib leeg ib hwj cawv thiab leeg tug qaib.",
+    "Nkawd txawm tuaj mus sib ntsib nyob rau nram tsev liaj.",
+    "Ob tug me nyuam txawm muab ob tug qaib tua ua noj ntxuag ob hwj cawv.",
+    "Nkawd txawm sib tham hais tias: \"Aub! Wb mas yog ob kwv tij tiam ntawv pem ub los ua ke.",
+    "Mas koj niam thiab kuv niam nkawd ib txhij yug wb los ua ke.",
+    "Hnub twg yog koj niam thiab koj txiv lawv ntaus koj, mas koj hu es kuv tuaj pab koj nawd.",
+    "Yog kuv niam thiab kuv txiv lawv ntaus kuv, mas kuv hu koj tuaj pab kuv ov.\""
+   ],
+   "en": [
+    "Astonishingly, when those two children were barely three months old, they already knew how to speak clearly.",
+    "Not long after that, the two children turned one year old. One day, the two Awakened Elders were not at home.",
+    "The two children each carried a bottle of liquor and a chicken.",
+    "They went down and met each other at the rice-field hut.",
+    "The two children killed the two chickens and cooked them to eat along with the two bottles of liquor.",
+    "Then they talked together, saying: \"Oh! We two are brothers bound by destiny from up above to come down together.",
+    "And your mother and my mother gave birth to us together at the very same time.",
+    "Whenever your mother and father beat you, call out and I will come help you.",
+    "If my mother and father beat me, I will call you to come help me.\""
+   ]
+  },
+  {
+   "page": "book_104.png",
+   "hm": [
+    "Ces ob tug me nyuam hais li ntawd tas nkawd txawm rov los tsev.",
+    "Ib tsam zej zog paub. Lawv txawm hais qhia rau nkawd niam thiab nkawd txiv lauj.",
+    "Ces leej txiv Xeev Laus hauv zos npau taws.",
+    "Nws txawm khaws nkaus riam los caum nws leej tub Nplaig Kub tua pov tseg.",
+    "Tub Nplaig Kub ntshai heev, nws thiaj li khiav khiav tuaj txog nram tub Nplaig Nyiaj tsev.",
+    "Tub Nplaig Nyiaj mas tseem mus da dej lawm. Tub Nplaig Kub txawm hu tias:",
+    "\"Aub! Tij laug Nplaig Nyiaj lauj! Koj tsuag tsuag tuaj pab kuv.",
+    "Hnub no kuv niam thiab kuv txiv lawv raws kuv tua lawm tiag lauj! Koj kav tsij tuaj pab kuv os.\""
+   ],
+   "en": [
+    "After the two children finished speaking like that, they returned home.",
+    "Soon the villagers found out, and they told the boys' mothers and fathers.",
+    "Then the father, the Upper-Village Awakened Elder, flew into a rage.",
+    "He snatched up a knife and chased after his son Gold Tongue to kill him and be rid of him.",
+    "Gold Tongue Boy was terrified, so he ran and ran down to Silver Tongue Boy's house.",
+    "But Silver Tongue Boy had gone off to bathe. Gold Tongue Boy cried out:",
+    "\"Oh! Elder Brother Silver Tongue! Hurry and come help me!",
+    "Today my mother and father are truly chasing me to kill me! Come quickly and help me!\""
+   ]
+  },
+  {
+   "page": "book_105.png",
+   "hm": [
+    "Tub Nplaig Kub mas nws ke khiav ke hu tuaj.",
+    "Tab sis tub Nplaig Nyiaj mas nws mus da dej lawm, nws tsis hnov.",
+    "Nws xij hu tag zog tuaj. Tuaj tuaj txog tim tub Nplaig Nyiaj tsev, los tub Nplaig Nyiaj yeej tsis hnov li lauj!"
+   ],
+   "en": [
+    "Gold Tongue Boy shouted as he kept running.",
+    "But Silver Tongue Boy had gone off to bathe and did not hear.",
+    "He kept calling out with all his might as he ran. Even when he reached Silver Tongue Boy's house, Silver Tongue Boy still did not hear him at all!"
+   ]
+  },
+  {
+   "page": "book_105.png",
+   "hm": [
+    "Ces tub Nplaig Kub txawm chim, nws hais tias: \"Aub! Tij laug Nplaig Nyiaj, wb twb noj dua nqaij haus dua cawv lawm.",
+    "Hais tias, yog lwm hnub kuv niam kuv txiv lawv ntaus kuv los koj pab.",
+    "Koj niam koj txiv lawv ntaus koj los kuv pab.",
+    "Wb twb noj dua nqaij haus dua cawv hais los li ntawd lawm.",
+    "Nyem no, koj siab phem koj tsis pab. Kuv hu pes tsawg los koj tsis teb li.",
+    "Ces koj nyob nawd. Kuv yuav khiav mus.\""
+   ],
+   "en": [
+    "Then Gold Tongue Boy grew bitter and angry, and said: \"Oh! Elder Brother Silver Tongue, we shared meat and drank liquor together in an oath.",
+    "We promised that if one day my mother and father beat me, you would help me,",
+    "and if your mother and father beat you, I would help you.",
+    "We ate meat and drank liquor together and swore those very words.",
+    "Now you are cold-hearted and will not help. No matter how many times I call, you do not answer at all.",
+    "So stay here then. I am going to run away.\""
+   ]
+  },
+  {
+   "page": "book_105.png",
+   "hm": [
+    "Ces tub Nplaig Kub txawm khiav lawm tiag. Nws txawm khiav mus dua puag Huab Tais Nyav Liab teb lawm lauj!",
+    "Nws mus kawm ntaus hmuv tooj hmuv hlau, kawm txawj yaj txawj txia.",
+    "Nws kawm tau txhij tau txhua lawm lauj."
+   ],
+   "en": [
+    "So Gold Tongue Boy truly fled away. He fled all the way to the far-off land of Red Smiling King!",
+    "There he studied how to forge bronze spears and iron spears, and learned the arts of vanishing and shapeshifting.",
+    "He mastered every skill completely."
+   ]
+  },
+  {
+   "page": "book_105.png",
+   "hm": [
+    "Ces Huab Tais nyob qaum ntuj nws tig los ntsia txog nws ob tug tub uas nws tau tso los rau ntiaj teb no lawd.",
+    "Cas tub Nplaig Kub mas nws rau rau siab kawm os. Tshuav tub Nplaig Nyiaj mas nyob xwb xwb lauj.",
+    "Ces Huab Tais xav hais tias: \"Aub! Yog tias mus coj tub Nplaig Nyiaj tuaj kawd,",
+    "mas ntshai tub Nplaig Kub los, tub Nplaig Nyiaj yuav nyob tsis taus.\""
+   ],
+   "en": [
+    "Then the King in the Upper Sky turned to look down upon his two sons whom he had sent down to this earth.",
+    "Lo, Gold Tongue Boy was studying with all his heart, while Silver Tongue Boy was just sitting idle.",
+    "So the King thought to himself: \"Oh! Unless I bring Silver Tongue Boy up to study,",
+    "I fear that when Gold Tongue Boy returns, Silver Tongue Boy will not be able to survive.\""
+   ]
+  },
+  {
+   "page": "book_105.png",
+   "hm": [
+    "Huab Tais qaum Ntuj txawm tso nws ntxhais nkauj ntxawm tuaj mus tos tub Nplaig Nyiaj.",
+    "Huab Tais qaum Ntuj thiaj li tso nws ntxhais nkauj los mus poob nthav tom ntug liaj.",
+    "Nws los los ntsib tub Nplaig Nyiaj tseem tab tom mus kwv dej los txog nram kev.",
+    "Ntxawm thiaj hais rau tub Nplaig Nyiaj tias: \"Aub! Leej nus, koj puas yog tub Nplaig Nyiaj?\"",
+    "Tub Nplaig Nyiaj teb Ntxawm tias: \"Aub! Kuv yog los mas, leej muad.\"",
+    "Ntxawm thiaj hais ntxiv rau tub Nplaig Nyiaj tias: \"Aub! Leej nus mas nyem no kuv txiv lawv xa kuv tuaj tos koj.",
+    "Kuv txiv kom koj nrog kuv mus lawm qaum Ntuj, tso lawv yuav qhia txuj qhia ci rau koj no.",
+    "Yog koj tsis mus, mas yawg Nplaig Kub nws mus kawm txuj kawm ci rau puag Nyav Liab teb lawm,",
+    "yog hnub twg nws rov qab los mas nws yuav nqus rog ntaus koj. Mas koj yuav nyob tsis tau no nawd.\"",
+    "Tub Nplaig Nyiaj thiaj teb Ntxawm tias: \"Aub! Ua li es kuv twb mus tsis taus ne, leej muad.\""
+   ],
+   "en": [
+    "So the Upper Sky King sent his Youngest Maiden daughter down to fetch Silver Tongue Boy.",
+    "The Upper Sky King let his maiden daughter descend straight down to the edge of the rice fields.",
+    "She walked along and met Silver Tongue Boy just as he was coming down the road carrying water.",
+    "Youngest spoke to Silver Tongue Boy, saying: \"Oh! Brother, are you Silver Tongue Boy?\"",
+    "Silver Tongue Boy answered Youngest: \"Oh! Yes, I am, Sister.\"",
+    "Then Youngest spoke further to Silver Tongue Boy: \"Oh! Brother, right now my father has sent me down to fetch you.",
+    "My father bids you come with me up to the Upper Sky, so they can teach you magical arts and powers.",
+    "If you do not go, Gold Tongue has gone far away to study magic in the land of Red Smile,",
+    "and the day he returns, he will bring war to strike you down, and you will not be able to survive.\"",
+    "Silver Tongue Boy answered Youngest: \"Oh! Even so, I cannot possibly travel up there, Sister.\""
+   ]
+  },
+  {
+   "page": "book_106.png",
+   "hm": [
+    "Ntxawm thiaj hais tias: \"Tub Nplaig Nyiaj! Koj txhob ntshai. Koj nrog kuv wb mus lawm tom hav liaj.",
+    "Ces koj cev koj taub hau rau hauv kuv qhov tsos, ces wb cia li mus xwb tiag.\"",
+    "Huab Tais qaum Ntuj ntxhais nkauj Ntxawm thiaj li muab tub Nplaig Nyiaj qaim hlo rau hauv qhov tsos.",
+    "Nkawd ya plaws dua puag qaum ntuj lawm lauj."
+   ],
+   "en": [
+    "Youngest then said: \"Silver Tongue Boy! Do not be afraid. Come with me over to the rice-field valley.",
+    "Just tuck your head under my armpit, and we will go straight up!\"",
+    "So the Upper Sky King's Youngest Maiden daughter swiftly clasped Silver Tongue Boy under her arm.",
+    "The two of them soared straight up into the Upper Sky."
+   ]
+  },
+  {
+   "page": "book_106.png",
+   "hm": [
+    "Tub Nplaig Nyiaj thiaj li mus txog rau Huab Tais qaum Ntuj teb.",
+    "Huab Tais qaum Ntuj thiaj qhia tub Nplaig Nyiaj kawm yaj, kawm txia, kawm kom txawj ua loj, kawm kom txawj ua me,",
+    "kawm ua taws ua dej ua roob ua hav. Nws kawm tau tsis ntev ces txawm kawm txhij kawm txhua tas lauj.",
+    "Tub Nplaig Nyiaj thiaj tsa ncauj thov Huab Tais hais tias: \"Ab! Txiv Huab Tais lauj, nyiam no kuv kawm txaus lawm.",
+    "Ces kuv thov koj tsa qhov muag saib kuv ib pliag,",
+    "kom koj pom hais tias kuv yog koj leej tub, uas koj tau tso koj ntxhais tuaj tos los kawm txuj kawm ci no.\""
+   ],
+   "en": [
+    "Thus Silver Tongue Boy arrived in the land of the Upper Sky King.",
+    "The Upper Sky King taught Silver Tongue Boy how to vanish, how to shapeshift, how to grow huge, how to shrink tiny,",
+    "and how to summon fire, water, mountains, and valleys. He studied for only a short while before mastering everything completely.",
+    "Then Silver Tongue Boy lifted his voice and pleaded with the King: \"Ah! Father King, I have now finished learning enough.",
+    "So I beg you to raise your eyes and look upon me for just a moment,",
+    "so that you may see that I am your son, whom you sent your daughter to fetch to learn these magical arts.\""
+   ]
+  },
+  {
+   "page": "book_106.png",
+   "hm": [
+    "Huab Tais txawm teb tub Nplaig Nyiaj hais tias: \"Aub! Tub, kuv tsa tsis tau qhov muag los saib koj.",
+    "Yog kuv tsa qhov muag los saib koj ces ntiaj teb nag los hlob hlob li.",
+    "Nyob ntsis dej yuav nyab, ces tib neeg yuav tuag tas.",
+    "Yog kuv tsa qhov muag los saib koj, sais nyob ntiaj teb dej nag los nchuav nthwv toj pob liab vog laiv.\"",
+    "Tub Nplaig Nyiaj txawm teb txiv Huab Tais hais tias: \"Aub! Txiv Huab Tais, txawm li cas los xij peem los mas.",
+    "Thov koj tsa qhov muag los ib nyuag ntsia kuv xwb ces tau lawm.\""
+   ],
+   "en": [
+    "The King answered Silver Tongue Boy, saying: \"Oh! My son, I cannot raise my eyes to look at you.",
+    "If I raise my eyes to look at you, torrential rain will pour down upon the earth.",
+    "Soon the waters will flood, and all human beings will perish.",
+    "If I raise my eyes to look at you, down on earth rain will pour in sheets and landslides will strip the hills bright red!\"",
+    "Silver Tongue Boy replied to Father King: \"Oh! Father King, let come what may.",
+    "Please raise your eyes for just one tiny glance at me, and that will be enough.\""
+   ]
+  },
+  {
+   "page": "book_106.png",
+   "hm": [
+    "Ces Huab Tais thiaj li ib nyuag tsa qhov muag los ntsia tub Nplaig Nyiaj.",
+    "Tub Nplaig Nyiaj ho tsa hlo qhov muag los ntsia ntiaj teb mas cua daj cua dub nplawm ntws.",
+    "Dej nag hlob hlob dej nag puv kwj ha tas. Toj pob liab pes vog lawm tiag lauj.",
+    "Tub Nplaig Nyiaj thiaj hais tias: \"Aub! Thov koj tsum las mas, txiv Huab Tais. Ntiaj teb neeg yuav tuag tas tiag.\"",
+    "Ces Huab Tais qaum ntuj thiaj li qi qhov muag.",
+    "Tub Nplaig Nyiaj kev kawm ntawm Huab Tais qaum ntuj mas tau tas huv si lawm.",
+    "Tab sis tshuav ntawm Huab Tais qaum ntuj Mab Dawb."
+   ],
+   "en": [
+    "So the King slightly lifted his eyes to glance at Silver Tongue Boy.",
+    "Silver Tongue Boy looked down at the earth, and fierce yellow and black storm winds whipped relentlessly.",
+    "Heavy rains poured down until every valley overflowed with floodwater, and landslides truly tore the hills raw and red.",
+    "Silver Tongue Boy cried out: \"Oh! Please stop, Father King! The people on earth will truly all die!\"",
+    "So the Upper Sky King closed his eyes.",
+    "Silver Tongue Boy's studies with the Upper Sky King were now completely finished.",
+    "However, he still had to study with the Upper Sky White Plains-Folk King."
+   ]
+  },
+  {
+   "page": "book_107.png",
+   "hm": [
+    "Tub Nplaig Nyiaj thiaj li mus kawm ntawm Huab Tais Mab Dawb.",
+    "Luag thiaj li qhia tub Nplaig Nyiaj kawm yaj ua hluav taws, yaj ua tooj ua hlau, qhia txhij qhia txhua lauj.",
+    "Tub Nplaig Nyiaj kawm tiav tas. Nws txawm hais tias:",
+    "\"Aub! Txiv Huab Tais Mab Dawb lauj! Nyiam no kuv kawm tiav lawm thiab.",
+    "Ces thov koj ua txiv tsa qhov muag ntsia kuv, tso kuv yuav mus lawm ntiaj teb lauj.\""
+   ],
+   "en": [
+    "So Silver Tongue Boy went to study with the White Plains-Folk King.",
+    "He taught Silver Tongue Boy how to turn into fire, how to turn into bronze and iron, teaching him every single secret.",
+    "When Silver Tongue Boy finished learning everything, he said:",
+    "\"Oh! Father White Plains-Folk King! Now I have finished my studies here as well.",
+    "So I beg you as a father to raise your eyes and look upon me, and then I will return down to earth.\""
+   ]
+  },
+  {
+   "page": "book_107.png",
+   "hm": [
+    "Huab Tais Mab Dawb teb hais tias: \"Aub! Me tub, kuv tsa tsis tau qhov muag los saib koj.",
+    "Yog kuv tsa qhov muag los saib koj, mas nyob ntiaj teb hluav taws yuav kub neeg tuag tas.\"",
+    "Tub Nplaig Nyiaj thiaj teb Huab Tais Mab Dawb hais tias:",
+    "\"Ab! Txiv Huab Tais lauj! Thov koj ib nyuag tsa qhov muag los saib kuv tso, es kav liam lauj.\"",
+    "Huab Tais Mab Dawb thiaj li ib nyuag tsa qhov muag los saib tub Nplaig Nyiaj.",
+    "Cas ntiaj teb mas pa taws ncho auv niab xwb lauj.",
+    "Tub Nplaig Nyiaj thiaj hais tias: \"Aub! Txiv Huab Tais Mab Dawb aw! Thov koj qi qhov muag lauj.",
+    "Yog koj tsis qi, hluav taws yuav kub neeg ntiaj teb tiag lauj.\""
+   ],
+   "en": [
+    "The White Plains-Folk King answered: \"Oh! Little son, I cannot raise my eyes to look at you.",
+    "If I raise my eyes to look at you, wildfire will scorch the earth and burn all people to death.\"",
+    "Silver Tongue Boy replied to the White Plains-Folk King:",
+    "\"Ah! Father King! Please just lift your eyes ever so slightly to look at me once, no matter what happens.\"",
+    "So the White Plains-Folk King slightly raised his eyes to look at Silver Tongue Boy.",
+    "At once, thick smoke billowed up in great clouds all across the earth!",
+    "Silver Tongue Boy cried out: \"Oh! Father White Plains-Folk King! Please close your eyes!",
+    "If you do not close them, fire will truly burn up all the people on earth!\""
+   ]
+  },
+  {
+   "page": "book_107.png",
+   "hm": [
+    "Ces zaum no tub Nplaig Nyiaj muaj txuj ci lawm lauj.",
+    "Huab Tais qaum ntuj thiab Huab Tais Mab Dawb nkawd thiaj tso Huab Tais qaum ntuj tus ntxhais Ntxawd,",
+    "xa tub Nplaig Nyiaj nqes los rau ntiaj teb. Los txog, ces tub Nplaig Nyiaj txawm nyob hauv tsev tos.",
+    "Hos tub Nplaig Kub mas nws tseem mus kawm dua puag Huab Tais Nyav Liab teb lawm, tseem tsis tau los.",
+    "Tub Nplaig Nyiaj los nyob nyob tau peb xyoos tos thiab.",
+    "Ces tub Nplaig Kub nws kawm tiav, nws li mam los. Tub Nplaig Nyiaj mas nyob hauv tsev xwb."
+   ],
+   "en": [
+    "So now Silver Tongue Boy possessed mighty magical powers.",
+    "The Upper Sky King and the White Plains-Folk King then sent the Upper Sky King's daughter Youngest",
+    "to escort Silver Tongue Boy back down to earth. Once he arrived home, Silver Tongue Boy stayed inside his house waiting.",
+    "Meanwhile, Gold Tongue Boy was still away studying in the distant land of Red Smiling King and had not yet returned.",
+    "Silver Tongue Boy stayed home and waited for three whole years.",
+    "Then Gold Tongue Boy finished his studies and finally came back, while Silver Tongue Boy simply remained at home."
+   ]
+  },
+  {
+   "page": "book_107.png",
+   "hm": [
+    "Nyob nyob muaj ib hnub, tub Nplaig Kub txawm hais rau nws niam tias:",
+    "\"Niad! Koj cab kuv tus nees no mus pub rau tij laug Nplaig Nyiaj.",
+    "Es koj tsis txhob qhia tias yog kuv muab tuaj pub rau nws no ov.",
+    "Koj cab mus txog, ces koj hais tias: 'Kuv cab tus nees no tuaj pub rau koj os, tub Nplaig Nyiaj.'",
+    "Koj muab pub nws tas, koj hle lub looj nqa los tsev nawd!\"",
+    "Ces leej niad saib zoj. Aub! Ntshai yuav muaj rog tuaj xwb lauv.",
+    "Nws txawm txais nkaus nws tus tub Nplaig Kub tus txiv nees Zag cab tuaj mus txog pem zos nplog."
+   ],
+   "en": [
+    "Time passed, and one day Gold Tongue Boy said to his mother:",
+    "\"Mother! Lead this horse of mine over and give it to Elder Brother Silver Tongue.",
+    "And do not tell him that I am the one sending it as a gift.",
+    "When you arrive leading it, just say: 'I have brought this horse to give to you, Silver Tongue Boy.'",
+    "Once you have given it to him, take off the halter and bring it back home!\"",
+    "The mother looked closely and thought, \"Oh! I fear there is surely going to be a war!\"",
+    "She took hold of her son Gold Tongue's Dragon Stallion and led it all the way up to the Lao village."
+   ]
+  },
+  {
+   "page": "book_108.png",
+   "hm": [
+    "Huab Tais nyob qaum ntuj twb tso nws tus ntxhais tuaj nyob ped tos lawm.",
+    "Tus ntxhais ntawd txia ua ib tug tib neeg zoo zoo nkauj nyob ped ntag.",
+    "Leej niad cab cab nees mus txog, tus ntxhais nws txawm nug leej niad tias:",
+    "\"Niad! Koj yuav cab tus nees kod tuaj mus dab tsi os?\"",
+    "Niam pog laus txawm teb Huab Tais tus ntxhais tias: \"Aub! Yog kuv cab tuaj mus rau tub Nplaig Nyiaj no naj.\"",
+    "Tus ntxhais nkauj Ntxawm teb hais tias: \"Aub! Koj tus txiv nees no mas zoo nkauj heev hwv.",
+    "Es koj txhob cab mus rau nws. Koj cia li muab muag rau kuv los pov.\""
+   ],
+   "en": [
+    "The King in the Upper Sky had already sent his daughter down to wait up there.",
+    "That daughter had transformed herself into a very beautiful woman waiting right there.",
+    "When the mother arrived leading the horse, the young woman asked her:",
+    "\"Mother! What are you leading that horse there for?\"",
+    "The old woman answered the King's daughter: \"Oh! I am leading it over to give to Silver Tongue Boy.\"",
+    "The Youngest Maiden daughter replied: \"Oh! This stallion of yours is extraordinarily handsome!",
+    "Don't take it to him—just sell it to me instead!\""
+   ]
+  },
+  {
+   "page": "book_108.png",
+   "hm": [
+    "Tub Nplaig Kub niam teb tus ntxhais tias: \"Aub! Mas kuv tus tub nws hais tias kom tsis txhob muag.",
+    "Yeej meem cab kom mus txog rau tub Nplaig Nyiaj no las. Ntshai kuv yuav tsis kam muag ho.\"",
+    "Huab Tais ntxhais nkauj Ntxawm hais tias: \"Ab! Tsis txhob hais li kod. Cia kuv muab ib txhiab nyiaj dawb rau koj las mas.\"",
+    "Tub Nplaig Kub niam kuj tsis kam thiab. Tus ntxhais hais tias:",
+    "\"Ab! Niam pog, tsis hais ntau li. Kuv muab kiag ib txhiab tsib nyiaj dawb rau koj ntag.\""
+   ],
+   "en": [
+    "Gold Tongue Boy's mother answered the young woman: \"Oh! My son told me not to sell it.",
+    "He told me to make sure I lead it all the way to Silver Tongue Boy. I'm afraid I cannot agree to sell it.\"",
+    "The King's Youngest Maiden daughter said: \"Ah! Don't talk like that. Let me give you one thousand pieces of white silver for it!\"",
+    "Gold Tongue Boy's mother still refused. So the young woman said:",
+    "\"Ah! Grandmother, no need to haggle further. I will give you fifteen hundred pieces of white silver right now!\""
+   ]
+  },
+  {
+   "page": "book_108.png",
+   "hm": [
+    "Ces niam pog xav xav. Ab! Muab muag, tau ib txhiab tsib nyiaj dawb.",
+    "Yog cab mus no, ho cab mus pub rau luag xwb. Xav xav muag ntag.",
+    "Muab muag kiag rau tus ntxhais lawm lauj.",
+    "Nws nqa loo ib txhiab tsib nyiaj dawb ntawd los ib me ntsis zoj xwb.",
+    "Nws xav tias: \"Ab! Tsam tus tub cem!\" Nws rov loo los tias:",
+    "\"Aub! Me ntxhais! Mas kuv tus tub nws hais tias cab kom mus txog rau tus tij laug Nplaig Nyiaj xwb.",
+    "Ab! Yog li ces kuv thov koj tso as. Thim rov rau kuv lauj.\""
+   ],
+   "en": [
+    "The old woman thought and thought: \"Ah! If I sell it, I get fifteen hundred pieces of white silver.",
+    "If I lead it on, I am only giving it away to someone else for nothing!\" After mulling it over, she decided to sell it.",
+    "She sold the horse right then and there to the young woman.",
+    "She carried those fifteen hundred pieces of white silver just a short way back,",
+    "when she thought: \"Ah! What if my son scolds me!\" So she turned right back and said:",
+    "\"Oh! Young girl! My son strictly told me to lead it all the way to his elder brother Silver Tongue.",
+    "Ah! So please forgive me—let me trade back and return your silver!\""
+   ]
+  },
+  {
+   "page": "book_108.png",
+   "hm": [
+    "Nws rov loo thim tau tus nees lawm. Tus niam pog thiaj cab zoj tus nees mus txog ntua tom tub Nplaig Nyiaj tsev.",
+    "Niam pog muab tus nees khi nkaus rau hauv qab tsev lawm.",
+    "Nws nce loo mus saum tub Nplaig Nyiaj tsev. Nws hais tias:",
+    "\"Aub! Me tub Nplaig Nyiaj, kuv cab tus txiv nees hauv qab tsev hauv tuaj pub rau koj no.\"",
+    "Tub Nplaig Nyiaj teb zoj tus pog tias: \"Aub! Koj cab tuaj pub rau kuv los ua koj tsaug ntau nawd.\"",
+    "Ces tub Nplaig Nyiaj nqes loo los xyuas tus txiv nees tas nrho."
+   ],
+   "en": [
+    "She quickly traded back and got the horse again. Then the old woman led the horse all the way to Silver Tongue Boy's house.",
+    "The old woman tied the horse securely underneath the raised house.",
+    "She climbed straight up into Silver Tongue Boy's house and said:",
+    "\"Oh! Young Silver Tongue Boy, I have led that stallion down underneath the house to give to you.\"",
+    "Silver Tongue Boy immediately replied to the old woman: \"Oh! Thank you very much for bringing it to give to me.\"",
+    "Then Silver Tongue Boy went right downstairs to inspect the stallion from head to tail."
+   ]
+  },
+  {
+   "page": "book_109.png",
+   "hm": [
+    "Tub Nplaig Nyiaj nyooj ib suab hauv qab tsav lawj los tias:",
+    "\"Aub! Yom niam pog yuad! Tus nees no mas zoo zoo nkauj kawg thiab tiag hos.\"",
+    "Tus niam pog teb tub Nplaig Nyiaj tias:",
+    "\"Awd! Zoo zoo kawg thiab las mas. Es koj nrhia hlua los khi tso kuv yuav daws txoj txee mus os.\"",
+    "Tub Nplaig Nyiaj cem ceev ceev tus niam pog tias:",
+    "\"Aub! Niam pog, koj tseem hais tias yuav daws. Yuav daws looj mus ua tus dab tsi? Koj cia li mus tsev xwb las mas.",
+    "Niag no es tseem yuav hais tias yog nees no nab.",
+    "Niag qas kwv Nplaig Kub no nws xav tuaj ua rog rau kuv xwb ntag los pov!",
+    "Nws nim qhuas tias nws muaj txuj lawm no, kuv twb paub lawm lov.\""
+   ],
+   "en": [
+    "Silver Tongue Boy let out a low hum from under the raised floor and called up:",
+    "\"Oh! Indeed, old woman! This horse truly is extraordinarily handsome!\"",
+    "The old woman answered Silver Tongue Boy:",
+    "\"Yes! It really is very handsome indeed. Now find a rope to tie it with, so I can untie the lead rope and take it home.\"",
+    "Silver Tongue Boy sharply rebuked the old woman:",
+    "\"Oh! Old woman, you're still talking about untying it! Why on earth would you untie the halter and take it? Just go on home!",
+    "You still dare to claim this huge thing is an ordinary horse!",
+    "That wretched younger brother Gold Tongue is only trying to start a war with me, isn't he?",
+    "He boasts that he has magical powers now—I already know all about it!\""
+   ]
+  },
+  {
+   "page": "book_109.png",
+   "hm": [
+    "Ces tus nees paub zoj tias, zaum no, ntshai tub Nplaig Nyiaj paub lawm thiab lauj.",
+    "Tus nees thiaj li nti tawg lawv lees ntag.",
+    "Tub Nplaig Nyiaj thiaj li mus nqa loo ib rab rauj tuaj mus tso plhuav rau hauv qab tsav lawj lawm.",
+    "Tub Nplaig Nyiaj thiaj li sam plaws rau saum txiv nees nraub qaum, ob peb niag khaub nplawg rau.",
+    "Aub! Ciav txiv nees tsis yog khiav hauv av hos ya plaws mus rau qab ntuj hauv ntuj xwb ntag lauj.",
+    "Tus txiv nees saib zoj. Ua ciav, tub Nplaig Nyiaj muaj zoo txuj heev, nws tsis poob li thiab ntag.",
+    "Tus txiv nees ya plaws los tib npug rau pem phab niag pob tsuas ua nws to tshab plaws rau sab nraum ub.",
+    "Tub Nplaig Nyiaj kuj tsis poob li thiab. Nws nyuam qhuav ntxeev hlo rau hauv qab plab xwb.",
+    "Rov loo los txog ntua tsev, Tub Nplaig Nyiaj chim hwv nws hais tias:",
+    "\"Aub! Koj nyuag kwv Nplaig Kub ntawm ko heev diam. Koj tseem yuav tuaj tua kuv thiab.\""
+   ],
+   "en": [
+    "Then the horse immediately realized that Silver Tongue Boy had seen through the trick.",
+    "The horse began thrashing and bucking wildly!",
+    "Silver Tongue Boy went straightaway to fetch a hammer and dropped it ready underneath the raised platform.",
+    "Then Silver Tongue Boy leaped right onto the stallion's back and dealt it two or three fierce lashes.",
+    "Oh! Lo and behold, the stallion did not run along the ground, but shot straight up into the air, flying across the whole sky!",
+    "The stallion glanced back—and lo, Silver Tongue Boy had mighty magic and did not fall off at all!",
+    "The stallion swooped and slammed headlong into a towering cliff wall, smashing clean through to the other side!",
+    "Still Silver Tongue Boy did not fall off; he simply flipped swiftly underneath the horse's belly!",
+    "Sweeping right back to the house, Silver Tongue Boy was furious and declared:",
+    "\"Oh! You little brother Gold Tongue are terribly bold indeed! You actually dare come trying to kill me!\""
+   ]
+  },
+  {
+   "page": "book_109.png",
+   "hm": [
+    "Tub Nplaig Nyiaj nkaus hlo tau ib rab rauj thiab ib rab txaug los twb nkaus rau ntawm tus nees nruab pliag.",
+    "Roob rauj ntxhias rau, ua nws tus txiv nees tuag kiag lawm lauj.",
+    "Tub Nplaig Nyiaj hais tias: \"Aub yauj! Kwv Nplaig Kub nws txuj ci loj nyaj tsuas kawg li no lov?",
+    "Kwv tij sawv daws nej yeej meem muab hlais noj.\"",
+    "Ces zej zog sawv daws tuaj muab niag nees hlais sib faib noj nroo ntws tas.",
+    "Tub Nplaig Nyiaj hais tias: \"Aub! Zaum no sawv daws noj tas li no, ces tas kwv Nplaig Kub tej txuj ci lawm.",
+    "Nws yuav muaj pes tsawg heev thiab nav?\""
+   ],
+   "en": [
+    "Silver Tongue Boy snatched up a hammer and a chisel and set the chisel squarely against the middle of the horse's forehead.",
+    "He struck it sharply with the heavy hammer, killing the stallion on the spot!",
+    "Silver Tongue Boy said: \"Oh ho! Is this really the full limit of Younger Brother Gold Tongue's great magic?",
+    "Come, all you kinsmen, go right ahead and slice it up to eat!\"",
+    "So all the villagers came, carved up the huge horse, shared it out, and feasted noisily until it was all gone.",
+    "Silver Tongue Boy said: \"Oh! Now that everyone has eaten it all up, that is the end of Younger Brother Gold Tongue's magic.",
+    "How much more power could he possibly have?\""
+   ]
+  },
+  {
+   "page": "book_110.png",
+   "hm": [
+    "Ces cov zej zog uas tau noj tus nees ntawd, muaj ib tug yawg laus nws noj tas,",
+    "txawm muaj ib nyuag qhov nqaij khuam nyob hauv nws tus hniav.",
+    "Nws noj tas nws txawm mus yaug ncauj nyob nram hav dej.",
+    "Txawm muaj ib nyuag ntshiv nqaij dhia rhees poob nthav hauv pas dej.",
+    "Ces ntshiv nqaij ntawm txawm mus txia ua tau ib co ntses coob coob, tau tib kwj ha. Tsis paub hais li lauj.",
+    "Tub Nplaig Nyiaj thiaj hais tias: \"Aub! Tsis tsum. Zaum no yawg kwv Nplaig Kub no nws txuj ci loj hwv lawm tiag.",
+    "Nws txia tau ua ntses los puv kwj ha tas lawm tiag.",
+    "Ces ntshai kuv yuav ua cas lauj? Ntshai kuv yuav tau txia ua ntshuab mus noj xwb ntag laub.\""
+   ],
+   "en": [
+    "Now among the villagers who ate that horse, there was an old man who finished eating",
+    "and got a tiny scrap of meat caught between his teeth.",
+    "After eating, he went down to the stream to rinse out his mouth.",
+    "That tiny shred of meat popped right out and dropped straight into a pool of water.",
+    "Instantly that scrap of meat transformed into a vast school of fish, filling an entire valley stream beyond belief!",
+    "Silver Tongue Boy then said: \"Oh! He won't stop! Younger Brother Gold Tongue's magic is truly tremendous this time.",
+    "He has actually transformed into fish filling the entire valley stream.",
+    "What shall I do now? I suppose I will just have to transform into otters and go eat them up!\""
+   ]
+  },
+  {
+   "page": "book_110.png",
+   "hm": [
+    "Tub Nplaig Nyiaj txia ntshis ua ib co ntshuab coob coob mus noj noj tas nrho cov ntses lawm thiab.",
+    "Tub Nplaig Nyiaj noj tas, nws rov los txog tsev. Cas muaj ntsis daig nws hniav ne.",
+    "Ib nyuag dig, na has dhia rhees txia ntshis zoj ua ib co niag noob yeeb ntau ntau, puv nkaus tom tag lawm thiab lauj.",
+    "Yog cov nqaij ntses txia los ua. Ces tub Nplaig Nyiaj yuav yawm los yawm tsis tas, yuav noj los noj tsis tas.",
+    "Nws txawm txia zoj ua me nas, me noog, me kab me ntsaum, npua teb dais los noj.",
+    "Noj, ib me ntsis kuj tas cov niag noob yeeb ntawd lawm thiab.",
+    "Tub Nplaig Nyiaj txawm hnyos hais tias: \"Aub! Nyuag kwv Nplaig Kub ntawd nws khav diam ua nws txuj ci tas li no lawm lov.\""
+   ],
+   "en": [
+    "Silver Tongue Boy instantly turned into a huge pack of otters and ate up every single one of those fish as well.",
+    "When Silver Tongue Boy finished eating, he returned home—and lo, a bit of fish was stuck in his teeth!",
+    "He picked at it slightly, and lo and behold, it popped right out and transformed into a vast heap of poppy seeds, covering the whole yard!",
+    "It was the fish flesh transforming again. Try as Silver Tongue Boy might to sweep them up or eat them, he could never finish them all.",
+    "So he transformed himself into little mice, little birds, tiny bugs and ants, wild boars, and bears to eat them.",
+    "They ate and ate, and in a short while every last one of those poppy seeds was gone too.",
+    "Silver Tongue Boy then mocked him, saying: \"Oh! That boastful little brother Gold Tongue—surely his magic is all used up now!\""
+   ]
+  },
+  {
+   "page": "book_110.png",
+   "hm": [
+    "Ces tub Nplaig Nyiaj ho txia ntshis ua ib tug ntsaum, nkag nkag dua ntais rau hauv ib lub nyuag qhov av lawm thiab.",
+    "Ib me ntsis zoj xwb, tub Nplaig Kub txawm siv txia zoj ua ib tug miv nyooj miaws mios tuaj thiab.",
+    "Tub Nplaig Nyiaj hais tias: \"Yaid! Kwv Nplaig Kub no nws nim heev hwv lawm thiab las.\"",
+    "Tub Nplaig Nyiaj xav xav thiab hais ntxiv tias: \"Tam tseeb! Cia kuv sim ntxias nyuag miv no saib!\"",
+    "Tub Nplaig Nyiaj khaws nkaus tau ib lub nyuag hnab los cuab miv.",
+    "Ib me ntsis niag miv nkag los noj taum paj.",
+    "Tub Nplaig Nyiaj muab lub niag hnab looj nkaus rau. Nws muab ncauj hnab khi zawm nkaus lawm thiab lauj.",
+    "Tub Nplaig Nyiaj hais tias: \"Aub! Zaum no kuv muab los pov rau hauv yias niag dej kub,",
+    "mas kom kwv Nplaig Kub txuj ci tas xwb lov.\"",
+    "Yawg muab niag miv pov rhees rau hauv yias niag dej. Miv nti nti, miv tuag kiag lawm lauj."
+   ],
+   "en": [
+    "Then Silver Tongue Boy swiftly turned into an ant and crawled all the way deep inside a tiny hole in the earth.",
+    "In just a moment, Gold Tongue Boy quickly transformed into a cat, prowling up meowing, \"Meow, meow!\"",
+    "Silver Tongue Boy said: \"Whoa! Younger Brother Gold Tongue really is formidable!\"",
+    "Silver Tongue Boy thought hard and added: \"Truly now! Let me try luring this little cat and see!\"",
+    "Silver Tongue Boy grabbed a sack to set a trap for the cat.",
+    "Before long, the big cat crept in to eat the fresh bean curd bait.",
+    "Silver Tongue Boy snapped the big sack right over it and tied the mouth of the sack tightly shut!",
+    "Silver Tongue Boy said: \"Oh! This time I will throw it into a giant cauldron of boiling water,",
+    "so that Younger Brother Gold Tongue's magic ends once and for all!\"",
+    "He hurled the big cat straight into the giant cauldron of boiling water. The cat thrashed and struggled, and died on the spot."
+   ]
+  },
+  {
+   "page": "book_111.png",
+   "hm": [
+    "Ces tus tub Nplaig Kub nws rov loo mus txog tsev. Nws txawm sau ib tsab ntawv tuaj hais tias:",
+    "\"Aub! Nyem no, tij laug Nplaig Nyiaj, kuv tuaj sim koj me ntsis xwb.",
+    "Tiam sis koj txuj ci los kuj loj heev lawm thiab.",
+    "Ces hais rau koj tso: txog lub hli no tim kaum tsib, wb yuav ua rog nawd!",
+    "Rau qhov tias koj muaj txuj ci zoo lawm.",
+    "Thiab thaud wb twb noj dua nqaij haus dua cawv los lawm hais tias yog koj niam koj txiv lawv yuav ntaus koj tua koj los kuv pab.",
+    "Yog kuv niam kuv txiv lawv yuav ntaus kuv los tua kuv los koj pab no.",
+    "Mas nyiam no koj siab phem. Thaud, kuv niam kuv txiv lawv yuav tua kuv, kuv tuaj hu, los koj tsis pab kuv li.",
+    "Mas kuv thiaj li tau khiav lawm. Zaum no hais rau koj nawd: txog hnub kaum tsib, koj yeej meem npaj koj tej txuj ci.",
+    "Koj cia li tuaj lawm pem tiaj, wb yeej yuav sib tua xwb xwb nawd!\""
+   ],
+   "en": [
+    "Then Gold Tongue Boy returned straight back to his own house, and he wrote a letter sending word:",
+    "\"Oh! Just now, Elder Brother Silver Tongue, I only came to test you a little bit.",
+    "Yet your magical power truly is mighty as well.",
+    "So I am giving you notice: on the fifteenth day of this month, we two shall go to war!",
+    "For you now possess great magic.",
+    "And long ago we shared meat and drank liquor together, swearing that if your mother and father tried to beat or kill you, I would help you,",
+    "and if my mother and father tried to beat or kill me, you would help me.",
+    "Yet you were cold-hearted. Back when my mother and father were about to kill me, I came calling, and you did not help me at all.",
+    "That is why I had to flee away. Now hear my warning: when the fifteenth day arrives, make sure you prepare all your magical powers.",
+    "Come right up to the open plain, for we two are definitely going to fight to the finish!\""
+   ]
+  },
+  {
+   "page": "book_111.png",
+   "hm": [
+    "Ces txog hnub kaum tsib lauj! Ob kwv tij txawm tuaj mus sib tua.",
+    "Nkawd sib tua tau peb hnub peb hmos ov.",
+    "Koj tib ntag kuv caj dab tu nrho, los txuas nkaus li qhov qub.",
+    "Kuv ho tib ntag koj caj dab tu nrho, los txuas nkaus xwb lauj.",
+    "Nkawd ob kwv tij sib tua li cas los tsis muaj tus yeej tsis muaj tus swb li."
+   ],
+   "en": [
+    "Then the fifteenth day arrived! The two brothers came out to do battle.",
+    "They fought each other for three days and three nights!",
+    "One would slice the other's neck clean through with a single stroke, yet it instantly joined right back together as before.",
+    "The other would slice his brother's neck clean through in return, yet it instantly joined right back together too!",
+    "No matter how hard the two brothers fought, neither could win and neither was defeated."
+   ]
+  },
+  {
+   "page": "book_111.png",
+   "hm": [
+    "Huab Tais nyob qaum ntuj nws hais tias: \"Ab! Zaum no, ob kwv tij no yog tsis muaj ib tug yeej tug swb,",
+    "mas yeej yuav sib tua tas li xwb lauj. Ntshai yuav ua rog tas niaj tas xyoo.",
+    "Ntshai yuav tau tso kuv ntxhais nkauj Ntxawm mus pab tub Nplaig Nyiaj lauj. Rau qhov kuv tau coj nws tuaj kawm ntawm kuv.\"",
+    "Ces Huab Tais qaum ntuj thiaj tso nws ntxhais nkauj Ntxawm los nyob pem liaj tos.",
+    "Ib me ntsis tub Nplaig Nyiaj rov tuaj txog ped. Tus ntxhais txawm hais tias:",
+    "\"Aub! Tub Nplaig Nyiaj, nyiam no koj tsis yeej, mas koj rov teem dua caij no nawd.",
+    "Cia kuv nrog koj mus tom tsev, es wb mus ntes ib tug dev los tua.",
+    "Muab cov ntshav los pleev koj rab ntaj tas. Mas rov tuaj tua koj kawg yeej xwb nawd.\""
+   ],
+   "en": [
+    "The King in the Upper Sky said: \"Ah! Now, if neither of these two brothers wins or loses,",
+    "they will just keep fighting forever! I fear they will wage war year in and year out.",
+    "I had better send my Youngest Maiden daughter down to help Silver Tongue Boy, since I was the one who brought him up to study with me.\"",
+    "So the Upper Sky King sent his Youngest Maiden daughter down to wait up by the rice fields.",
+    "Before long, Silver Tongue Boy came back up there, and the young woman said:",
+    "\"Oh! Silver Tongue Boy, since you have not won today, set another time to resume the fight.",
+    "Let me go back to your house with you, and we two will catch a dog and slaughter it.",
+    "Smear its blood all over your sword, and when you come back to fight, you are guaranteed to win!\""
+   ]
+  },
+  {
+   "page": "book_111.png",
+   "hm": [
+    "Ces hnub ntawd tub Nplaig Nyiaj tua ib hnub tsaus ntuj kuj tsis yeej thiab.",
+    "Tub Nplaig Nyiaj thiaj hais tias: \"Aub! Hais li no rau koj, kwv Nplaig Kub. Cia tag kis wb so ib hnub thiab tso.",
+    "Lwm hnub tav li hnub ntseg, wb mam li rov tuaj sib tua dua los pos yuad?\""
+   ],
+   "en": [
+    "That day, Silver Tongue Boy fought all day until dusk and still could not win.",
+    "So Silver Tongue Boy said: \"Oh! Listen to this, Younger Brother Gold Tongue. Let us rest tomorrow for a day first.",
+    "Then the day after tomorrow, around midday, shall we come back and fight again?\""
+   ]
+  },
+  {
+   "page": "book_112.png",
+   "hm": [
+    "Ces hnub ntawd Ntxawm thiab tub Nplaig Nyiaj nkawd rov los txog tsev.",
+    "Nkawd txawm nrhiav tsuag tsuag tau ib tug dev los tua kiag, cug tau ib niag raj ntshav.",
+    "Rov txog hnub mus sib tua. Ntxawm nyob ntawm ib sab, tuav rawv raj niag ntshav dev.",
+    "Hos tub Nplaig Nyiaj thiab tub Nplaig Kub nkawd sib tua sib tua. Ib ntsis tsis muaj tug yeej tug swb li.",
+    "Ces ob tug nqhis dej lawm. Nkawd txawm muab nkawd ob rab ntaj tso tseg khiav mus haus dej lawm.",
+    "Ntxawm thiaj li muab tub Nplaig Nyiaj rab ntaj los pleev ntshav dev tsuag tsuag rau tas nrho.",
+    "Ces ib me ntsis ob tug haus dej tas, rov loo los sib tua dua.",
+    "Tub Nplaig Kub tib ntag rau tub Nplaig Nyiaj tu nrho rov txuas nkaus rau lawm.",
+    "Hos tub Nplaig Nyiaj tib tag rau tub Nplaig Kub tu nrho rov los txuas tsis tau lawm lauj."
+   ],
+   "en": [
+    "So that day Youngest and Silver Tongue Boy went back home.",
+    "They quickly found a dog, slaughtered it at once, and caught a big bamboo tube full of its blood.",
+    "When the day came to fight again, Youngest stayed off to one side, holding tight to the big tube of dog's blood.",
+    "Meanwhile, Silver Tongue Boy and Gold Tongue Boy fought and fought, and for a while neither won nor lost.",
+    "Then both of them grew thirsty, so they laid their two swords aside and ran off to drink water.",
+    "At once, Youngest took Silver Tongue Boy's sword and hurriedly smeared it completely with dog's blood.",
+    "A moment later, the two finished drinking and hurried right back to resume fighting.",
+    "Gold Tongue Boy struck Silver Tongue Boy a clean blow that severed him, yet he joined right back together.",
+    "Then Silver Tongue Boy struck Gold Tongue Boy a clean blow that severed him—and he could no longer join back together!"
+   ]
+  },
+  {
+   "page": "book_112.png",
+   "hm": [
+    "Ces tus kwv Tub Nplaig Kub thiaj tsa hlo suab thov tias:",
+    "\"Aub! Nyiam no, koj yog tij, koj yeej xub yug dua kuv thiab.",
+    "Ces nyiam no kuv los thov koj lauj. Thov koj tsis txhob tua kuv tso wb los ua kwv ua tij sib hlub mus lauj.\""
+   ],
+   "en": [
+    "Then the younger brother, Gold Tongue Boy, lifted his voice and pleaded:",
+    "\"Oh! Truly, you are the elder brother, and you were indeed born before me.",
+    "So now I beg you for mercy! Please do not kill me—let us live on as brothers who love each other!\""
+   ]
+  },
+  {
+   "page": "book_112.png",
+   "hm": [
+    "Ces ob tug thiaj li tsis sib tua. Nkawd thiaj tau tso tseg.",
+    "Nkawd thiaj rov los sib tham. Ces tub Nplaig Kub hais tias:",
+    "\"Ua li, yog vim li cas? Wb no, twb noj dua nqaij haus dua cawv los lawm hais tias wb yuav sib pab no.",
+    "Ua li cas kuv niam kuv txiv lawv yuav tua kuv, koj ho tsis pab?\""
+   ],
+   "en": [
+    "So the two of them stopped fighting and laid down their quarrel.",
+    "They came back together to talk, and Gold Tongue Boy asked:",
+    "\"Tell me, why was it? We two had shared meat and drunk liquor together, swearing that we would help each other.",
+    "Why was it that when my mother and father were about to kill me, you did not help me?\""
+   ]
+  },
+  {
+   "page": "book_112.png",
+   "hm": [
+    "Tub Nplaig Nyiaj thiaj li teb hais tias: \"Aub! Kwv Nplaig Kub, lub caij koj hu kuv ntawd, mas kuv tsis nyob hauv tsev lawm.",
+    "Kuv tseem tab tom mus da dej lawm nev!",
+    "Ces koj hu, tsis pom kuv, koj txawm tu siab hais tias yog kuv tsis xav pab koj.",
+    "Tab sis yog kuv tsis nyob hauv tsev lawd. Kuv nyob tom hav dej.",
+    "Kuv yeej hnov koj hu kuv thiab tiag las mas. Kuv twb khiav khiav tam sim ntawd lod.",
+    "Tab sis nrhiav qhov twg los tsis pom koj li lawm nev. Kuv kuj tos tos tau ib ntus ntev loo, kuj tsis pom koj li.\""
+   ],
+   "en": [
+    "Silver Tongue Boy then answered: \"Oh! Younger Brother Gold Tongue, at the time you called for me, I was not at home.",
+    "I was right in the middle of bathing!",
+    "So when you called and did not see me, you felt hurt and thought I did not want to help you.",
+    "It was only because I was not in the house—I was down by the stream.",
+    "I truly did hear you calling me too, and I ran back straightaway!",
+    "But no matter where I searched, I could not find you anywhere. I even waited for a long stretch of time, yet I never saw you.\""
+   ]
+  },
+  {
+   "page": "book_112.png",
+   "hm": [
+    "Tub Nplaig Kub thiaj li hais tias: \"Tij laug Nplaig Nyiaj, kuv hu hu koj tsis pom koj los,",
+    "ces kuv thiaj li tau khiav mus rau puag Huab Tais Nyav teb lawm nev!\"",
+    "Ces nkawd ob kwv tij rov los ua neej sib hlub luag lis ntxhub, ib yig luag li ntxhi tsis muaj tag."
+   ],
+   "en": [
+    "Gold Tongue Boy then said: \"Elder Brother Silver Tongue, I called and called for you and did not see you come,",
+    "so I fled all the way to the land of Smiling King!\"",
+    "And so the two brothers returned to live their lives loving one another with joyful laughter, one household smiling gently together without end."
+   ]
+  }
+ ]
+}

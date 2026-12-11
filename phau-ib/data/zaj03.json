@@ -1,0 +1,926 @@
+{
+ "slug": "zaj03",
+ "title_hm": "Zaj 3: Nyuj Qus Thiab Mos Swm Xeeb Ua Rog",
+ "title_en": "Wild Bull and Gentle Familiar Heart Go to War",
+ "author": "Yaj Vam Tuam",
+ "names_literal": true,
+ "names": {
+  "Nyuj Qus": "Wild Bull",
+  "Mos Swm Xeeb": "Gentle Familiar Heart (?)",
+  "Mos Sij Xeeb": "Gentle Constant Heart (?)",
+  "Xib Hwb Hauj Sam": "Master Buddhist Monk",
+  "Zaj Laug": "Old Dragon",
+  "Xeev Laus": "Awakened Elder (?)",
+  "Yawg Xeev": "Grandfather Awakened (?)",
+  "Yawg Xeev Laus": "Grandfather Awakened Elder (?)",
+  "Mum Phas": "Master Hunter (?)",
+  "Zaj Teb": "Dragon Land",
+  "Yaj Ceeb": "World of the Living",
+  "Nruab Yeeb": "Underworld",
+  "Qaum Ntuj": "Upper Sky"
+ },
+ "segments": [
+  {
+   "page": "book_032.png",
+   "rotate": false,
+   "silent": true,
+   "duration": 5.0
+  },
+  {
+   "page": "book_034.png",
+   "hm": [
+    "Puag thaum ub ov, ntuj tsim nyuj qus los os, txawm muaj ib tug maum nyuj qus yug tau ib tug me nyuam phaw.",
+    "Ces tus phaw ntawd hlob los lauj! Nws txawm kav kiag pab maum nyuj qus ntawd, tsis pub yug tau ib tug phaw li lawm lauj!",
+    "Yug tau tus twg yog phaw mas niag heev laus ntawd txawm muab nrau tuag lawm.",
+    "Yog maum mas thiaj li tseg xwb.",
+    "Nyob nyob li ntawd tau ib ntus, muaj ib niag pab maum nyuj qus lawm xwb, kawg muaj ib tug phaw laus ntawd xwb lauj!"
+   ],
+   "en": [
+    "Long ago, when Heaven first created wild bulls, a wild cow gave birth to a male calf.",
+    "Then that bull grew up! He took charge of that herd of wild cows and would not allow a single male calf to live!",
+    "Whenever a male calf was born, that fierce old bull would gore it to death.",
+    "Only if it was female would he spare it.",
+    "Living on like that for a while, there was only a huge herd of wild cows, with just that one old bull!"
+   ]
+  },
+  {
+   "page": "book_034.png",
+   "hm": [
+    "Ces txawm muaj ib tug maum nyuj qus txawm xeeb tau ib plab me nyuam lauj!",
+    "Tus maum nyuj qus ntawd txawm paub hais tias, nws plab me nyuam mas yeej yog phaw xwb xwb li lauj!",
+    "Ces tus maum nyuj qus ntawd txawm khiav lawm. Khiav mus nyob rau ib lub hav muaj zaub zoo thiab.",
+    "Txawm mus xya tau ib tug me nyuam phaw nyuj qus tiag lauj!",
+    "Ces niag maum nyuj qus coj mus noj noj zaub. Tus me nyuam hlob tiav txiv nyuj lawm."
+   ],
+   "en": [
+    "Then one of the wild cows became pregnant with a calf!",
+    "That wild cow knew for certain that the calf in her belly was definitely a bull!",
+    "So that wild cow ran away. She fled to live in a valley with rich grass.",
+    "And indeed she gave birth to a male wild bull calf!",
+    "Then the mother wild cow led him out to graze and graze on grass, until the calf grew into a full-grown bull."
+   ]
+  },
+  {
+   "page": "book_034.png",
+   "hm": [
+    "Tus me nyuam txawm taij nws niam hais tias: \"Niad! Ua li koj yug tau kuv los, kuv hlob li no, kuv tsis tau pom kuv txiv ib pliag li.",
+    "Koj coj kuv mus xyuas kuv txiv yuad?\"",
+    "Leej niam txawm teb tias: \"Aub! Me tub, koj yuav mus xyuas tau koj txiv nav!",
+    "Koj txiv mas heev xab heev xu li. Koj yeej mus xyuas tsis tau koj txiv ib zaug li nawd!\"",
+    "Tus me nyuam txawm hais tias: \"Ab! Niam no kuv twb hlob lawm, kuv xav pom kuv txiv dhau hwv lawm hos niad!\"",
+    "Ces leej niam thiaj hais tias: \"Yog koj xav pom koj txiv hwv mas koj yuav tsum mus kawm taw tes tso.\"",
+    "Tus tub teb tias: \"Ua koj kom kuv mus kawm taw tes, yuav kawm zoo li cas?\""
+   ],
+   "en": [
+    "Then the young bull pleaded with his mother, saying: \"Mother! Ever since you gave birth to me and I grew this big, I have never seen my father even once.",
+    "Will you take me to visit my father?\"",
+    "His mother answered: \"Oh! Little son, how could you ever go visit your father!",
+    "Your father is dreadfully fierce and savage. You can never go visit your father, not even once!\"",
+    "The young bull said: \"Ah! Now I am already grown, and I want to see my father so very much, Mother!\"",
+    "So his mother said: \"If you want to see your father so badly, you must first go train your fighting skills.\"",
+    "The son answered: \"If you tell me to go train my fighting skills, how should I train?\""
+   ]
+  },
+  {
+   "page": "book_035.png",
+   "hm": [
+    "Leej niam hais tias: \"Koj mus nram tsob niag txiv lws zoov nrad.",
+    "Koj mus tib ncaws kub rau tsob txiv lws zoov, poob tsawg lub los mas koj xuas ntsis kub txais tau tas nrho.",
+    "Tsis pub ib lub poob li no mas kuv mam coj koj mus xyuas koj txiv nawd.",
+    "Yog tias koj mus tib theev kub rau, txiv lws zoov poob los koj txais tsis raug li, no ces tsis hais yuav mus xyuas koj txiv li.",
+    "Nyob tsam koj txiv muab koj nrau tuag xwb.\""
+   ],
+   "en": [
+    "His mother said: \"Go down to that great wild pomelo tree down there.",
+    "Thrust your horns once against the wild pomelo tree, and however many fruits fall, you must catch every single one on the tips of your horns.",
+    "If you do not let a single one drop to the ground, then I will take you to visit your father.",
+    "But if you strike it with your horns and fail to catch the falling pomelos, then do not even speak of going to visit your father,",
+    "lest your father simply gore you to death.\""
+   ]
+  },
+  {
+   "page": "book_035.png",
+   "hm": [
+    "Ces tus me nyuam nyuj txawm mus txog nram tsob txiv lws zoov.",
+    "Mus tib theev kub rau tsob txiv poob pig poog ntag, twb tsis nco txais tau ib lub li, twb poob tag rau hauv av lawm.",
+    "Ces tus me nyuam niaj hnub mus kawm ntag lauj! Nws mus kawm kawm tau ib xyoo nkaus. Nws thiaj li kawm tiav tag.",
+    "Ces nws txawm rov mus tib theev kub rau tsob txiv lws zoov,",
+    "poob pes tsawg lub los los nws tig loo mus txais, cas chob tau tas nrho huv tib si saum nws tus ntsis kub lawm ntag lauj!",
+    "Tus me nyuam thiaj rov los taij nws niam hais tias: \"Aub! Niam lauj! Kuv txais tau tas nrho lawm ntag lauj!",
+    "Zaum no koj coj kuv wb mus xyuas kuv txiv lauj!\""
+   ],
+   "en": [
+    "So the young bull went down to the wild pomelo tree.",
+    "He struck it once with his horns, and the fruits rained down thud, thud; he did not manage to catch even a single one, and they all fell straight to the ground.",
+    "So every single day the young bull went to practice! He practiced and practiced for one full year, until at last he mastered it completely.",
+    "Then he went back and struck the wild pomelo tree once with his horns;",
+    "however many fruits fell, he whirled around to catch them, and impaled every single one of them right on the tip of his horn!",
+    "So the young bull went back and pleaded with his mother, saying: \"Oh! Mother! I caught every single one of them!",
+    "Now take me along so we can go visit my father!\""
+   ]
+  },
+  {
+   "page": "book_035.png",
+   "hm": [
+    "Leej niam tseem teb tias: \"Aub! Tsis tau tau thiab me tub. Nyuam qhuav npaum li koj xwb yuav mus mus tau nad.",
+    "Koj txiv txawj txawj li tiag hos! Yog ua cas los koj yuav kom kuv coj koj mus xyuas koj txiv no, mas, koj mus lawm tim tsob kav theej tid.",
+    "Koj tib ncaws kub rau, ho yog nws tawg kiag ua yim txauj no mas kuv mam coj koj mus xyuas koj txiv.",
+    "Yog tsis tawg ua yim txauj mas tsis thas mus twb tau.\""
+   ],
+   "en": [
+    "His mother still answered: \"Oh! Still not yet, little son. With only as much skill as you have now, how could you possibly go!",
+    "Your father is truly skilled! If you insist that I take you to visit your father, then go over to that rattan clump over there.",
+    "Thrust your horns into it once; if it splits cleanly into eight strips, then I will take you to visit your father.",
+    "If it does not split into eight strips, there is no point going at all.\""
+   ]
+  },
+  {
+   "page": "book_035.png",
+   "hm": [
+    "Ces tus tub thiaj mus txog ntua tid. Nws tib ncaws kub rau txoj niag kav theej.",
+    "Txoj kav theej nyuam qhuav plam plaws xwb. Ib txaug twb tsis tawg.",
+    "Leej niam hais tias: \"Aub! Me tub, koj twb nrau tsis tawg txoj kav theej las, yuav ua cas koj thiaj yuav mus xyuas tau koj txiv?\"",
+    "Ces tus tub niaj hnub mus kawm lauj! Kawm kawm tau ib xyoos nkaus thiab.",
+    "Tus tub txawm mus tib ncaws kub rau txoj kav theej tawg rhe ua plaub txaug xwb.",
+    "Tus tub rov hais rau leej niam tias: \"Aub! Niad, niam no kuv tib ncaws kub txoj kav theej tawg kiag ua plaub txaug lawm. Koj coj kuv mus lauj!\""
+   ],
+   "en": [
+    "So the son went straight over there and thrust his horns once at the great rattan stem.",
+    "The rattan stem simply slipped right aside—not even a single strip split.",
+    "His mother said: \"Oh! Little son, you cannot even split the rattan stem with your horns; how will you ever be able to go visit your father?\"",
+    "So the son practiced day after day! He practiced and practiced for another full year.",
+    "Then the son thrust his horns once at the rattan stem, and it split cleanly into only four strips.",
+    "The son went back and told his mother: \"Oh! Mother, now with one thrust of my horns the rattan stem split right into four strips. Take me to him!\""
+   ]
+  },
+  {
+   "page": "book_036.png",
+   "hm": [
+    "Leej niam teb tias: \"Aub! Tsis tau tau. Yog koj mus nrau tawg ua yim txauj mas li coj koj mus.",
+    "Yog tsis tawg ua yim txauj mas koj yeej mus fim tsis tau koj txiv li ntag nawd!\"",
+    "Tus tub rov mus kawm kawm tau ib xyoo ntxiv thiab lauj! Nws thiaj rov mus txog tim tsob kav theej.",
+    "Nws tib tib ncaws kub rau txoj kav theej cav tawg rhe ua yim txauj lawm ntag lauj!",
+    "Ces tus tub rov los txog, nws los hais rau nws niam tias: \"Niam lauj! Niam no kuv nrau tawg lawm. Koj coj kuv mus xyuas kuv txiv lauj!\""
+   ],
+   "en": [
+    "His mother answered: \"Oh! Not yet. Only when you gore it into eight strips will I take you.",
+    "If it does not split into eight strips, you truly cannot face your father!\"",
+    "The son went back and practiced for one more full year! Then he returned to the rattan clump.",
+    "He gave the rattan stem a single thrust of his horns, and sure enough it split cleanly into eight strips!",
+    "So the son returned and said to his mother: \"Mother! Now I have split it with my horns. Take me to visit my father!\""
+   ]
+  },
+  {
+   "page": "book_036.png",
+   "hm": [
+    "Leej niam tseem hais tias: \"Tsis tau thiab, me tub. Koj nyuam qhuav nyob li kod xwb, koj yuav mus xyuas tau koj txiv nad?",
+    "Koj txiv heev heev li tiag hos. Tiam sis, nyiam no koj kawm tau ob yam lawm, mas tshuav ib yam ntxiv thiab.",
+    "Yog tias koj kom kuv coj koj mus xyuas koj txiv no, koj tso quav koj tig loo los tib ncaws kub chob nkaus koj tawb quav ntag no,",
+    "mas kuv mam li coj koj mus xyuas koj txiv nawd!",
+    "Yog tias koj tso quav, koj tig loo los tib ncaws kub rau tsis raug koj tawb quav mas tsis mus los tau.\""
+   ],
+   "en": [
+    "His mother still said: \"Still not yet, little son. With only what you have done so far, how could you go visit your father?",
+    "Your father is truly fearsome. However, now you have mastered two skills, and only one more remains.",
+    "If you want me to take you to visit your father, you must drop dung, whirl straight around, and thrust your horn to pierce your falling pile of dung in midair—",
+    "only then will I take you to visit your father!",
+    "If you drop dung, spin around to strike with your horn, and miss your pile of dung, then you had better not go.\""
+   ]
+  },
+  {
+   "page": "book_036.png",
+   "hm": [
+    "Ces tus tub thiaj li mus tso quav poob nthav, nws xuas tib ncaws kub rau tsis raug, quav twb poob tag rau hauv av lawm.",
+    "Ces leej tub mus kawm kawm tau rau lub hlis thiab thiaj kawm tau lauj!",
+    "Nws mus txog nram tiaj. Nws tso quav poob nthav tig loo los tib ncaws kub rau chob nkaus lawm ntag lauj!",
+    "Leej tub thiaj li los hais rau leej niam tias: \"Aub! Niam lauj! Nyiam no mas kuv kawm tau lawm. Koj coj kuv mus xyuas kuv txiv lauj!\"",
+    "Leej niam hais tias: \"Koj kawm tau lawm tiag ntag.\" Tus tub teb tias: \"Aub! Kuv kawm tau lawm tiag ho, niad.\"",
+    "Leej niam hais tias: \"Yog li koj sim ua rau kuv saib saib?\"",
+    "Ces tus tub thiaj li tso quav kiag nws tig loo los tib ncaws kub rau chob nkaus rau nws tawb quav lawm tiag lauj!",
+    "Leej niam thiaj li coj tus tub mus. Mus lub roob dhau lub roob. Mus mus txog ntua leej txiv lub tshav zaub ntag lauj!"
+   ],
+   "en": [
+    "So the son went and dropped dung straight down, and swung his horn to strike it, but missed—the dung had already fallen all the way to the ground.",
+    "So the son practiced and practiced for six more months before he mastered it!",
+    "He went down to the meadow, dropped dung straight down, whirled right around, and thrust his horn to pierce it cleanly in midair!",
+    "The son came back and said to his mother: \"Oh! Mother! Now I have mastered it. Take me to visit my father!\"",
+    "His mother asked: \"You have truly mastered it?\" The son answered: \"Oh! I truly have mastered it, Mother.\"",
+    "His mother said: \"Then try doing it for me to see?\"",
+    "So the son dropped dung at once, whirled right around, and thrust his horn straight through his falling pile of dung!",
+    "Then his mother led her son away. They crossed mountain after mountain, traveling on until they arrived right at his father's grazing ground!"
+   ]
+  },
+  {
+   "page": "book_037.png",
+   "hm": [
+    "Leej niam thiab tus tub nyuam qhuav mus txog puag pem no xwb, nkawd ntsia nram tiaj cas, tib niag tiaj maum.",
+    "Hos muaj ib tug phaw mas loj loj dub ncib tsuas tias plav yeev xwb ntag.",
+    "Ces leej niam thiaj hais tias: \"Me tub, koj txiv mas yog tus nrad ntag nawd!\"",
+    "Leej txiv txawm siv pom nkawd lawm lauj! Nws txawm zas zis hos kes tes kes taw nrad tuaj ntag lauj!",
+    "Leej tub txawm zas kes tes kes taw pem no mus thiab ntag.",
+    "Leej niam txawm khiav khiav mus xyaw pab niag maum nyuj coob coob lawm."
+   ],
+   "en": [
+    "Scarcely had mother and son arrived up on the ridge when they looked down into the meadow, and lo, the entire vast meadow was filled with wild cows.",
+    "And among them was one bull, enormous and pitch-black, looming huge and imposing.",
+    "Then the mother said: \"Little son, that one down there is indeed your father!\"",
+    "Right away the father spotted them! He squared off, scraping and pawing the earth with his hooves as he charged up from below!",
+    "The son likewise squared off, pawing the ground with his hooves as he charged down from above.",
+    "The mother hurried away and mingled into the great herd of wild cows."
+   ]
+  },
+  {
+   "page": "book_037.png",
+   "hm": [
+    "Ces leej txiv thiab leej tub txawm sib nraus lauj! Nrau li cas los sib nrawg xwb. Txawj tes taw ib yam nkaus.",
+    "Leej txiv saib zoj cas tus tub no yuav heev ua luaj thiab. Nws thiaj nug tias:",
+    "\"Ua li, me tub koj mus kawm qhov twg los? Cas koj yuav nrau heev ua luaj?\"",
+    "Leej tub teb hais tias: \"Txiv lauj! Kuv mas kawm ntawm Xib Hwb Hauj Sam los xwb.\"",
+    "Leej tub nug leej txiv tias: \"Ua li txiv, koj kawm qhov twg los tiag, thov koj tsum los pov!",
+    "Cas koj xij yuav nrau kuv? Kuv yog koj tus tub tiag laiv!\"",
+    "Leej txiv tias: \"Kuv tsum tsis tau nawd! Koj yog ib tug phaw lawm, mas kuv yeej yuav muab koj nrau kom koj tuag xwb xwb li nawd!",
+    "Yog koj tsis tuag mas kuv yeej tsis zoo siab li ntag.\""
+   ],
+   "en": [
+    "Then father and son locked horns in battle! No matter how hard they butted, they were completely evenly matched, equally skilled in every move.",
+    "The father looked closely, amazed at how fierce this young bull was, and asked:",
+    "\"Tell me, little son, where did you go to train? How is it that you fight so fiercely?\"",
+    "The son answered: \"Father! I only trained under Master Buddhist Monk.\"",
+    "The son asked his father: \"And Father, where did you truly train? Please stop fighting now!",
+    "Why do you keep trying to gore me? I am truly your own son!\"",
+    "The father said: \"I cannot stop! Since you are a male bull, I am bound to gore you until you are dead!",
+    "Unless you are dead, I will never be satisfied.\""
+   ]
+  },
+  {
+   "page": "book_037.png",
+   "hm": [
+    "Ces leej txiv thiab leej tub sib nraus sib nraus tau peb hnub lauj! Leej txiv laus lawm thiab nws zog ntaug me ntsis lawm.",
+    "Leej txiv rov nug tias: \"Ua li tub, koj kawm qhov twg los tiag?\"",
+    "Leej tub hais tias: \"Txiv, kuv mas kawm ntawm Xib Hwb Hauj Sam los tiag.\"",
+    "Leej tub rov nug tias: \"Ua li ne txiv, koj ho kawm qhov twg los thiab?\"",
+    "Leej txiv teb hais tias: \"Kuv ua txiv, kuv kawm ntawm kuv lub qhov quav los ntag.",
+    "Koj es kawm ntawm Xib Hwb Hauj Sam los xwb, es koj yuav los nrau kuv.",
+    "Kuv no tso quav poob ntag, kuv tig loo los tib ncaws kub chob nkaus kuv tawb quav nad!\"",
+    "Ces leej tub txawm tib ncaws kub rau leej txiv qhov quav, leej txiv tuag kiag lawm lauj!",
+    "Leej txiv tuag lawm ov, leej tub txawm kav pab niag maum nyuj ntawd tau ib ntus lauj!"
+   ],
+   "en": [
+    "So father and son fought and fought with their horns for three days! The father was old, and his strength had begun to fade a little.",
+    "The father asked again: \"Tell me, son, where did you really train?\"",
+    "The son said: \"Father, I truly trained under Master Buddhist Monk.\"",
+    "The son asked in return: \"And what about you, Father—where did you train?\"",
+    "The father answered: \"As for me, your father, I learned from my own backside!",
+    "You only trained under Master Buddhist Monk, yet you dare come fight me.",
+    "As for me, when I drop dung, I whirl straight around and thrust my horn right through my falling pile of dung!\"",
+    "At that, the son thrust his horn straight into his father's rear, and his father died on the spot!",
+    "Once his father was dead, the son took charge of that great herd of wild cows for a time!"
+   ]
+  },
+  {
+   "page": "book_038.png",
+   "hm": [
+    "Txawm muaj ib tug Mum Phas Hmoob hu ua Mos Swm Xeeb. Nws ib tug neeg tua nqaij, txawm tuaj mus yos tua pab nyuj ntawd.",
+    "Mos Swm Xeeb tua tus nyuj qus ntawd npaum li cas los tsis raug tus nyuj qus li.",
+    "Tus nyuj qus nrau los tsis raug Mos Swm Xeeb li thiab lauj! Koj los heev ua luaj, kuv los heev ua luaj thiab!",
+    "Nkawd sib tua sib tua tau peb hnub peb hmo. Koj tua kuv los tsis raug, kuv tua koj los tsis raug.",
+    "Ces Mos Swm Xeeb txawm hais rau nyuj qus tias: \"Nyuj qus, koj kawm qhov twg los, cas koj yuav heev ua luaj?\"",
+    "Nyuj qus teb tias: \"Kuv, mas kawm ntawm Xib Hwb Hauj Sam los xwb.\"",
+    "Nyuj qus ho nug Mos Swm Xeeb tias: \"Ua li, Mos Swm Xeeb, koj kawm qhov twg los koj yuav heev ua luaj thiab?\"",
+    "Mos Swm Xeeb tias: \"Kuv kawm ntawm ntsis ntaj ntsis phom los.\""
+   ],
+   "en": [
+    "Now there was a Hmong Master Hunter named Gentle Familiar Heart. He was a hunter of game, and he came out to hunt that herd of wild cattle.",
+    "No matter how much Gentle Familiar Heart shot at Wild Bull, he could not hit Wild Bull at all.",
+    "And no matter how Wild Bull charged with his horns, he could not strike Gentle Familiar Heart either! One was just as mighty as the other!",
+    "The two fought and fought for three days and three nights, and neither could land a blow on the other.",
+    "So Gentle Familiar Heart said to Wild Bull: \"Wild Bull, where did you train, that you are so mighty?\"",
+    "Wild Bull answered: \"As for me, I only trained under Master Buddhist Monk.\"",
+    "Wild Bull then asked Gentle Familiar Heart: \"And you, Gentle Familiar Heart, where did you train, that you are so mighty too?\"",
+    "Gentle Familiar Heart said: \"I trained at the point of the sword and the barrel of the gun.\""
+   ]
+  },
+  {
+   "page": "book_038.png",
+   "hm": [
+    "Ces nkawd sib tua sib tua. Koj los heev ua luaj, kuv los heev ua luaj li thiab lauj! Ob tug thiaj sib tua tau ob hlis.",
+    "Mos Swm Xeeb txawm hais rau nyuj qus tias: \"Aub! Nyuj qus lauj! Koj los heev ua luaj, kuv los heev ua luaj thiab.",
+    "Wb sib tua saum yaj no tsis muaj tus swb, ces cia wb mus sib tua nruab yeeb lawm zaj teb. Saib leej twg yeej?\"",
+    "Nyuj qus txawm hais tias: \"Yuav mus los mus tiag. Koj no yog ib tug kws tua nqaij, koj kawm ntawm ntsis ntaj ntsis phom los diam.",
+    "Kuv no kawm ntawm Xib Hwb Hauj Sam los xwb. Koj yuav coj kuv lawm qhov twg los kuv mus li thiab tiag.\""
+   ],
+   "en": [
+    "So the two fought on and on. One was every bit as mighty as the other! Thus the two battled for two whole months.",
+    "Then Gentle Familiar Heart said to Wild Bull: \"Oh! Wild Bull! You are so mighty, and I am just as mighty too.",
+    "Fighting up here in the World of the Living, neither of us will lose, so let us go fight down in the Underworld, in Dragon Land, and see who wins!\"",
+    "Wild Bull replied: \"If we are going, then let us truly go! You are a master hunter who trained at the point of the sword and the barrel of the gun,",
+    "while I only trained under Master Buddhist Monk. Wherever you lead me, I will truly go as well.\""
+   ]
+  },
+  {
+   "page": "book_038.png",
+   "hm": [
+    "Ces Mos Swm Xeeb thiab nyuj qus nkawd txawm mus sib tua rau zaj teb lauj!",
+    "Mos Swm Xeeb txawm hais rau nws tus kwv hais tias: \"Kwv ntxawg, kuv yuav nrog nyuj qus mus sib tua lawm zaj teb, mus sib tua lawm nruab yeeb.",
+    "Mas hais rau koj li no nawb! Wb mus sib tua lawm, koj mus zov lawm nram qhov dej txhawv, nram cov qhov zeb qhov tsua nrad.",
+    "Yog wb mus sib tua puv ib lis piam, yog hais tias koj pom tus dej ntws liab ploog los no, ces yog kuv tua nyuj qus tuag lawm.",
+    "Es koj tsis txhob txhaws qhov zeb qhov tsua."
+   ],
+   "en": [
+    "So Gentle Familiar Heart and Wild Bull prepared to go fight in Dragon Land!",
+    "Gentle Familiar Heart spoke to his younger brother, saying: \"Youngest brother, I am going to fight Wild Bull in Dragon Land, down in the Underworld.",
+    "Listen carefully to what I tell you! When we go down to fight, go keep watch down at the water spring, by the rock caves and crevices down there.",
+    "Once we have fought for a full week, if you see the stream flowing deep crimson red, that means I have killed Wild Bull,",
+    "so do not plug up the rock caves and crevices."
+   ]
+  },
+  {
+   "page": "book_039.png",
+   "hm": [
+    "Hos yog tias wb mus sib tua ib lis piam, yog koj pom ntshav ntws liab daj lis no, ces yog kuv tuag lawm.",
+    "Mas koj mus muab me qhov zeb qhov tsua txhaws huv tib si kom nyuj qus tsis tau kev tawm, kom nyuj qus tuag thiab ov.\"",
+    "Mos Swm Xeeb txawm hais li ntawd rau nws tus kwv ntxawg. Ob tug txawm nqes mus sib tua nyob hauv zaj teb lauj!",
+    "Mos Swm Xeeb tus kwv mus zov nram qhov dej txhawv tau ib lis piam. Cas tus dej txawm ntws tau ib co ntshav liab daj lis lauj!",
+    "Tus kwv xav tau li nws tij laug hais. Tus kwv txawm muab me qhov zeb qhov tsua txhaws huv tib si rau lawm lauj!",
+    "Tab sis mas yog nyuj qus tuag lawm, Mos Swm Xeeb tsis tuag.",
+    "Tiam sis yog nyuj qus tau hnov Mos Swm Xeeb cov lus uas nws hais rau nws tus kwv, ces nws tuag nws txawm txia ua ib co ntshav liab daj lis los.",
+    "Tus kwv thiaj muab qhov zeb qhov tsua txhaws tas lawm."
+   ],
+   "en": [
+    "On the other hand, after we have fought for a week, if you see yellowish-red blood flowing out, that means I have been killed.",
+    "Then go plug up every single rock cave and crevice so that Wild Bull has no way out, and Wild Bull dies too.\"",
+    "That was what Gentle Familiar Heart told his youngest brother. Then the two fighters went down to battle in Dragon Land!",
+    "Gentle Familiar Heart's younger brother kept watch down at the spring for a week, and suddenly yellowish-red blood came flowing out in the stream!",
+    "Remembering his elder brother's words, the younger brother plugged up every single rock cave and crevice!",
+    "In truth, however, it was Wild Bull who had died, not Gentle Familiar Heart.",
+    "Because Wild Bull had overheard the words Gentle Familiar Heart spoke to his younger brother, as he died he transformed his own blood into yellowish-red blood flowing out.",
+    "And so the younger brother plugged up all the rock caves and crevices completely."
+   ]
+  },
+  {
+   "page": "book_039.png",
+   "hm": [
+    "Mos Swm Xeeb tsis tau kev tawm los li lauj! Nws niaj hnub muab niag nyuj qus hlais noj hauv zaj teb.",
+    "Mos Swm Xeeb niaj hnub mus nrhiav kev tawm, mus txog qhov twg los nws tus kwv muab txhaws tag. Nws tsis tau kev tawm li lawm lauj!",
+    "Nws rov los muab niag nyuj qus hlais noj. Noj noj tas nqhis nqhis dej tsis tau dej haus li thiab lauj!",
+    "Mos Swm Xeeb niaj hnub muab zaj laug rab niag rauj mus yos dej hauv qhov tsua.",
+    "Nws mus yos yos pom ib nyuag qhov dej txia ntsuj ntsuav.",
+    "Mos Swm Xeeb muab ce los haus mas dej niam qab tis qab zib, qab tis qab ntsev.",
+    "Mos Swm Xeeb los noj nqaij nyuj qus tag mas mus haus dej niam haus qhuas haus qhuas haus qw haus qw."
+   ],
+   "en": [
+    "Gentle Familiar Heart had no way to get out! Day after day he sliced and ate the huge Wild Bull down in Dragon Land.",
+    "Every day Gentle Familiar Heart searched for a way out, but wherever he went, his younger brother had sealed it shut. He had no way out at all!",
+    "He went back to slicing and eating the huge Wild Bull. After eating and eating, he grew terribly thirsty, yet had no water to drink!",
+    "Day after day Gentle Familiar Heart took Old Dragon's great hammer and went searching for water in the caves.",
+    "As he searched and searched, he found a tiny trickle of water oozing steadily out.",
+    "Gentle Familiar Heart scooped it up to drink, and the water was both sweet and salty.",
+    "Every time Gentle Familiar Heart finished eating Wild Bull's meat, he would go drink that water, marveling and shouting with delight as he drank."
+   ]
+  },
+  {
+   "page": "book_039.png",
+   "hm": [
+    "Ces thaum ub, zaj laug muab Xeev Laus tus tub hlob kaw rau hauv niag qhov tsua ntawd thiab lauj!",
+    "Yog Mos Swm Xeeb haus Xeev Laus tus tub hlob cov kua muag xwb.",
+    "Ces Xeev Laus tus tub nyob hauv, nws hnov nws txawm teb hauv tuaj tias: \"Koj yog neej los yog dab os?\"",
+    "Mos Swm Xeeb txawm teb tias: \"Aub! Kuv yog neej hos. Ua koj yog neej los yog dab thiab os?\"",
+    "Xeev Laus tub hlob teb tias: \"Kuv yog neej thiab os. Ua li koj yog neej thiab no, koj tuaj tus dab tsi ntawm ko?\""
+   ],
+   "en": [
+    "Now long ago, Old Dragon had imprisoned Awakened Elder's eldest son inside that very cave!",
+    "What Gentle Familiar Heart was drinking were simply the tears of Awakened Elder's eldest son.",
+    "Hearing him from inside, Awakened Elder's son called out from within: \"Are you human or are you a spirit?\"",
+    "Gentle Familiar Heart answered: \"Oh! I am human. And are you human or a spirit too?\"",
+    "Awakened Elder's eldest son answered: \"I am human too. Since you are human as well, what brings you over there?\""
+   ]
+  },
+  {
+   "page": "book_040.png",
+   "hm": [
+    "Mos Swm Xeeb teb tias: \"Aub! Kuv mas, yog nyuj qus wb sib tua saum yaj, nyuj qus mas heev kawg.",
+    "Wb sib tua tsis muaj tus yeej tsis muaj tus swb, es wb thiaj li sib cog tuaj tua nyob hauv zaj teb no xwb.",
+    "Twb yog thaum wb yuav tuaj, kuv hais rau kuv tus kwv ntxawg tias, yog wb tuaj sib tua lawm ces kom nws mus zov nram qhov dej txhawv.",
+    "Wb mus puv xya hnub. Yog tias nram qhov dej txhawv tawm cov ntshav liab daj lis no, yog tias kuv tuag lawm,",
+    "kom nws yeej meem txhaws qhov zeb qhov tsua kom tag, kom nyuj qus tsis tau kev tawm, kom nyuj qus tuag thiab no."
+   ],
+   "en": [
+    "Gentle Familiar Heart answered: \"Oh! As for me, Wild Bull and I fought up in the World of the Living, and Wild Bull was terribly fierce.",
+    "Neither of us could win and neither of us could lose, so we agreed to come fight down here in Dragon Land.",
+    "Before we came, I told my youngest brother that once we came to fight, he should go keep watch down at the spring.",
+    "After seven full days, if yellowish-red blood came out of the spring, that would mean I had died,",
+    "so he should go ahead and plug up every rock cave and crevice so Wild Bull could not get out and would die too."
+   ]
+  },
+  {
+   "page": "book_040.png",
+   "hm": [
+    "Yog tias wb sib tua puv xya hnub pom cov dej tawm cov ntshav liab ploog no ces kom kuv tus kwv txhob txhaws qhov zeb qhov tsua.",
+    "Yog nyuj qus tuag lawm xwb kuv tsis tuag, kuv hais tas.",
+    "Ces wb thiaj tuaj sib tua. Nyuj qus tuag lawm.",
+    "Tab sis yog nyuj qus tau hnov cov lus uas kuv hais rau kuv tus kwv ces nyuj qus txia ua cov ntshav liab daj lis tawm nram qhov dej txhawv.",
+    "Ces kuv tus kwv thiaj muab qhov zeb qhov tsua txhaws tas, kuv thiaj tsis tau kev tawm mus saum yaj ceeb.",
+    "Niam no ces kuv niaj hnub muab nyuj qus hlais noj tas, nqhis nqhis kuv dej kuj tsis tau dej haus.",
+    "Kuv thiaj niaj hnub nqa zaj laug rab niag rauj tuaj yos tsoo rau ub rau no, thiaj tuaj ntsib tus nyuag dej no xwb.",
+    "Kuv haus mas qab tis qab zib, qab tis qab ntsev. Kuv thiaj xij haus qhuas haus qw haus qw no xwb.\""
+   ],
+   "en": [
+    "And if after seven full days of fighting he saw deep crimson blood coming out of the water, then my brother was not to plug up the rock caves and crevices,",
+    "for only Wild Bull would be dead while I was still alive—that is all I told him.",
+    "So we came to fight, and Wild Bull died.",
+    "But because Wild Bull had overheard what I told my younger brother, he turned his blood into yellowish-red blood flowing out at the spring.",
+    "So my brother sealed up all the rock caves and crevices completely, leaving me no way out back up to the World of the Living.",
+    "Now every day I slice and eat Wild Bull, and I get so terribly thirsty yet have no water to drink.",
+    "So day after day I carry Old Dragon's great hammer around tapping here and there, and that is how I came upon this little trickle of water.",
+    "When I drink it, it is both sweet and salty, so I keep drinking and praising and exclaiming over it.\""
+   ]
+  },
+  {
+   "page": "book_040.png",
+   "hm": [
+    "Xeev Laus tus tub thiaj hais tias: \"Aub! Yog li mas koj haus kuv cov kua muag xwb.",
+    "Kuv mas yog Xeev Laus qaum ntuj tus tub hlob. Thaum ub zaj laug ntes kuv tuaj kaw rau hauv no,",
+    "zaj laug tseem yuav mus tos peb muam ntxawm los tso yuav muab kuv tua ntxuag dej ntxuag cawv no.",
+    "Ua li koj tuaj no, koj puas pom zaj laug?\"",
+    "Mos Swm Xeeb tias: \"Aub! Nyuj qus wb tuaj ces tuaj txog wb txawm sib tua sib tua.",
+    "Nyuj qus tuag lawm, kuv yeej niaj hnub muab nyuj qus hlais noj, kuv tsis pom zaj laug li las.\"",
+    "Xeev Laus tus tub tias: \"Aub! Yog li no mas koj mus xyuas lawm tom kaum tsua.",
+    "Yog pom zaj laug tus nqaj hlaus nyob tom kaum tsua no, koj nqa los nkaug phab niag tsua no kom tawg tso, kuv thiaj tau kev tawm los.",
+    "Ces kuv mam li coj koj wb mus lawm yaj ceeb.\""
+   ],
+   "en": [
+    "Awakened Elder's son then said: \"Oh! In that case, you have only been drinking my tears!",
+    "I am the eldest son of Awakened Elder of the Upper Sky. Long ago Old Dragon captured me and locked me up in here;",
+    "Old Dragon is still off fetching our youngest sister to bring back, and once he returns he plans to slaughter me as a feast dish to go with the liquor.",
+    "Tell me, since you came here, have you seen Old Dragon?\"",
+    "Gentle Familiar Heart said: \"Oh! When Wild Bull and I arrived, we immediately fought and fought.",
+    "Wild Bull died, and every day I have been slicing Wild Bull to eat—I have not seen Old Dragon at all.\"",
+    "Awakened Elder's son said: \"Oh! In that case, go look over in the corner of the cliff.",
+    "If you see Old Dragon's iron bar over in the corner of the cliff, bring it here and ram through this great rock wall until it breaks open, so I can get out.",
+    "Then I will take you with me back up to the World of the Living.\""
+   ]
+  },
+  {
+   "page": "book_041.png",
+   "hm": [
+    "Mos Swm Xeeb thiaj li mus tom kaum tsua. Xyuas nas ua cas tug niag nqaj hlaus ib tod.",
+    "Mos Swm Xeeb mus diaj tsis ua zog li lauj! Mos Swm Xeeb rov los hais rau tus tub hauv tias:",
+    "\"Aub! Tsis tau li, leej npawg! Tus niag nqaj hlaus luaj yees nthab diam. Kuv twb diaj tsis ua zog li las!",
+    "Es yuav ua li cas thiaj yuav nqa tau los nkaug phab tsua no?\"",
+    "Tus tub hauv thiaj hais tias: \"Aub! Koj rov mus, koj mus taug phab tsua ntawm tus nqaj hlaus lawm nrad.",
+    "Koj yuav mus pom ib tas ob txhuv thiab ib lub niag lauj kaub nyob nrad. Ces koj mus muab lub lauj kaub ua mov.",
+    "Koj noj tas ib tas ob txhuv ntawd ces koj los nqa tus nqaj hlaus ntawd sib kha lawm los mas.\""
+   ],
+   "en": [
+    "So Gentle Familiar Heart went over to the corner of the cliff, and looking there, sure enough, there lay the huge iron bar.",
+    "Gentle Familiar Heart tried to budge it, but he could not stir it at all! He went back and told the son inside:",
+    "\"Oh! It is impossible, friend! That huge iron bar is as thick as a house loft beam! I cannot even budge it!",
+    "How could I ever lift it to break through this rock wall?\"",
+    "The son inside then said: \"Oh! Go back and follow the cliff wall down below the iron bar.",
+    "You will find a huge tub of uncooked rice and a giant cooking pot down there. Use that pot to cook the rice.",
+    "Once you eat up that whole tub of rice, when you come back to lift the iron bar, it will feel light as a feather!\""
+   ]
+  },
+  {
+   "page": "book_041.png",
+   "hm": [
+    "Mos Swm Xeeb thiaj li mus tom tus nqaj hlaus, taug phab tsua ntawd lawm nrad.",
+    "Ciav muaj ib tas ob txhuv thiab ib lub niag lauj kaub loj loj nyob nrad tiag.",
+    "Nws mus rau loo tau lauj kaub muab tas nrho ib tas ob txhuv ntawd ua kiag, vom tau ib lauj kaub, muab ncu loo rau hauv qhov cub.",
+    "Mos Swm Xeeb poob siab tias ntshai yuav noj tsis tag. Nws rov loo los hais rau Xeev Laus tus tub tias:",
+    "\"Aub! Leej npawg laiv! Ntshai kuv yuav noj tsis tag nawd. Ib tas ob txhuv no, muab ua tau ib niag lauj kaub loj ua luaj!",
+    "Ntshai kuv yuav noj tsis tag li!\"",
+    "Tus tub teb hauv tuaj tias: \"Aub! Tsis ntshai. Koj mus noj. Koj ke noj ke txo siv thiab koj ke noj ke thov ntuj.",
+    "Ua cas los yeej noj tas xwb xwb los mas! Nyiam no kuv txawm nyob hauv no lawm los kuv yeej pab koj thiab. Noj tas xwb xwb mog!\""
+   ],
+   "en": [
+    "So Gentle Familiar Heart went over by the iron bar and followed the cliff wall down.",
+    "Sure enough, there really was a huge tub of uncooked rice and a gigantic cooking pot down there.",
+    "He immediately set the pot on, cooked the entire tub of rice at once, steamed a whole potful, and placed it right by the hearth fire to finish steaming.",
+    "Gentle Familiar Heart felt his heart sink, afraid he could never finish eating it all. He hurried back and said to Awakened Elder's son:",
+    "\"Oh! Friend! I am afraid I will never be able to eat it all! That whole tub of rice cooked up into such a giant potful!",
+    "I am afraid I cannot possibly finish it!\"",
+    "The son answered from inside: \"Oh! Do not be afraid. Go eat. Loosen your sash as you eat, and pray to Heaven as you eat.",
+    "No matter what, you are bound to finish it! Even though I am trapped inside here, I will help you too. You will surely finish it all, my friend!\""
+   ]
+  },
+  {
+   "page": "book_041.png",
+   "hm": [
+    "Ces Mos Swm Xeeb thiaj li rov mus txog lauj kaub niag mov twb siav lawm. Nws muab tsawg los txawb ntawm ntug cub.",
+    "Mos Swm Xeeb thiaj muab noj. Ke noj ke thov ntuj, ke noj ke txo siv. Noj noj tas nrho lauj kaub niag mov ntawd lawm thiab ntag.",
+    "Mos Swm Xeeb thiaj li los tsawv nkaus rab niag nqaj ntawd sib liag ntag.",
+    "Nws nqa los tib nkaug phab niag tsua ntawd tawg rhe. Xeev Laus tus tub tawm plaws hauv los ntag.",
+    "Xeev Laus tus tub txawm txia zoj ua cuaj ceg kub yim ceg kaus puv nkaus cuaj ceg qhov tsua ntag lauj!",
+    "Mos Swm Xeeb thiaj li tib yoj nqaj hlau yuav tua Xeev Laus tus tub. Xeev Laus tus tub thiaj li tsa hlo suab thov tias:"
+   ],
+   "en": [
+    "So Gentle Familiar Heart went back, and the huge pot of rice was already cooked. He lifted it off and set it down by the edge of the hearth.",
+    "Then Gentle Familiar Heart began to eat—praying to Heaven as he ate, loosening his sash as he ate—until he finished the entire giant pot of rice!",
+    "Then Gentle Familiar Heart went over and seized that huge iron bar, and it felt light as a feather!",
+    "He carried it back and rammed the great rock wall once, splitting it wide open, and Awakened Elder's son burst straight out from inside!",
+    "Instantly Awakened Elder's son transformed into a dragon with nine-branched horns and eight-branched fangs, filling all nine chambers of the cave!",
+    "Gentle Familiar Heart immediately swung the iron bar to strike Awakened Elder's son down, and Awakened Elder's son quickly raised his voice and pleaded:"
+   ]
+  },
+  {
+   "page": "book_042.png",
+   "hm": [
+    "\"Aub! Thov tiag laiv, leej npawg! Koj tsis txhob tua kuv tiag. Kuv yog neeg tiag hos.",
+    "Tiam sis yog zaj laug muab kuv coj los kaw rau hauv no lawm xwb. Zaj laug tseem mus yuav peb tus muam ntxawm.",
+    "Hnub twg yuav tau peb tus muam ntxawm los txog, nws tseem yuav muab kuv tua ntxuag cawv.",
+    "Zaj laug twb coj kuv los kaw hauv no tau peb xyoos lawm. Zaum no kuv tawm los, kuv twb tsheej zaj lawm.",
+    "Kuv thiaj li cuaj ceg kub cuaj ceg kaus puv cuaj ceg qhov tsua li no.",
+    "Txawm tias koj ntshai lawm los, thov tsis txhob ntshai nawd! Nyiam no koj tso tau kuv tawm los lawm ces wb mam li sib tham.\""
+   ],
+   "en": [
+    "\"Oh! Please, I beg you, friend! Truly do not kill me! I really am a human being.",
+    "It is only that Old Dragon brought me here and locked me inside. Old Dragon has gone to marry our youngest sister.",
+    "The day he brings our youngest sister back, he still intends to slaughter me as a feast dish for his liquor.",
+    "Old Dragon has kept me locked up in here for three whole years, so by the time I came out just now, I had already grown into a dragon.",
+    "That is why I have nine-branched horns and nine-branched fangs filling all nine chambers of the cave like this.",
+    "Even though you were frightened, please do not be afraid! Now that you have freed me, let us talk together.\""
+   ]
+  },
+  {
+   "page": "book_042.png",
+   "hm": [
+    "Ces Xeev Laus tus tub tawm plaws hauv lub qhov tsua los. Ciav tsis yog tus cuaj ceg kub cuaj ceg kaus lawm lauj!",
+    "Cas yog tib tug hluas zoo nraug ntxiag, caj som nciav, plhu soob xais lawm xwb.",
+    "Tib tug hluas dawb paug zoo nraug ntxiag xwb ntag.",
+    "Ces ob tug los sib tham sib tham. Mos Swm Xeeb nug tias: \"Ua li, koj npe hu li cas?\"",
+    "Xeev Laus tus tub thiaj hais tias: \"Kuv mas yog Xeev Laus tus tub hlob. Kuv niam kuv txiv muab kuv tis npe hu ua: Mos Sij Xeeb no naj, leej npawg.\"",
+    "Mos Swm Xeeb thiaj hais tias: \"Aub! Kuv npe hu ua Mos Swm Xeeb no thiab laiv!\"",
+    "Mos Sij Xeeb thiaj hais tias: \"Aub! Yog li mas, wb thiaj yog ntuj tiam ntawv los ua kwv tij tiag lauj!\"",
+    "Mos Swm Xeeb teb tias: \"Yog tiag lauj! Wb mas yog kwv tij tiag!\""
+   ],
+   "en": [
+    "Then Awakened Elder's son stepped right out of the cave. Sure enough, he was no longer the creature with nine-branched horns and nine-branched fangs!",
+    "Instead he was a remarkably handsome young man, graceful in build with fine slender cheeks—",
+    "a fair-skinned, extraordinarily handsome youth.",
+    "Then the two of them talked and talked together. Gentle Familiar Heart asked: \"Tell me, what is your name?\"",
+    "Awakened Elder's son answered: \"I am the eldest son of Awakened Elder. My mother and father named me Gentle Constant Heart, friend.\"",
+    "Gentle Familiar Heart exclaimed: \"Oh! My name is Gentle Familiar Heart too!\"",
+    "Gentle Constant Heart said: \"Oh! If so, then Heaven truly wrote our destiny to be brothers!\"",
+    "Gentle Familiar Heart replied: \"Indeed! We truly are brothers!\""
+   ]
+  },
+  {
+   "page": "book_042.png",
+   "hm": [
+    "Ces ob tug sib tham sib tham tias: \"Yuav ua li cas wb thiaj yuav mus tau lawm qaum ntuj?\"",
+    "Mos Sij Xeeb thiaj hais tias: \"Aub! Leej npawg, koj pom xeeb tuaj nrog nyuj qus sib tua nyob nruab yeeb teb no diam,",
+    "mas koj coj kuv mus xyuas nyuj qus tso. Wb mam li sab laj mus saum yaj yuad?\"",
+    "Ces Mos Swm Xeeb thiaj li coj Mos Sij Xeeb los xyuas nyuj qus tes taw, pob txha, kub tas.",
+    "Mos Sij Xeeb thiaj hais rau Mos Swm Xeeb tias: \"Aub! Yog nyuj qus neb sib tua nyob saum yaj ceeb mas koj yeej tuag xwb xwb li nawd!",
+    "Koj yeej tsis yeej nyuj qus ib zaug li.",
+    "Tiam sis mas yog neb tuaj sib tua nyob nruab yeeb, es muaj kis zeb kis tsua, muaj qhov zeb qhov tsua thaiv, nyuj qus thiaj tuag, koj thiaj ciaj."
+   ],
+   "en": [
+    "Then the two talked and talked, asking: \"How shall we make our way back up to the Upper Sky?\"",
+    "Gentle Constant Heart said: \"Oh! Friend, since you came all the way down here to the Underworld to fight Wild Bull,",
+    "take me to see Wild Bull first, and then we will plan our way back up to the World of the Living, all right?\"",
+    "So Gentle Familiar Heart led Gentle Constant Heart to inspect Wild Bull's legs, bones, and horns.",
+    "Then Gentle Constant Heart said to Gentle Familiar Heart: \"Oh! If you and Wild Bull had fought up in the World of the Living, you would surely have died!",
+    "You could never have defeated Wild Bull at all.",
+    "It is only because the two of you came down to fight in the Underworld, where there were rocky crevices and stone caves to shield you, that Wild Bull died and you survived."
+   ]
+  },
+  {
+   "page": "book_043.png",
+   "hm": [
+    "Koj mas hmoov zoo kawg. Nyiam no koj tus kwv txawm muab qhov zeb qhov tsua txhaws tas lawm los tsis ntshai.",
+    "Tsis tau txog koj lub caij tuag koj yeej tsis tuag. Koj yeej muaj txoj hmoo yuav dim rov lawm yaj ceeb thiab.\"",
+    "Ces nkawd sib tham dhuav sib tham txaus. Mos Sij Xeeb thiaj hais rau Mos Swm Xeeb hais tias:",
+    "\"Aub! Npawg Mos Swm Xeeb, wb yuav mus qaum ntuj mus los, wb yuav mus yaj ceeb mus?\"",
+    "Mos Swm Xeeb tias: \"Aub! Kuv mas yog neeg yaj ceeb, kuv tsis paub. Koj coj kuv mus qhov twg ces kuv mus xwb las.\"",
+    "Mos Sij Xeeb txawm hais rau Mos Swm Xeeb tias: \"Kuv hais tseeb tseeb rau koj.",
+    "Yog wb mus yaj ceeb mus mas wb yuav tsum mus peb xyoo. Yog mus qaum ntuj mus mas wb yuav mus peb hlis xwb.",
+    "Saib koj yeem mus qhov twg koj hais los tso? Wb yuav mus!\"",
+    "Mos Swm Xeeb thiaj hais tias: \"Aub! Yog tias mus ntiaj teb mus yuav ntev no, ces cia wb mus qaum ntuj mus lauj, leej npawg!\""
+   ],
+   "en": [
+    "You are extraordinarily fortunate. Even though your younger brother has now plugged up all the rock caves and crevices, do not worry.",
+    "Since your time to die has not yet come, you will not die. You still have the good fortune to escape and return to the World of the Living.\"",
+    "After they had talked to their hearts' content, Gentle Constant Heart said to Gentle Familiar Heart:",
+    "\"Oh! Friend Gentle Familiar Heart, should we travel by way of the Upper Sky, or should we travel by way of the World of the Living?\"",
+    "Gentle Familiar Heart said: \"Oh! I am a man of the World of the Living, so I do not know. Wherever you lead me, I will simply follow.\"",
+    "Gentle Constant Heart told Gentle Familiar Heart: \"I will tell you the honest truth.",
+    "If we go by way of the World of the Living, it will take us three years. If we go by way of the Upper Sky, it will take us only three months.",
+    "Tell me which way you prefer to go, and we will set out!\"",
+    "Gentle Familiar Heart said: \"Oh! If going by way of Earth will take so long, then let us go by way of the Upper Sky, friend!\""
+   ]
+  },
+  {
+   "page": "book_043.png",
+   "hm": [
+    "Mos Sij Xeeb tias: \"Ua li los ua li. Yog li mas koj mus muab zaj laug cov niag txhuv tod los hau ua ncuav txaum puab.",
+    "Koj hau peb hnub peb hmo. Koj coj los ntsaws, hos yog puv tas nrho kuv cov nplai ntawm caj qwb mus txog nram ko tw,",
+    "yog puv nkaus lawm no, ua cas los yuav txaus wb mus txog rau qaum ntuj lawm thiab.\"",
+    "Ces Mos Swm Xeeb thiaj mus muab zaj laug cov niag txhuv los hau ua ncuav txaum puab, hau tau peb hnub peb hmo.",
+    "Coj los ntsaws rau npawg Mos Sij Xeeb cov niag nplai twb tsis tau txog nrab.",
+    "Rov mus hau tau peb hnub peb hmo ntxiv thiab, mam coj los ntim rau npawg Mos Sij Xeeb cov nplai,",
+    "mam li puv nkaus ntawm caj qwb mus txog rau nram niag ko tw.",
+    "Npawg Mos Sij Xeeb thiaj hais tias: \"Npawg Mos Swm Xeeb, nyiam no wb mus lauj! Ua li cas los yog mus qaum ntuj lawm.",
+    "Thaum twg koj noj tas cov ncuav no ces wb yeej txog rau qaum ntuj lawm thiab.",
+    "Koj tuav rawv kuv ob tug kub, koj zaum ntawm kuv caj dab, mas kuv mus li cas los xij peem kuv li ntag nawd!"
+   ],
+   "en": [
+    "Gentle Constant Heart said: \"Very well then. Go take Old Dragon's great store of rice over there and cook it into pressed rice cakes.",
+    "Cook them for three days and three nights. Bring them and tuck them under my scales, from the nape of my neck all the way down to the base of my tail;",
+    "if they are completely full, then no matter what, that will be enough for us to reach the Upper Sky.\"",
+    "So Gentle Familiar Heart went and took Old Dragon's great store of rice and cooked pressed rice cakes for three days and three nights.",
+    "He brought them and tucked them into his friend Gentle Constant Heart's great scales, yet it did not even reach halfway!",
+    "He went back and cooked for another three days and three nights, then brought them and packed them into his friend Gentle Constant Heart's scales,",
+    "and only then were they filled completely from the neck all the way down to the great tail.",
+    "Then his friend Gentle Constant Heart said: \"Friend Gentle Familiar Heart, now we set off! One way or another, we are bound for the Upper Sky.",
+    "By the time you finish eating these rice cakes, we will have reached the Upper Sky as well.",
+    "Hold fast to my two horns and sit upon my neck, and let me travel however I must!"
+   ]
+  },
+  {
+   "page": "book_044.png",
+   "hm": [
+    "Koj tsaug zog los pw ntawm no. Tsis tsaug zog los zaum ntawm no. Koj tshaib plab muab ncuav hauv kuv cov nplai los noj.",
+    "Mas koj tab noj cov ncuav ntawm kuv caj dab no mus.",
+    "Thaum twg koj noj noj cov ncuav tas nrho rau ntawm kuv tus ntsis tw lawm mas wb yuav txog lawm.\"",
+    "Mos Swm Xeeb tias: \"Ua li los npawg.\"",
+    "Ces Mos Swm Xeeb pw lauj! Pw ntawm Mos Sij Xeeb caj dab. Luag yuav nyiam mus li cas los xij peem li ntag.",
+    "Tsaug zog los pw ntawd. Tsis tsaug zog los sawv los zaum ntawd. Thaum twg nws tshaib plab mus dawj ncuav ntawm cov nplai los noj.",
+    "Ces Mos Swm Xeeb niaj hnub noj cov ncuav. Noj noj tas nrho rau ntawm Mos Sij Xeeb tus ntsis tw lawm lauj!"
+   ],
+   "en": [
+    "When you feel sleepy, lie down right here; when you are not sleepy, sit right here. When you get hungry, pull rice cakes out from under my scales to eat.",
+    "Keep eating the rice cakes starting from my neck and working backward.",
+    "Whenever you have eaten all the rice cakes right down to the tip of my tail, we will be arriving.\"",
+    "Gentle Familiar Heart said: \"Very well, friend.\"",
+    "So Gentle Familiar Heart lay down! He lay upon Gentle Constant Heart's neck, letting his companion travel however he pleased.",
+    "When sleepy, he lay there; when awake, he sat up there. Whenever he grew hungry, he pried out rice cakes from under the scales to eat.",
+    "Day after day Gentle Familiar Heart ate the rice cakes, eating and eating until they were all gone right down to the tip of Gentle Constant Heart's tail!"
+   ]
+  },
+  {
+   "page": "book_044.png",
+   "hm": [
+    "Mos Swm Xeeb hais tias: \"Aub! Npawg Mos Sij Xeeb lauj! Nyiam no kuv noj cov ncuav tas lawm laiv!\"",
+    "Mos Sij Xeeb thiaj hais tias: \"Ncuav tas lawm ces tej zaum wb yuav tshwm saum yaj ceeb los mas!",
+    "Koj tseem yuav txhawj thiab? Tsis txhawj li os! Koj sim tsa muag ntsia saum ntuj saib maj!\"",
+    "Mos Swm Xeeb thiaj tsa hlo qhov muag ntsia saum ntuj. Ciav ntuj ntsuab xiab huab huv si, teb kaj nrig lawm tiag lauj!",
+    "Mos Swm Xeeb thiaj nug tias: \"Ab! Leej npawg Mos Sij Xeeb, ua li wb tshwm rau saum yaj no puas yog saum yaj ntiaj teb?\""
+   ],
+   "en": [
+    "Then Gentle Familiar Heart said: \"Oh! Friend Gentle Constant Heart! Now I have eaten up all the rice cakes!\"",
+    "Gentle Constant Heart replied: \"If the rice cakes are all gone, then we must be emerging into the World of the Living!",
+    "Why are you still worried? Do not worry at all! Try lifting your eyes to look up at the sky!\"",
+    "Gentle Familiar Heart immediately raised his eyes to look up at the sky. Sure enough, the sky was deep blue and clear, and the land shone bright!",
+    "Gentle Familiar Heart asked: \"Ah! Friend Gentle Constant Heart, this open world we have emerged into—is this the world of Earth?\""
+   ]
+  },
+  {
+   "page": "book_044.png",
+   "hm": [
+    "Mos Sij Xeeb tias: \"Tsis yog saum yaj ntiaj teb, yog saum yaj qaum ntuj lawm nawd.",
+    "Koj sim ntsia saib qhov no yog thaud peb tej chaw ris dej ris taws xwb. Yuav txog kuv niam kuv txiv lawv laiv.",
+    "Ab, wb nqes ntawm no, es koj teeb lauj kaub ua mov tos kuv.",
+    "Kuv mus da dej mus plhis zaj txuj zaj ci rau zaj tso kuv los.",
+    "Nyiam no wb yuav ua neeg, wb yuav mus ko taw lawm xwb nawd! Kuv tsis ua zaj rau koj caij lawm.\"",
+    "Ces Mos Swm Xeeb txawm teeb cav taws teeb lauj kaub yuav ua mov.",
+    "Nws txawm hais tias: \"Yuav ua mov? Ib lub txhuv tsis muaj! Yuav ua cas ua mov?\""
+   ],
+   "en": [
+    "Gentle Constant Heart said: \"This is not the world of Earth—this is the world of the Upper Sky!",
+    "Look around: this is the very place where we used to fetch water and firewood back then. We are nearly at my mother and father's home!",
+    "Ah, let us get down here, and you set up the pot and cook rice while waiting for me.",
+    "I will go bathe and shed my dragon powers back to the dragons before returning.",
+    "From now on we will live as humans and simply walk on foot! I will no longer take dragon form for you to ride.\"",
+    "So Gentle Familiar Heart arranged firewood and set up the pot to cook rice.",
+    "Then he said: \"Cook rice? There is not a single grain of rice! How am I supposed to cook rice?\""
+   ]
+  },
+  {
+   "page": "book_045.png",
+   "hm": [
+    "Mos Sij Xeeb thiaj hais tias: \"Aub! Mos Swm Xeeb, koj yuav txhawj ua tus dab tsi? Kav tsij mus rau dej rau.",
+    "Dej npau ces koj mus xyuas hauv kuv lub hnab tshos nyob tod, muaj ib tog txhuv.",
+    "Koj coj los muab pov rau hauv lauj kaub, ces koj muab hau los khwb rau. Muaj txhuv tsis muaj los koj lam npog nawb.\"",
+    "Mos Sij Xeeb mus da dej lawm lauj! Mos Swm Xeeb txawm tos tos dej npau.",
+    "Nws tshawb hauv Mos Sij Xeeb lub hnab tshos no. Ua ciav muaj ib ya tog txhuv nyob hauv tiag.",
+    "Nws thiaj nqa los pov rau hauv lauj kaub dej, lam muab hau los npog rau xwb.",
+    "Cas ib me ntsis mov siav los tau ib niag lauj kaub mov puv nkaus tiag lauj!"
+   ],
+   "en": [
+    "Gentle Constant Heart said: \"Oh! Gentle Familiar Heart, what are you worried about? Just go ahead and put water in the pot.",
+    "When the water boils, look inside my pocket over there—there is half a grain of rice in it.",
+    "Take it and drop it into the pot, then put the lid on it. Whether there seems to be enough rice or not, just cover it anyway.\"",
+    "Gentle Constant Heart went off to bathe! Gentle Familiar Heart waited and waited until the water boiled.",
+    "He searched inside Gentle Constant Heart's pocket, and sure enough, there really was a tiny half-grain of rice inside!",
+    "So he took it, tossed it into the pot of boiling water, and simply set the lid over it.",
+    "And lo, in a little while, the rice cooked up into a whole great pot completely brimming with rice!"
+   ]
+  },
+  {
+   "page": "book_045.png",
+   "hm": [
+    "Thaum Mos Sij Xeeb yuav mus da dej, nws hais tias: \"Koj ua mov rau hauv qhov cub sais koj ua zaub thiab nawd!\"",
+    "Mos Swm Xeeb muab mov los ncu zoj rau hauv qhov cub, rau loo lauj kaub rau hauv qhov cub thiab ntag.",
+    "Mos Sij Xeeb mus plhis zaj laug tawv rau zaj laug tas. Mos Sij Xeeb muab ib txoj siv ceeb coj los yoj.",
+    "Mos Swm Xeeb ntsia hauv nws lauj kaub dej. Cas muaj ib tug niag zaj rua ncauj u yuav tom Mos Swm Xeeb li lauj!",
+    "Mos Swm Xeeb mas niam rab niag ntaj dhia ntxug dhia ntxug, tsuj tsuj ua lauj kaub pluav tas nrho, ua tsis tau zaub los noj li."
+   ],
+   "en": [
+    "Before Gentle Constant Heart left to bathe, he had said: \"Steam the rice by the hearth fire, and then cook vegetables too!\"",
+    "So Gentle Familiar Heart set the rice to steam beside the hearth and put the pot back on the hearth fire as well.",
+    "Gentle Constant Heart finished shedding Old Dragon's skin back to Old Dragon, and then took a patterned sash and waved it.",
+    "Gentle Familiar Heart looked into his pot of water, and lo! There seemed to be a huge dragon opening its jaws wide, about to bite him!",
+    "Gentle Familiar Heart leaped about slashing furiously with his great sword, trampling and smashing the cooking pot completely flat, so he could not cook any vegetables to eat at all."
+   ]
+  },
+  {
+   "page": "book_045.png",
+   "hm": [
+    "Ib ntsis Mos Sij Xeeb los txog nws hais tias: \"Ua li cas, leej npawg? Koj yuav dhia tus tsi li kod?\"",
+    "Mos Swm Xeeb teb tias: \"Aub! Leej npawg lauj! Tus niag dab tsi yuav loj ua luaj!",
+    "Tsuas tias rua ncauj u yuav tom kuv li tiag, ces kuv thiaj rho ntaj los tua li no ntag.\"",
+    "Mos Sij Xeeb thiaj hais tias: \"Twb yog kuv mus plhis luag txuj rau luag tas, ces kuv thiaj muab txoj nyuag siv ceeb los yoj rau hauv dej xwb.",
+    "Mas koj niam qw tis qw, hos rab niag ntaj ntxug tas zog lub niag lauj kaub. Kuv thiaj xav tias yog tus tsi no ntag lauj!\"",
+    "Mos Swm Xeeb hais tias: \"Aub! Kawg kuv pheej pom ib tug niag dab tsi nyob hauv yuav tom kuv nev?\""
+   ],
+   "en": [
+    "A moment later, Gentle Constant Heart returned and asked: \"What happened, friend? Why were you leaping about like that?\"",
+    "Gentle Familiar Heart answered: \"Oh! Friend! What an enormous monster!",
+    "It was opening its jaws wide, truly about to bite me, so I drew my sword and attacked it like this!\"",
+    "Gentle Constant Heart said: \"All I did was finish shedding their dragon powers back to them, and then I simply waved this little patterned sash over the water!",
+    "Yet you were shouting at the top of your lungs and slashing away with all your might at the big cooking pot with your great sword! I wondered what on earth could be going on!\"",
+    "Gentle Familiar Heart said: \"Oh! What else could I do when I kept seeing some huge monster in there about to bite me?\""
+   ]
+  },
+  {
+   "page": "book_046.png",
+   "hm": [
+    "Mos Sij Xeeb tias: \"Yog txoj siv ceeb tus duab los ntxoov koj xwb los mas. Es koj niam yuav tua ua luaj li ntawd ov?\"",
+    "Mos Swm Xeeb twb muab lauj kaub tais diav tsuj pluav tag lawm lauj! Nkawd lam noj mov ntse dej xwb.",
+    "Noj mov tas nrho ov, ob tug cia li mus lauj! Mus mus txog ntua tom Mos Sij Xeeb niam thiab txiv lawv tsev.",
+    "Mos Sij Xeeb thiaj nug hais tias: \"Niam thiab txiv, nej puas caiv os? Nej puas nyob hauv tsev lawm os?\"",
+    "Mos Sij Xeeb niam lawv teb tias: \"Peb tsis caiv os! Peb puav leej nyob hauv tsev los mas. Neb tuaj los ob tug tub?\""
+   ],
+   "en": [
+    "Gentle Constant Heart said: \"That was only the shadow of the patterned sash falling over you! Why did you hack at it so fiercely like that?\"",
+    "Gentle Familiar Heart had already trampled the pot, bowls, and spoons completely flat! The two of them simply made do with eating plain rice washed down with water.",
+    "Once they finished eating, the two set straight off! They walked and walked until they arrived right at Gentle Constant Heart's mother and father's house.",
+    "Then Gentle Constant Heart called out and asked: \"Mother and Father, are you observing any taboo today? Are you home inside?\"",
+    "Gentle Constant Heart's parents answered: \"We have no taboo! We are all right here at home. Welcome, you two young men!\""
+   ]
+  },
+  {
+   "page": "book_046.png",
+   "hm": [
+    "Mos Sij Xeeb thiaj hais tias: \"Niad! Koj tseem yuav hu tias: neb tuaj los me tub? Es kuv twb yog koj tus tub koj yug nev!\"",
+    "Leej niam teb tias: \"Koj lam hais xwb. Kuv twb tsis muaj ib tug tub zoo li koj as.\"",
+    "Mos Sij Xeeb tias: \"Aub! Yog tias nej tsis muaj no, cia kuv hais rau nej mloog.",
+    "Ua li thaum i, nej hais tias nej yuav mus ntais pob kws los hau ncuav noj, es kom kuv nyob hauv tsev.",
+    "Kuv mus txiav taws no, kuv thiaj mus txiav taws los rau nej cub ncuav. Kuv mus txog tom kev, Zaj laug cia li ntes kuv lawm ne!",
+    "Ua li nej puas tau mus ntais pob kws los zom ncuav, es nej kom kuv mus txiav taws?\""
+   ],
+   "en": [
+    "Gentle Constant Heart said: \"Mother! You still greet me saying 'Welcome, young men'? Why, I am your very own son whom you bore!\"",
+    "His mother answered: \"You are just talking nonsense. I do not have a son who looks like you!\"",
+    "Gentle Constant Heart said: \"Oh! If you say you do not have one, let me tell you something to listen to.",
+    "Remember back then, you said you were going to pick corn to steam corn cakes to eat, and told me to stay at home.",
+    "When you told me to go cut firewood, I went to cut firewood for you to steam the cakes, and out on the trail Old Dragon suddenly seized me!",
+    "Tell me, did you not go pick corn to grind for cakes and send me to cut firewood?\""
+   ]
+  },
+  {
+   "page": "book_046.png",
+   "hm": [
+    "Leej niam thiaj hais tias: \"Aub! Tau tiag los mas tub! Thaum ntawd peb mus ntais pob kws los zom tau ncuav, ces peb tos tos los tsis pom ev taws los li.",
+    "Txij thaum ntawd los, kuv tus tub cia li tsis pom li lawm. Peb tseem tab tom npaj dej npaj cawv tso, yuav tso koj plig no tiag, me tub.\"",
+    "Ces cov niam tub sib qawg quaj. Sib qawg quaj tas, nws niam thiab nws txiv thiaj tua peb tug nyuj peb tug twm los hu Mos Sij Xeeb plig.",
+    "Noj nqaij haus cawv tas. Mos Sij Xeeb thiaj li hais rau nws niam thiab nws txiv tias:",
+    "\"Aub! Niam thiab txiv lauj! Yog tsis muaj tus npawg Mos Swm Xeeb no mas zaj laug twb muab kuv tua ntxuag cawv lawm."
+   ],
+   "en": [
+    "Then his mother cried: \"Oh! We truly did, my son! Back then we went to pick corn and ground it into cake batter, and we waited and waited, yet never saw you return carrying firewood on your back.",
+    "From that day onward, my son vanished without a trace. We were just now preparing water and liquor to hold the soul-releasing rite for you—truly, my son!\"",
+    "Then mother and son embraced and wept together. Afterward, his mother and father slaughtered three oxen and three water buffaloes to call back Gentle Constant Heart's soul.",
+    "After everyone finished eating meat and drinking liquor, Gentle Constant Heart spoke to his mother and father:",
+    "\"Oh! Mother and Father! Were it not for my friend Gentle Familiar Heart here, Old Dragon would have already slaughtered me as a feast dish for his liquor!"
+   ]
+  },
+  {
+   "page": "book_047.png",
+   "hm": [
+    "Zaj laug tseem tuaj yuav peb tug muam ntxawm rau qaum ntuj no lawm.",
+    "Yog yuav tau peb tus muam ntxawm hnub twg los txog, nws yeej yuav muab kuv tua ntxuag cawv xwb.",
+    "Mos Swm Xeeb no yog ib tug neeg nyob rau ntiaj teb. Tiam sis nws nyob rau ntiaj teb mas muaj ib tug nyuj qus heev heev kawg.",
+    "Ob tug thiaj sib tua nyob ntiaj teb. Tsis muaj tus yeej, tsis muaj tus swb li. Ces nkawd thiaj sib cog tuaj sib tua rau hauv zaj teb.",
+    "Tus nyuj qus tuag lawm, tus npawg no niaj hnub muab tus nyuj qus hlais noj. Noj tas nws nqhis nqhis dej.",
+    "Nws xij muab zaj laug rab niag rauj tsoo rau ub rau no.",
+    "Thaum ntawd kuv niaj hnub quaj, kuv cov kua muag txawm txia ua ib tug nyuag nyuam dej ntws rau tim kaum zeb.",
+    "Tus npawg no niaj hnub tuaj haus kuv cov kua muag. Nws haus qab tis qab zib qab tis qab ntsev.",
+    "Nws niam haus qhuas haus qhuas haus qw haus qw. Kuv hnov kuv thiaj hu nws.",
+    "Kuv thiaj qhia nws mus muab zaj laug niag nqaj hlaus los tsoo phab tsua tawg, kuv thiaj li tau tawm los.",
+    "Ces zaum no kuv coj nws wb los txog rau qaum ntuj no lawm.",
+    "Mas hais rau nej cov ua niam ua txiv saib yuav ua li cas xa tau kuv tus npawg Mos Swm Xeeb no rov mus lawm ntiaj teb.\""
+   ],
+   "en": [
+    "Old Dragon has even come up here to the Upper Sky to marry our youngest sister.",
+    "On whichever day he won our youngest sister and brought her home, he was sure to slaughter me as meat for the wedding liquor.",
+    "Gentle Familiar Heart here is a man from Earth, where there was an extraordinarily fierce Wild Bull.",
+    "So the two of them fought on Earth. Neither won and neither lost, so they agreed to go fight down in Dragon Land.",
+    "Wild Bull died, and every day this friend sliced and ate Wild Bull's flesh, and after eating he grew terribly thirsty.",
+    "He kept tapping here and there with Old Dragon's great hammer.",
+    "At that time I was weeping every day, and my tears turned into a tiny little stream trickling out by the corner of the rocks.",
+    "Every day this friend came and drank my tears, finding them both sweet and salty.",
+    "He drank, marveling and shouting with delight as he drank, and hearing him, I called out to him.",
+    "Then I told him to go fetch Old Dragon's huge iron bar to smash open the rock wall, and that is how I got out.",
+    "Now I have brought him back here with me to the Upper Sky.",
+    "So I ask you, my mother and father, to see how we can send my friend Gentle Familiar Heart back down to Earth.\""
+   ]
+  },
+  {
+   "page": "book_047.png",
+   "hm": [
+    "Xeev Laus thiaj teb tias: \"Aub! Ntshai yuav tsis tau os me tub es. Ntshai yuav tau nyob ntawm no tos hnub puav tso.",
+    "Yog tias muaj neeg mus lawm ntiaj teb no ces mam li mus os.",
+    "Yog tias tsis muaj neeg mus lawd no ces cia nws nrog koj ua kwv ua tij nyob rau qaum ntuj no xwb lauj.\"",
+    "Ces nyob nyob tau ob peb hnub. Txawm muaj ib tug neeg tuaj hais rau Xeev Laus tias:",
+    "\"Aub! Yawg Xeev, hnov moo tias nyob hauv nej tsev no yuav muaj ib tug npawg mus lawm ntiaj teb.",
+    "Nws yuav rov mus tsev no, mas nyob tim lawv zos tid muaj peb tug neeg lawv yuav rov mus them nuj nqes lawm ntiaj teb. Saib, nws puas nrog lawv mus?\"",
+    "Xeev Laus thiaj hais tias: \"Yog li no ces koj mus hu kom lawv tuaj cuag kuv saib. Kuv mam li piav rau lawv, kom lawv coj tus tub no mus.\"",
+    "Ces thiaj li mus coj tau lawv tuaj ntawm Xeev Laus tsev. Tuaj peb tug hluas tiag lauj."
+   ],
+   "en": [
+    "Awakened Elder answered: \"Oh! I fear that cannot be done right away, my son. I fear he will have to stay here and wait a few days first.",
+    "If there are people traveling down to Earth, then he can go along with them.",
+    "If no one is going, then let him simply stay here in the Upper Sky with you as your brother.\"",
+    "Then after two or three days had passed, someone came and said to Awakened Elder:",
+    "\"Oh! Grandfather Awakened, word has it that in your house there is a friend who wants to go down to Earth.",
+    "Since he wants to return home, over in that village yonder there are three people who are about to go back down to Earth to repay their debts. See whether he would like to go with them?\"",
+    "Awakened Elder said: \"If so, go call them to come see me! I will explain everything to them and ask them to take this young man along.\"",
+    "So he went and brought them to Awakened Elder's house, and indeed three young men came!"
+   ]
+  },
+  {
+   "page": "book_048.png",
+   "hm": [
+    "Muaj ib tug hluas nws txawm muab ib txoj phuam los kauv taub hau. Hos muaj ib tug txawm muab ib txoj phuam los kauv caj dab.",
+    "Muaj ib tug ces tsis kauv dab tsi li.",
+    "Xeev Laus txawm hais rau lawv tias: \"Ua li, nej peb tug ntawm kod, nej yuav mus them nuj nqes lawm ntiaj teb. Es nej yuav mus tiag tiag los?\"",
+    "Peb tug hluas txawm teb tias: \"Aub! Yawg Xeev Laus lauj! Peb tshuav luag nuj luag nqis, peb yuav mus them kom tas tso, peb li los no las.",
+    "Txawm tias peb tsis mus them luag nuj luag nqe los peb yeej yuav mus thawj ua tsiaj xwb, tsis tau mus ua neeg li.",
+    "Ces peb yuav rawm mus them tsuag tsuag los tso, peb yuav mus thawj ua tib neeg no.\""
+   ],
+   "en": [
+    "One young man had wrapped a cloth around his head, and another had wrapped a cloth around his neck.",
+    "And the third had nothing wrapped around him at all.",
+    "Awakened Elder spoke to them: \"Tell me, you three over there—you are going down to Earth to repay your debts. Are you truly going?\"",
+    "The three young men answered: \"Oh! Grandfather Awakened Elder! We owe debts to others, so we must go pay them off completely before we come back.",
+    "Even if we did not go repay our debts, we would only be reborn as animals anyway, never able to be reborn as human beings.",
+    "So we want to hurry and go repay our debts quickly first, so that afterward we may be reborn as human beings.\""
+   ]
+  },
+  {
+   "page": "book_048.png",
+   "hm": [
+    "Xeev Laus txawm hais tias: \"Yog li no mas kuv muab tus me tub no nrog nej mus nawd! Nej saib xyuas nws.",
+    "Nej mus li cas mas nej coj mus li cas, kom nws mus tshwm tau rau saum yaj nawd!",
+    "Yog nws mus tshwm rau saum yaj lawm ces nws mam mus nws tsev.",
+    "Nws yog ib tug tib neeg nyob rau ntiaj teb, nws nyob tsis taus rau qaum ntuj, nws thiaj pheej yuav rov mus xwb.\"",
+    "Ces Mos Swm Xeeb txawm nrog peb tug hluas ntawd los lauj. Los los yuav txog rau ntiaj teb lauj.",
+    "Lawv txawm los thawj thiab tau rau hauv niag maum npua plab lawm lauj."
+   ],
+   "en": [
+    "Awakened Elder said: \"In that case, I entrust this young man to go along with you! Look after him well.",
+    "Whichever way you go, guide him the very same way, so that he emerges back into the World of the Living!",
+    "Once he emerges into the World of the Living, he can find his own way home.",
+    "He is a mortal from Earth and cannot bear staying in the Upper Sky, which is why he keeps longing to return.\"",
+    "So Gentle Familiar Heart set off down with those three young men! They traveled and traveled until they nearly reached Earth.",
+    "Then they went to reincarnate right inside the womb of a great mother sow!"
+   ]
+  },
+  {
+   "page": "book_048.png",
+   "hm": [
+    "Ces txog caij maum npua xya. Tus ua ntej yog tus muab txoj phuam los khiab caj dab. Nws txeem txeem tawm plaws los lawm.",
+    "Tus lawv qab yog tus tsis muaj dab tsi li. Nws dub nciab xwb, txeem txeem dhau plaws los lawm thiab.",
+    "Mos Swm Xeeb thiaj poob siab nthav. Nws txawm hais rau tus muab txoj phuam kauv taub hau tias: \"Leej npawg lauj! Cia kuv mus ua ntej tso.\"",
+    "Ces Mos Swm Xeeb txeem li cas los tsis yoj Mos Swm Xeeb li lauj.",
+    "Tus npawg uas muab txoj phuam kauv taub hau ntawd thiaj hais tias: \"Koj rov qab los, kuv ntub qaub ncaug plhws koj tso.\"",
+    "Mos Swm Xeeb thiaj rov loo los. Tus npawg thiaj li nto loo qaub ncaug los plhws zog Mos Swm Xeeb ib ce thoob plaws.",
+    "Mos Swm Xeeb thiaj li txeem txeem dhau plaws los lawm thiab.",
+    "Tus hluas muab txoj phuam kauv taub hau txeem txeem dhau plaws los lawm thiab lauj."
+   ],
+   "en": [
+    "When the time came for the mother sow to give birth, the first to come out was the one who had tied the cloth around his neck—he pushed and pushed and slipped right out.",
+    "The one behind him was the one who had nothing wrapped on him; completely pitch-black, he pushed and pushed and slipped right through as well.",
+    "Gentle Familiar Heart's heart sank suddenly, and he said to the one who had wrapped the cloth around his head: \"Friend! Let me go first!\"",
+    "Yet no matter how hard Gentle Familiar Heart pushed, he could not fit through at all!",
+    "Then the friend who had wrapped the cloth around his head said: \"Come back here, and let me rub saliva on you first.\"",
+    "Gentle Familiar Heart quickly backed up. His friend spat out saliva and smeared it all over Gentle Familiar Heart's entire body.",
+    "Then Gentle Familiar Heart pushed and pushed and slipped right through as well!",
+    "And the young man who had wrapped the cloth around his head pushed and pushed and slipped right through after him too!"
+   ]
+  }
+ ]
+}

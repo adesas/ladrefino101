@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dab Neeg Phau Ib — read along · ladrefino101</title>
+  <meta name="description" content="My literal-but-faithful English translations of Dab Neeg Phau Ib (Contes et légendes, Vol. 1) by Fr. Yves Bertrais — read side-by-side with the Hmong original, with the narrated playlist to listen along.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/retro.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="site-banner">
+    <h1>★ Dab Neeg Phau Ib ★</h1>
+    <div class="tagline">Hmong folk tales — read side-by-side in Hmong &amp; English</div>
+    <div class="tagline"><a href="../index.html">&laquo; back to the homepage</a></div>
+  </div>
+
+  <hr>
+
+  <!-- ================= INTRO ================= -->
+  <section id="about">
+    <h2>~*~ About these translations ~*~</h2>
+    <p style="text-align:center"><i>Dab Neeg Phau Ib</i> (<b>Contes et légendes, Vol.&nbsp;1</b>) was published in 1986 by
+    Fr.&nbsp;Yves Bertrais (Txiv&nbsp;Plig&nbsp;Nyiaj&nbsp;Pov) with the Hmong Community of French&nbsp;Guiana, as part of
+    their <i>Patrimoine Culturel Hmong</i> series. These are the classic stories of the genre: talking animals, orphan
+    boys, mountain spirits, tricky younger siblings, and the kings whose youngest daughters always show up.</p>
+    <p style="text-align:center">I translated the collection from Hmong into English — <b>literally, but faithfully</b>:
+    keeping the original sentence structure and word choice wherever English allows, so the translation stays close to
+    the Hmong rather than paraphrasing it into a smooth modern retelling. Proper names are kept as-is.</p>
+    <p style="text-align:center">Pick a story below, then open the narration playlist and <b>read along</b> —
+    the videos have Hmong RPA subtitles and English subtitles.</p>
+    <p style="text-align:center">
+      <a class="btn btn-primary" href="https://youtube.com/playlist?list=PLVk4ecSCC_-c" target="_blank" rel="noopener">&#9654; Listen to the narration on YouTube &nearr;</a>
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- ================= BOOK LIST ================= -->
+  <section id="books">
+    <h2>~*~ The Twelve Zaj ~*~</h2>
+    <table class="phauib-table" id="bookList">
+      <thead>
+        <tr><th>#</th><th>Story</th><th>Pages</th><th>Scenes</th><th>Read</th></tr>
+      </thead>
+      <tbody><!-- filled from js/phauib-data.js --></tbody>
+    </table>
+    <p style="text-align:center;margin-top:12px"><span class="blink">★</span> More translations in progress — check back soon <span class="blink">★</span></p>
+  </section>
+
+  <div class="construction"><span>🚧 Page layout is retro on purpose 🚧</span></div>
+
+  <footer>
+    <div class="foot-name">KO6ITO &middot; EIT &middot; storyteller</div>
+    <div class="fine">&copy; <span data-year>2026</span> ladrefino101 &middot; translation: literally, but faithfully</div>
+  </footer>
+
+</div>
+
+<script src="../js/phauib-data.js"></script>
+<script src="../js/main.js"></script>
+<script>
+/* render the book list; ?zaj=zj01 deep-links straight into a story */
+(function(){
+  var tb = document.querySelector('#bookList tbody');
+  if (!tb || !window.PHAU_IB_BOOKS) return;
+  tb.innerHTML = window.PHAU_IB_BOOKS.map(function(b, i){
+    return '<tr><td class="nums">' + (i + 1) + '</td>' +
+      '<td><b>' + b.title_en + '</b><br><i>' + b.title_hm + '</i></td>' +
+      '<td class="nums">' + b.pages + '</td>' +
+      '<td class="nums">' + b.scenes + '</td>' +
+      '<td class="nums"><a class="btn" href="read.html?zaj=' + b.slug + '">Read &gt;&gt;</a></td></tr>';
+  }).join('');
+})();
+</script>
+</body>
+</html>

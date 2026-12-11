@@ -13,8 +13,12 @@ This is a **pure static site**: HTML + CSS + vanilla JS. No build step, no CMS, 
 | `js/music-data.js` | Album/track manifest (auto-generated; see ADMIN.md) |
 | `blog/index.html` + `blog/data.js` | Blog listing with hashtag-style topic filters (`#engineering`, `#radio`, `#garage`, `#music`) and shareable deep links like `/blog/#garage` |
 | `blog/*.html` | Individual posts (seeded with 3 real projects) |
-| `css/style.css` | Entire design system: dark-navy base, scroll-driven blue → green → orange gradient, all components |
-| `js/main.js` | Scroll gradient engine, nav, KO6ITO Morse-code animation, year stamping |
+| `css/retro.css` | Entire design system: two retro themes — LIGHT (default): the 2020 pink→sand redesign; DARK: the 2014 navy homepage. All colors are CSS variables at the top of the file |
+| `js/theme.js` | Light/dark theme switcher (top-right button), persisted in localStorage |
+| `js/main.js` | Nav, KO6ITO Morse-code animation, year stamping |
+| `phau-ib/` | **Dab Neeg Phau Ib** translations: landing page (`index.html`, lists the 12 Zaj) + reader (`read.html?zaj=zjNN`, side-by-side Hmong/English with embedded YouTube narration playlist) |
+| `phau-ib/data/zajNN.json` | Per-book translation data (Hmong + English segments, name keys) |
+| `js/phauib-data.js` | Book index manifest (auto-generated from `~/Documents/phau_ib/*.json`) |
 | `404.html`, `favicon.svg`, `robots.txt`, `sitemap.xml` | Standard site furniture |
 | `music/<album-slug>/NN-title.mp3` | 81 self-hosted tracks (7 albums) |
 | `covers/<slug>.jpg` | Album cover art |
@@ -57,7 +61,7 @@ server {
 
 ## Design notes (the non-generic part)
 
-- **Color**: base is deep navy (`hsl(226,45%,7%)`). As you scroll, JS interpolates the background and accent through **green → orange** (`--bg-top`, `--bg-bottom`, `--acc`), so the page literally shifts palette down the page. Tune in `css/style.css` + `js/main.js`.
+- **Color**: two themes, switched with the top-right button and remembered in localStorage. **Light (default)** revives the 2020 redesign: sand `#dacc9d` background, pink `#cc9dda`→sand gradient banner, brown-gold text, teal links, green rules. **Dark** revives the 2014 homepage: navy `#000066`, yellow headings, light-blue text, blue links. Both palettes are defined as CSS variables at the top of `css/retro.css` — tweak them there.
 - **Visual language**: schematic grid overlay, oscilloscope divider, monospace "test equipment" labels, KO6ITO Morse-code animation (`-.- --- -.... .. - ---`) — a nod to both the EE and ham-radio sides of the site.
 - **Music** is deliberately its own world: record-crate album rail, jukebox player with live spectrum visualizer, bonus-track badges for songs added on Bandcamp after original releases.
 

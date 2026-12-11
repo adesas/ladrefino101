@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reading a Zaj — Dab Neeg Phau Ib · ladrefino101</title>
+  <meta name="description" content="Read a Dab Neeg Phau Ib story side-by-side in Hmong and English, with the narration playlist embedded to listen along.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <link rel="stylesheet" href="../css/retro.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+
+<div class="page">
+
+  <div class="site-banner">
+    <h1 id="storyTitle">★ Dab Neeg Phau Ib ★</h1>
+    <div class="tagline" id="storySub">loading&hellip;</div>
+    <div class="tagline">
+      <a href="index.html">&laquo; all twelve Zaj</a>
+      &nbsp;|&nbsp;
+      <a href="#" id="prevZaj" title="Previous story">&lang; prev</a>
+      &nbsp;
+      <a href="#" id="nextZaj" title="Next story">next &rang;</a>
+    </div>
+  </div>
+
+  <hr>
+
+  <!-- ================= EMBEDDED NARRATION ================= -->
+  <section id="narration">
+    <h2>~*~ Listen along ~*~</h2>
+    <p style="text-align:center" id="narrNote">The full narrated collection (Hmong RPA subtitles + English subtitles) is on YouTube. Open the playlist and read along:</p>
+    <div class="video-embed">
+      <iframe id="ytEmbed" src="" title="Dab Neeg Phau Ib narration playlist" loading="lazy"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+        allowfullscreen></iframe>
+    </div>
+    <p style="text-align:center">
+      <a class="btn" href="https://youtube.com/playlist?list=PLVk4ecSCC_-c" target="_blank" rel="noopener">Open the playlist on YouTube &nearr;</a>
+    </p>
+  </section>
+
+  <hr>
+
+  <!-- ================= NAME KEY ================= -->
+  <section id="nameKey" style="display:none">
+    <h2>~*~ Name key ~*~</h2>
+    <p style="text-align:center;font-size:.85rem">These names are kept literally from the Hmong. Meanings shown for reference:</p>
+    <table class="spec-table" style="max-width:560px;margin:10px auto 0" id="nameTable"></table>
+  </section>
+
+  <hr>
+
+  <!-- ================= SIDE-BY-SIDE TEXT ================= -->
+  <section id="story">
+    <h2>~*~ The story ~*~</h2>
+    <p style="text-align:center;font-size:.85rem">Hmong original on the left, my literal-but-faithful English translation on the right.
+    On small screens the two stack (Hmong first).</p>
+    <div id="segments"><!-- filled by JS --></div>
+  </section>
+
+  <div class="construction"><span>🚧 More Zaj coming — the translation never stops 🚧</span></div>
+
+  <footer>
+    <div class="foot-name">KO6ITO &middot; EIT &middot; storyteller</div>
+    <div class="fine">&copy; <span data-year>2026</span> ladrefino101 &middot; <i>Dab Neeg Phau Ib</i>, trans. literally but faithfully</div>
+  </footer>
+
+</div>
+
+<script src="../js/phauib-data.js"></script>
+<script src="../js/main.js"></script>
+<script>
+(function(){
+  var books = window.PHAU_IB_BOOKS || [];
+  if (!books.length) { document.getElementById('storySub').textContent = 'no story data found'; return; }
+
+  /* which Zaj? from ?zaj=zj01, else first */
+  var m = (location.search.match(/[?&]zaj=([a-z0-9]+)/i) || [])[1];
+  var idx = books.findIndex(function(b){ return b.slug === m; });
+  if (idx < 0) idx = 0;
+  var book = books[idx];
+
+  document.title = book.title_en + ' — Dab Neeg Phau Ib · ladrefino101';
+  document.getElementById('storyTitle').textContent = '★ ' + book.title_en + ' ★';
+  document.getElementById('storySub').innerHTML = '<i>' + book.title_hm + '</i> &middot; Zaj ' + (idx + 1) + ' of ' + books.length +
+    (book.author ? ' &middot; ' + book.author : '');
+
+  /* prev / next */
+  var prev = document.getElementById('prevZaj'), next = document.getElementById('nextZaj');
+  if (idx > 0) { prev.href = 'read.html?zaj=' + books[idx - 1].slug; } else { prev.style.opacity = .4; prev.style.pointerEvents = 'none'; }
+  if (idx < books.length - 1) { next.href = 'read.html?zaj=' + books[idx + 1].slug; } else { next.style.opacity = .4; next.style.pointerEvents = 'none'; }
+
+  /* embed the YouTube playlist (starts at the video for this Zaj when we can match it) */
+  var embed = document.getElementById('ytEmbed');
+  embed.src = 'https://www.youtube.com/embed/videoseries?list=PLVk4ecSCC_-c&rel=0';
+
+  /* fetch the full Zaj JSON (has the actual text) */
+  fetch('data/' + book.slug + '.json').then(function(r){ return r.json(); }).then(function(d){
+    var segEl = document.getElementById('segments');
+    var html = '';
+    var scene = 0;
+    d.segments.forEach(function(s){
+      if (!s.hm && !s.en) return;              /* silent / cover pages */
+      scene++;
+      var hm = (s.hm || []).map(function(x){ return '<p class="hm-line">' + esc(x) + '</p>'; }).join('');
+      var en = (s.en || []).map(function(x){ return '<p class="en-line">' + esc(x) + '</p>'; }).join('');
+      html += '<div class="scene">' +
+        '<div class="scene-head">► scene ' + scene + (s.page ? ' <span class="scene-page">(book ' + esc(s.page) + ')</span>' : '') + '</div>' +
+        '<div class="scene-cols">' +
+          '<div class="scene-col"><div class="col-label">Hmong</div>' + (hm || '<p class="hm-line"><i>(no text)</i></p>') + '</div>' +
+          '<div class="scene-col"><div class="col-label">English</div>' + (en || '<p class="en-line"><i>(not translated yet)</i></p>') + '</div>' +
+        '</div></div>';
+    });
+    segEl.innerHTML = html;
+
+    /* name key, if the book defines one */
+    if (d.names && Object.keys(d.names).length) {
+      var nt = document.getElementById('nameTable');
+      document.getElementById('nameKey').style.display = '';
+      nt.innerHTML = Object.keys(d.names).map(function(k){
+        return '<tr><td>' + esc(k) + '</td><td>' + esc(d.names[k]) + '</td></tr>';
+      }).join('');
+    }
+  }).catch(function(e){
+    document.getElementById('segments').innerHTML = '<p style="text-align:center">Could not load the text for this Zaj (' + esc(e.message) + ').</p>';
+  });
+
+  function esc(s){
+    return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+  }
+})();
+</script>
+</body>
+</html>

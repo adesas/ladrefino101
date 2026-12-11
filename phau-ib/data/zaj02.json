@@ -1,0 +1,828 @@
+{
+ "slug": "zaj02",
+ "title_hm": "Zaj 2: Nuj Sis Loob Thiab Muam Nkauj Ntsum",
+ "title_en": "Rich Mutual Boar and Sister Spirit Maiden",
+ "author": "Yaj Xov Txiab",
+ "names_literal": true,
+ "names": {
+  "Nuj Sis Loob": "Rich Mutual Boar (?)",
+  "Sis Loob": "Mutual Boar (?)",
+  "Muam Nkauj Ntsum": "Sister Spirit Maiden (?)",
+  "Muam Nkauj See": "Sister Melody Maiden (?)",
+  "Ntxawm Nkauj See": "Youngest Melody Maiden (?)",
+  "Nkauj See": "Melody Maiden (?)",
+  "Niam Nkauj Ntxawm": "Youngest Maiden",
+  "Ntuj Sua Teb Tom Peg": "Upper Converging Sky-Land (?)",
+  "Ntuj Sua Teb Tom Taug": "Lower Converging Sky-Land (?)",
+  "Poj Ntxoog": "Forest Demoness",
+  "Ntxwg Nyoog": "Demon King"
+ },
+ "segments": [
+  {
+   "page": "book_016.png",
+   "rotate": true,
+   "silent": true,
+   "duration": 5.0
+  },
+  {
+   "page": "book_018.png",
+   "hm": [
+    "Puag thaum ub ov, muaj ob niam txiv yug tau ib tug me nyuam tub, nkawd muab tis npe hu ua Nuj Sis Loob no.",
+    "Ciav Sis Loob hlob los ov, Sis Loob kawm dab tsi los txawj.",
+    "Zaj tshoob txiv xaiv los txawj. Txawj txawj qeeg li."
+   ],
+   "en": [
+    "Long, long ago, a husband and wife had a baby boy, and they gave him the name Rich Mutual Boar.",
+    "As Mutual Boar grew up, whatever he studied, he mastered.",
+    "He mastered the wedding chants and funeral songs too, and he was extraordinarily skilled at playing the reed pipes."
+   ]
+  },
+  {
+   "page": "book_018.png",
+   "hm": [
+    "Nyob ntuj Sua teb tom peg, txawm muaj ib tug ntxhais hu ua Muam Nkauj See.",
+    "Hos Sis Loob mas nyob ntuj Sua teb tom taug.",
+    "Ntxawm Nkauj See nyob ntuj Sua teb tom peg. Luag txawm muaj neeg tuaj mus nqes tsev yuav nws lauj.",
+    "Ces Ntxawm Nkauj See niam txiv neej nus zoo siab muab tshoob tas lawm lauj! Ntxawm Nkauj See thiaj hais tias:",
+    "\"Aub! Ua li cas los nej yeej yuav muab kuv rau lawv no, ces cia nej mus hu kom tau Nuj Sis Loob nyob ntuj Sua teb tom taug",
+    "tuaj tshuab qeej xa tshoob no, ces kuv mus kuv li ua neej.",
+    "Yog nej mus hu tsis tau Nuj Sis Loob tuaj tshuab qeej xa kuv tshoob ces kuv mus los kuv yeej tsis ua neej li nawd!\""
+   ],
+   "en": [
+    "Up in Upper Converging Sky-Land, there lived a maiden named Sister Melody Maiden.",
+    "Mutual Boar, meanwhile, lived down in Lower Converging Sky-Land.",
+    "While Youngest Melody Maiden lived in Upper Converging Sky-Land, suitors came to her house to ask for her hand in marriage.",
+    "Youngest Melody Maiden's parents and brothers gladly agreed to the marriage! Then Youngest Melody Maiden said:",
+    "\"Oh! Since no matter what, you are determined to give me to them, then go and summon Rich Mutual Boar from Lower Converging Sky-Land",
+    "to come play the reed pipes to escort this wedding, and only then will I go and make a married life.",
+    "If you cannot summon Rich Mutual Boar to play the reed pipes and escort my wedding, even if I go, I will never settle down in marriage!\""
+   ]
+  },
+  {
+   "page": "book_018.png",
+   "hm": [
+    "Ces tog niam txiv neej nus txawm tso neeg nug Sis Loob moo tshuav tuaj ntag lauj!",
+    "Tuaj tuaj txog ntuj Sua teb tom taug, tuaj nrhiav tau Sis Loob lauj!",
+    "Thaum ntawd mas Sis Loob yeej muaj poj niam lawm. Nkawd muaj ib tug me tub zaum taus lawm.",
+    "Ces luag tuaj nrhiav tau Sis Loob. Sis Loob txawm lees mus lawm lauj. Sis Loob tias:",
+    "\"Aub! Neb mus. Txog nyuj hli kaum tsib tso kuv mam li tuaj.\""
+   ],
+   "en": [
+    "So her parents and brothers sent messengers to inquire after Mutual Boar and track him down!",
+    "They traveled all the way to Lower Converging Sky-Land and found Mutual Boar!",
+    "By that time, Mutual Boar already had a wife, and the two of them had a little son who was already able to sit up.",
+    "When the messengers found Mutual Boar, he agreed to go. Mutual Boar said:",
+    "\"Oh! Go on back. When the fifteenth day of the Ox Month arrives, I will come.\""
+   ]
+  },
+  {
+   "page": "book_018.png",
+   "hm": [
+    "Luag txawm rov qab lawm lauj! Luag rov mus npaj dej npaj cawv txhij lauj!",
+    "Txog nyuj hli tim kaum tsib, ces Sis Loob noj tshais tas nws yuav mus tiag.",
+    "Tab sis tsis muaj kev, hav zoov nuj txeeg. Ces Sis Loob poj niam txawm hais rau Sis Loob tias:",
+    "\"Sis Loob, cas koj yuav tsis mloog kuv lus? Cuaj kaum los koj yuav mus xwb.",
+    "Niag ntuj deb kev ncua ntev. Niag hav zoov nuj xiab zoo li no. Koj mus koj tsis lam taus lam haus dej nawd!",
+    "Thaum twg koj yuav haus dej mas koj ce peb taus tes pov qab deg, peb taus tes pov hauv dej, koj mam li haus nawd!\""
+   ],
+   "en": [
+    "So the messengers returned home, and the hosts prepared water and liquor until everything was ready!",
+    "When the fifteenth day of the Ox Month arrived, Mutual Boar finished breakfast and prepared to set out in earnest.",
+    "However, there was no proper road—only wild, untamed jungle. So Mutual Boar's wife said to him:",
+    "\"Mutual Boar, why won't you listen to my words? No matter what, you insist on going.",
+    "The sky is far and the journey is long, through deep, wild jungle like this. When you travel, do not recklessly drink water!",
+    "Whenever you are about to drink water, scoop three handfuls and toss them downstream, and three handfuls and toss them upstream, and only then may you drink!\""
+   ]
+  },
+  {
+   "page": "book_019.png",
+   "hm": [
+    "Sis Loob txawm tig los plhws nws tus me tub taub hau tas, Sis Loob txawm tuaj lawm lauj!",
+    "Sis Loob tuaj lawm tau ib hnub ob tog tsaus, ces hnub ob Sis Loob nqhis nqhis dej lauj!",
+    "Lub hav twg los qhuav qhawv xwb. Sis Loob txawm seev tias:",
+    "\"Ab! Cas yuav nqhis kuv dej ua luaj! Lam muaj ib tug dej nyob qhov twg es kuv sim mus haus ib pas saib?\""
+   ],
+   "en": [
+    "Mutual Boar turned and stroked his little son's head, and then he set out on his journey!",
+    "Mutual Boar traveled for a day and two nights, and by the second day he was terribly thirsty!",
+    "Every valley he crossed was completely bone-dry. Mutual Boar sighed and murmured:",
+    "\"Oh! Why am I so terribly thirsty! If only there were a stream somewhere so I could go and take even a single gulp!\""
+   ]
+  },
+  {
+   "page": "book_019.png",
+   "hm": [
+    "Ces ib niag Poj Ntxoog, mas nws yeej nyiam nyiam Sis Loob thaum ub lawm, niag Poj Ntxoog txawm hnov.",
+    "Nws txawm khiav khiav mus ua ntej, mus tso zoj zis rau tom ib lub hav qhuav uas nyob ntawm ncauj ke es Sis Loob yuav mus thiab ntag.",
+    "Tso zoj zis, tsuas tias me kwj nrov tiv tauv ntag.",
+    "Sis Loob txawm hnov, cas dej nrov tiv tauv? Sis Loob xav tias: \"Ab! Nqhis hwv ces mus haus lauj!\""
+   ],
+   "en": [
+    "Now a Forest Demoness, who had long been infatuated with Mutual Boar since days of old, happened to hear him.",
+    "She hurried on ahead and urinated into a dry ravine right at the mouth of the path that Mutual Boar was about to take.",
+    "She urinated until a little streamlet went trickling and babbling along.",
+    "Mutual Boar heard the water trickling and babbling, and thought to himself, \"Ah! I am so thirsty—let me go and drink!\""
+   ]
+  },
+  {
+   "page": "book_019.png",
+   "hm": [
+    "Sis Loob mus txog ntawm ntug dej, Sis Loob txawm tsis nco nws poj niam lo lus lawm lauj!",
+    "Sis Loob txawm ce zoj tau ob taus tes los haus tas nrho,",
+    "ce tau ib taus tes los npuav yaug nws rab qeej tsuag tsuag tas nrho, muab nchuav nthwv pov tseg.",
+    "Sis Loob nyuam qhuav mus zoj ob peb dag xwb, niag Poj Ntxoog txawm siv luag tawg nto pem qaum kev tias:",
+    "\"Aub yaud! Sis Loob niam heev diam! Cas haus kuv qub thiab.\"",
+    "Sis Loob txawm cem tias: \"Nyuag nkhaus taw kod! Koj tsis yeem hais ntau nawd!\"",
+    "Niag Poj Ntxoog cia li ploj ntais lawm lauj."
+   ],
+   "en": [
+    "When Mutual Boar reached the water's edge, he completely forgot his wife's warning!",
+    "Mutual Boar scooped up two handfuls and drank them all down,",
+    "then scooped another handful into his mouth to quickly rinse out his reed pipes and poured the water away.",
+    "Mutual Boar had barely walked a few paces further when the Forest Demoness burst out laughing from up on the ridge above the trail, calling out:",
+    "\"Oh ho! Mutual Boar thinks he's so mighty—yet he went and drank my filth too!\"",
+    "Mutual Boar cursed back, \"You wretched crooked-foot! Don't you dare run your mouth!\"",
+    "And the Forest Demoness vanished without a trace."
+   ]
+  },
+  {
+   "page": "book_019.png",
+   "hm": [
+    "Sis Loob txawm mus ntxiv thiab. Mus mus txog ntua ib lub hav zoov nuj xiab. Pob zeb pob tuas lawm xwb lauj!",
+    "Txoj kev mas kawg nkaus hauv niag dawm ntawd lawm. Sis Loob txawm chaws dhau plaws lawm thiab, tsis ua cas.",
+    "Sis Loob mus txog ntua ntuj Sua teb tom peg ov. Luag mas niam ua noj ua haus pa taws ncho log lauj!",
+    "Luag niam noj haus nchuav nthwv, tos Sis Loob xwb lauj!",
+    "Sis Loob mas niam mus tshuab tshuab qeej xa ntxhais Ntxawm Nkauj See, tshuab tshuab ib hmo.",
+    "Tag kis yuav kaj ntug, ho yuav tshuab xa ntxhais Nkauj See mus lawm tom tus vauv tsev.",
+    "Ces hnub ntawd Sis Loob nyob tsis qab li lauj! Ua li cas los ntxhov Sis Loob siab li lauj."
+   ],
+   "en": [
+    "Mutual Boar walked on further, until he reached a wild, deep jungle filled with nothing but rocks and cliffs!",
+    "The trail narrowed right down into that great mountain pass, and Mutual Boar slipped straight through it without any trouble.",
+    "Mutual Boar arrived in Upper Converging Sky-Land, where the hosts were cooking and feasting with clouds of hearth smoke billowing up!",
+    "They were eating and drinking in lavish abundance, just waiting for Mutual Boar!",
+    "Mutual Boar at once began playing the reed pipes to escort the bride Youngest Melody Maiden, playing all through the night.",
+    "By dawn the next morning, he was to play the reed pipes to escort Melody Maiden to the bridegroom's house.",
+    "Yet that day, Mutual Boar felt completely out of sorts! No matter what, his heart was deeply troubled."
+   ]
+  },
+  {
+   "page": "book_020.png",
+   "hm": [
+    "Nws tshuab tsis tsheej qeej li. Ces Sis Loob txawm hais rau nws tus phooj ywg uas nrog nws tshuab qeej xa tshoob ntawd tias:",
+    "\"Ab! Kwv yaig kwv luag lauj! Tav no ces koj nyob koj khee wb qeej tshuab, koj khee wb nqaij noj lauj!",
+    "Kuv tuaj lawm, kuv tseg tau kuv tus me tub nyuam qhuav txawj luag nrog kuv poj niam nyob tom tsev xwb tsis muaj neeg nrog zov li.",
+    "Ntxhov kuv siab dhau hwv lawm. Tsis pom qab yuav ua li cas. Koj nyob tso. Koj ua ib siab khee wb qeej tshuab mog.\"",
+    "Tiam sis twb yog niag Poj Ntxoog los yuj Sis Loob siab xwb.",
+    "Ces luag cuaj cheem kaum cheem los cheem tsis tau Sis Loob li lauj!",
+    "Cuaj kaum los Sis Loob yuav rov qab xwb. Luag cheem cheem tsis tau, ces Sis Loob txawm los lawm lauj!"
+   ],
+   "en": [
+    "He could not even play a complete tune on his reed pipes. So Mutual Boar said to his companion who was playing the reed pipes with him to escort the wedding:",
+    "\"Oh! My dear brother and companion! From now on, stay and play our reed pipes for both of us, and enjoy our share of the feast meat!",
+    "When I came here, I left my little son—who has only just learned to smile—at home with my wife, with no one else to watch over them.",
+    "My heart is far too troubled, and I don't know what else to do. Stay here for now, and put your whole heart into playing our reed pipes.\"",
+    "In truth, however, it was simply the Forest Demoness who had bewitched Mutual Boar's heart.",
+    "Though the hosts urged him nine ways and ten ways to stay, they could not hold Mutual Boar back at all!",
+    "No matter what, Mutual Boar was bent on returning home. Unable to detain him, they had to let him go, and Mutual Boar set off for home!"
+   ]
+  },
+  {
+   "page": "book_020.png",
+   "hm": [
+    "Sis Loob rov los txog ntua lub zoov nuj txeeg uas yog lub dawm ti ti, es neej dab kev los kawg ntawd.",
+    "Cas Sis Loob txawm los ntsib ib tug niag Poj Ntxoog pw caws taw vos ntawm kev.",
+    "Sis Loob los txog nws txawm hais tias: \"Ab! Leej muam, cas koj yuav los pw ntawm kod?\"",
+    "Niag Poj Ntxoog txawm teb tias: \"Leej yawm dab, twb yog kuv nkees nkees es kuv lam pw xwb los mas.\"",
+    "Sis Loob hais tias: \"Ab! Leej muam, koj sawv! Kuv los mus tso yuad. Nyob tsam kuv hla koj laiv mog, leej muam.\"",
+    "Niag Poj Ntxoog txawm hais tias: \"Ab! Leej yawm dab, koj los mus koj los mas! Kuv nkees nkees, kuv tsis sawv os.\""
+   ],
+   "en": [
+    "Mutual Boar made his way back to the wild jungle at the narrow mountain pass where the trails of humans and spirits came to a tight bottleneck.",
+    "There he came upon a huge Forest Demoness lying all curled up with her legs right across the path.",
+    "When Mutual Boar reached her, he said, \"Oh! Sister, why are you lying right there?\"",
+    "The Forest Demoness replied, \"Brother-in-law, I am just so terribly tired, so I lay down here for a bit.\"",
+    "Mutual Boar said, \"Oh! Sister, please get up! Let me pass through first, lest I end up stepping over you, Sister!\"",
+    "The Forest Demoness replied, \"Oh! Brother-in-law, just go right on past! I'm far too tired; I'm not getting up.\""
+   ]
+  },
+  {
+   "page": "book_020.png",
+   "hm": [
+    "Sis Loob tias: \"Ab! Txhob ua li. Kuv maj kev tiag laiv, leej muam.\"",
+    "Poj Ntxoog tias: \"Ab! Koj maj ces koj hla los mus tiag, leej yawm dab.\"",
+    "Ces niag Poj Ntxoog cuaj kaum los tsis sawv li lauj!",
+    "Sis Loob nrog sib cav txaus nkaus los tsis sawv li thiab. Hais li cas los tsis sawv li.",
+    "Sis Loob txawm hais tias: \"Ab! Leej muam yog tias cuaj kaum los koj yeej tsis sawv li no, kuv hla koj.",
+    "Koj tsis txhob tu siab laiv, leej muam.\""
+   ],
+   "en": [
+    "Mutual Boar said, \"Oh! Don't be like that. I'm truly in a hurry on my journey, Sister.\"",
+    "The Forest Demoness said, \"Oh! If you're in a hurry, then just step right over me and go on, Brother-in-law.\"",
+    "No matter what, the Forest Demoness refused to get up!",
+    "Mutual Boar argued back and forth with her to no end, yet she still would not get up; nothing he said could budge her.",
+    "So Mutual Boar said, \"Oh! Sister, if you truly refuse to get up no matter what, then I will step over you.",
+    "Please don't take offense, Sister.\""
+   ]
+  },
+  {
+   "page": "book_021.png",
+   "hm": [
+    "Poj Ntxoog tias: \"Tsis tu los mas, leej yawm dab. Koj maj ke, ces koj los koj xwb los maj!\"",
+    "Sis Loob txawm hla nruam los, Poj Ntxoog txawm lawg taw rau Sis Loob. Sis Loob ntog ua yas daws rau ntawd lawm lauj!",
+    "Yuav mus lawm tom ntej los mus tsis taus. Yuav rov los rov tsis taus lauj! Sawv los tsis tau li lawm thiab!",
+    "Thaum ntawd Sis Loob thiaj seev hais tias:",
+    "\"Ab! Leej twg npab ncab tsa tau kuv ces kuv ua nws nyab. Leej twg npab ntev tsa tau kuv ces kuv ua leej twg sev lauj!\"",
+    "Poj Ntxoog txawm sawv tsees ntag. Nws hais tias: \"Tiag los, Sis Loob? Yog kuv tsa tau koj sais kuv yuav koj laiv!",
+    "Yog koj tsis yuav kuv mas kuv tsis zoo siab nawb!\"",
+    "Sis Loob teb tias: \"Aub! Tiag os, leej muam. Yog koj tsa tau ces kuv yuav tiag.\"",
+    "Niag Poj Ntxoog txawm cev loo tes los tuav nkaus Sis Loob tes rub loo Sis Loob sawv tsees.",
+    "Cas rov muaj zog li qub ntag, yuav mus twg los mus taus lawm thiab lauj!"
+   ],
+   "en": [
+    "The Forest Demoness said, \"I won't take offense at all, Brother-in-law. You're in a hurry on the road, so just go right on past!\"",
+    "As Mutual Boar strode right over her, the Forest Demoness thrust out her foot and tripped him, and Mutual Boar collapsed helplessly right there on the spot!",
+    "He could not move forward, nor could he turn back! He could not even stand up anymore!",
+    "Then Mutual Boar sighed and cried out:",
+    "\"Oh! Whoever has straight arms strong enough to lift me up, I will become their bride! Whoever has long arms able to lift me up, I will become their spouse!\"",
+    "The Forest Demoness sprang straight to her feet and said, \"Really, Mutual Boar? If I can lift you up, then I am going to marry you!",
+    "And if you don't marry me, I won't be pleased!\"",
+    "Mutual Boar answered, \"Oh! Really, Sister. If you can lift me up, I truly will marry you.\"",
+    "The Forest Demoness reached right out, gripped Mutual Boar's hand tightly, and pulled him straight to his feet.",
+    "Suddenly his strength returned just as before, and he was able to walk anywhere again!"
+   ]
+  },
+  {
+   "page": "book_021.png",
+   "hm": [
+    "Niag Poj Ntxoog txawm coj Sis Loob mus lawm lauj! Niag Poj Ntxoog ua ntej ces Sis Loob txawm lawv niag Poj Ntxoog qab lawm thiab.",
+    "Thaum ntawd, ob tug txawm tsis taug kev lawm lauj, mus hav zoov lawm xwb!",
+    "Nkawd mus mus ib hnub, txawm mus txog rau pem ib lub roob. Tshaib tshaib Sis Loob plab.",
+    "Nkawd mus me ntsis ntxiv, cas ntsia nram tiaj, na has cav muaj ib lub nyuag zos Hmoob.",
+    "Muaj ib lub roob nyob ze ntawd Sis Loob nkawd mus nyob nyob saud tau peb hnub. Sis Loob txawm seev tias:",
+    "\"Ab! Cas yuav nqhis kuv taum paj ua luaj!",
+    "Paub li kuv nyob kuv hauv tsev, ces ntshai kuv sev niam nkauj Ntxawm twb zom taum paj rau kuv noj lawm te!\"",
+    "Poj Ntxoog txawm nug tias: \"Tiag los, Sis Loob?\" Sis Loob tias: \"Tiag! Nqhis taum paj kawg tiag hos!\"",
+    "Poj Ntxoog txawm hais tias: \"Aub! Yog li no ces koj nyob twj ywm, es kuv mus nrhiav los rau koj noj kom koj txhob nqhis nqhis nawd!\""
+   ],
+   "en": [
+    "So the Forest Demoness led Mutual Boar away! The Forest Demoness went in front, and Mutual Boar followed behind her.",
+    "From then on, the two of them no longer followed any trail—they just went straight through the deep forest!",
+    "They walked for a whole day until they climbed up onto a mountain, and Mutual Boar grew terribly hungry.",
+    "They went a little further, and looking down into the valley floor, lo and behold, there was a little Hmong village!",
+    "There was a mountain nearby, and Mutual Boar and she went and stayed up on top of it for three days. Then Mutual Boar sighed and murmured:",
+    "\"Oh! How terribly I crave fresh tofu!",
+    "If only I were back in my own home, surely my wife Youngest Maiden would have already ground soybeans to make tofu for me to eat!\"",
+    "The Forest Demoness asked, \"Really, Mutual Boar?\" Mutual Boar said, \"Truly! I'm craving tofu so very much!\"",
+    "The Forest Demoness said, \"Oh! In that case, stay quietly right here, and I'll go find some to bring back for you to eat so you won't be craving it so badly!\""
+   ]
+  },
+  {
+   "page": "book_022.png",
+   "hm": [
+    "Niag Poj Ntxoog txawm dam tau ib re nplooj rau Sis Loob tuav.",
+    "Niag Poj Ntxoog txawm lawm zoj me ntsis, txawm mus nyiag tau Hmoob ib phiab taum paj taum tsuab ncho lug",
+    "thiab ib fam tawb mov txua los rau Sis Loob noj.",
+    "Sis Loob nyob nyob tau ib hnub tom qab ntxiv. Nws txawm rov seev hais tias:",
+    "\"Ab! Cas yuav tsis tsim txiaj, es yuav tsis nrog yus poj niam me nyuam nyob, es yuav tuaj nyob tus niag zoo li no?",
+    "Nyob li yog kuv nyob kuv hauv tsev, tej niag cooj laus qaib ntshe kuv sev niam nkauj Ntxawm twb tua rau kuv noj lawm te!",
+    "Cas yuav tuaj nyob ua khab ua khuav li no?\"",
+    "Niag Poj Ntxoog txawm hais tias: \"Tiag los, Sis Loob?\" Sis Loob teb tias: \"Tiag hos!\"",
+    "Niag Poj Ntxoog txawm hais tias: \"Yog li no ces, Sis Loob, koj nyob twj ywm ntawm no, es kuv mus nrhiav los rau koj noj yuad!\"",
+    "Sis Loob thiaj teb tias: \"Aws! Koj sim mus nrhiav saib puas tau maj!\""
+   ],
+   "en": [
+    "The Forest Demoness broke off a leafy branch for Mutual Boar to hold.",
+    "She slipped away for just a little while and stole from the Hmong villagers a basin of steaming hot fresh tofu",
+    "and a small woven basket of cooked rice to bring back for Mutual Boar to eat.",
+    "Mutual Boar stayed on for one more day, and then he sighed and lamented again:",
+    "\"Oh! How worthless I am, not staying with my own wife and child, and instead coming to live with a creature like this!",
+    "If I were back at home in my own house, surely my wife Youngest Maiden would have already slaughtered those big old coop chickens for me to eat!",
+    "Why must I live in such a wretched, barren state like this?\"",
+    "The Forest Demoness asked, \"Really, Mutual Boar?\" Mutual Boar answered, \"Truly!\"",
+    "The Forest Demoness said, \"If so, Mutual Boar, stay quietly right here, and I'll go find some to bring back for you to eat!\"",
+    "Mutual Boar replied, \"Yes! Go try to find some and see if you can get it!\""
+   ]
+  },
+  {
+   "page": "book_022.png",
+   "hm": [
+    "Niag Poj Ntxoog txawm dam zoj tau ib re nplooj rau Sis Loob tuav.",
+    "Ces niag Poj Ntxoog nyuam qhuav mus txog nram ntug zos xwb, txawm muaj ob tug yoov los tsaws Sis Loob qhov muag.",
+    "Sis Loob tsis paub, Sis Loob txawm muab rev nplooj los nplawm yoov. Ces dev tom tsij qees lauj!",
+    "Hmoob txawm tawm plaws hauv tsev tuaj. Ces neeg qw zom zaws tias: \"Aub yaud! Dev tom Poj Ntxoog lawm lauj!\"",
+    "Sis Loob tsis paub li. Nws rau rau siab muab rev nplooj nplawm yoov lauj!",
+    "Hmoob txhaub dev tom ceev ceev Poj Ntxoog tuag lawm lauj!",
+    "Sis Loob txawm xav xav, ab! Ntshai yog kuv tsis paub, kuv muab rev nplooj los nplawm yoov,",
+    "es thiaj thaiv tsis tau niag Poj Ntxoog ntag lauj!",
+    "Ab! Cas kuv yuav tsis paub? Nyem no Poj Ntxoog tuag lawm ces ntshai yuav tsis muaj neeg nrhiav rau kuv noj lawm lauj!",
+    "Ab! Ntshai kuv yuav rov muab qub yeej cum tso rov mus tsev lauj!",
+    "Ces Sis Loob txawm rov qab los txog ntua ntawm qhov niag Poj Ntxoog pw tav nws kev ntag. Ces Sis Loob txawm los pw tav nws kev ntag."
+   ],
+   "en": [
+    "The Forest Demoness quickly broke off a leafy branch for Mutual Boar to hold.",
+    "No sooner had the Forest Demoness reached the edge of the village below than two flies came and landed right on Mutual Boar's eyes.",
+    "Not knowing any better, Mutual Boar swung the leafy branch to swat the flies. At once the village dogs began biting furiously!",
+    "The Hmong villagers rushed straight out of their houses, shouting in uproar, \"Oh ho! The dogs are attacking a Forest Demoness!\"",
+    "Mutual Boar still had no idea, and he kept swatting earnestly at the flies with the leafy branch!",
+    "The villagers sicced their dogs on her furiously, and the Forest Demoness was killed!",
+    "Mutual Boar thought to himself, \"Oh! Because I didn't know, I used the leafy branch to swat the flies,",
+    "and that failed to shield the Forest Demoness!",
+    "Oh! How could I not have known? Now that the Forest Demoness is dead, I fear there will be no one left to find food for me!",
+    "Oh! Perhaps I had better try that same old trick myself first before heading back home!\"",
+    "So Mutual Boar went right back to the very spot where the Forest Demoness had lain across his path, and Mutual Boar lay down across the trail himself."
+   ]
+  },
+  {
+   "page": "book_023.png",
+   "hm": [
+    "Txog ntawm kem tsua ti ti ntawd ntag. Sis Loob txawm los pw tav kev ntawd thiab ntag.",
+    "Cas ib me ntsis zoj xwb, Ntxawm Nkauj See txawm siv ib lub zam lub kaus plav yeev tuaj txog ntua ntawm qhov Sis Loob pw thiab ntag lauj!",
+    "Ntxawm Nkauj See txawm nug tias: \"Yawm dab, ua li cas koj yuav los pw qhov no nab yuad?\"",
+    "Sis Loob tias: \"Ab! Yog kuv nkees nkees es kuv thiaj li los pw qhov no naj.\"",
+    "Nkauj See tias: \"Koj sawv, es kuv yuav tuaj mus lawm tom kuv niam thiab kuv txiv lawv. Nyob ntsis kuv hla koj laiv!\"",
+    "Sis Loob tias: \"Aub! Leej muam, koj maj kev ces koj hla koj li las.\""
+   ],
+   "en": [
+    "It was right at that narrow rocky cleft, and Mutual Boar lay down blocking the trail there as well.",
+    "In just a little while, Youngest Melody Maiden came gliding along in fine festive attire, carrying an umbrella, and arrived right where Mutual Boar was lying!",
+    "Youngest Melody Maiden asked, \"Brother-in-law, why are you lying down here?\"",
+    "Mutual Boar replied, \"Oh! I'm just so terribly tired, that's why I lay down here.\"",
+    "Melody Maiden said, \"Please get up, for I am on my way back to my mother and father's home. Otherwise I might have to step over you!\"",
+    "Mutual Boar said, \"Oh! Sister, if you're in a hurry on your journey, just go ahead and step over me!\""
+   ]
+  },
+  {
+   "page": "book_023.png",
+   "hm": [
+    "Ces ob tug sib hais sib hais ntev loo lawm lauj! Sis Loob tsis sawv li ntag.",
+    "Ntxawm Nkauj See thiaj hais tias: \"Ab! Leej yawm dab, yog li saiv kuv hla koj. Koj tsis txhob tu siab laiv!\"",
+    "Sis Loob teb tias: \"Aub! Kuv yeej pw kuv ntawm no ces tsis tu li ntag lauj!\"",
+    "Ntxawm Nkauj See hla nruam tuaj mus.",
+    "Sis Loob cev taw tuaj mus ib nyuag nqe xwb, Ntxawm Nkauj See ntog ua yas daws rau ntawd lawm thiab lauj!"
+   ],
+   "en": [
+    "The two of them argued back and forth for quite a long time! Mutual Boar simply would not get up.",
+    "At last Youngest Melody Maiden said, \"Oh! Brother-in-law, if that's how it is, then I will step over you. Please don't take offense!\"",
+    "Mutual Boar answered, \"Oh! I'm the one lying right here, so I won't take offense at all!\"",
+    "Youngest Melody Maiden took a bold stride over him.",
+    "Mutual Boar stuck out his foot and barely hooked hers, and Youngest Melody Maiden collapsed helplessly right there on the spot too!"
+   ]
+  },
+  {
+   "page": "book_023.png",
+   "hm": [
+    "Ntxawm Nkauj See mas yog tus uas Sis Loob tuaj mus tshuab qeej xa tshoob.",
+    "Tiam sis mas Sis Loob tshuab qeej tsis kawg, ces Ntxawm Nkauj See thiaj li tsis zoo siab mus ua neej.",
+    "Ob tug txawm sib tham sib tham. Sis Loob nug tias: \"Aub! Ua li, koj yog leej twg nas, leej muam?\"",
+    "Ntxawm Nkauj See thiaj hais tias: \"Aub! Kuv ces yog tus ntxhais uas lawv muab quas mus ua nyab.",
+    "Kuv hais tias kom lawv mus hu Sis Loob nyob ntuj Sua teb tom taug tuaj tshuab qeej xa kuv no.",
+    "Lawv mus hu nws tuaj. Tuaj txog nws tshuab qeej xa kuv tsis kawg.",
+    "Ces nyem no kuv mus, kuv thiaj tsis zoo siab mus ua neej. Kuv thiaj khiav tuaj mus lawm tim kuv niam thiab kuv txiv lawv.\"",
+    "Nuj Sis Loob thiaj hais tias: \"Sis Loob, ces yog kuv ntag los mas!"
+   ],
+   "en": [
+    "Now Youngest Melody Maiden was the very bride whose wedding Mutual Boar had come to escort with his reed pipes.",
+    "Because Mutual Boar had not finished playing the reed pipes to the end, Youngest Melody Maiden had not been happy to settle into her marriage.",
+    "The two of them began talking together, and Mutual Boar asked, \"Oh! Say, who are you, Sister?\"",
+    "Youngest Melody Maiden replied, \"Oh! I am the daughter whom they married off to be a bride.",
+    "I told them to go summon Mutual Boar from Lower Converging Sky-Land to come play the reed pipes to escort me.",
+    "They went and summoned him, but when he arrived, he did not finish playing the reed pipes to escort me.",
+    "So when I went to my husband's home, I was unhappy in that marriage, and I ran away to return to my mother and father's house.\"",
+    "Rich Mutual Boar then exclaimed, \"Why, I myself am Mutual Boar!"
+   ]
+  },
+  {
+   "page": "book_024.png",
+   "hm": [
+    "Nyem no, kuv tuaj mus tshuab qeej ces kuv tshuab txog tog xwb, kho kuv siab hwv lawm. Kuv nyob tsis taus li.",
+    "Ces kuv thiaj li khiav los lawm. Kuv los, ces kuv los tau dab tau tsov, kuv thiaj los khuam txog tav no, mus tsis txog tsev li tiag.\"",
+    "Ntxawm Nkauj See thiaj hais tias: \"Aub! Sis Loob lauj! Yog li mas tim koj, es kuv thiaj tsis zoo siab mus ua neej.",
+    "Kuv yeej hais rau kuv cov dab laug hais tias yog tsis tau Sis Loob tuaj mus tshuab qeej mas kuv yeej tsis zoo siab mus ua neej.",
+    "Tiam sis koj tshuab qeej tsis kawg rau kuv, ces niam no kuv thiaj tuaj lawm tim kuv niam lawv tso",
+    "thim luag tsiaj puv luag nkuaj, thim luag txiaj puv luag nas tso, kuv yuav rov los ua kuv niam kuv txiv tus ntxhais no tiag.",
+    "Sis Loob lauj! Yog vim wb ntawv tiam pem ntuj los sib raug tiag lauj!",
+    "Cia wb mus lawm tom kuv niam lawv tso, mus thim luag tsiaj rau luag thiab thim luag nyiaj puv luag nas tas tso.",
+    "Koj yuav kuv kuv yuav koj. Wb mam li mus ua neej lauj!\""
+   ],
+   "en": [
+    "Just recently, I came to play the reed pipes, but I had only played halfway through when I grew terribly homesick and could not bear to stay.",
+    "So I slipped away to go home. On my way back, I ran into demons and wild beasts, so I have been held up until this very moment and still have not made it home.\"",
+    "Youngest Melody Maiden then said, \"Oh, Mutual Boar! So it was because of you that I was unhappy in that marriage!",
+    "I had told my maternal uncles that unless Mutual Boar came to play the reed pipes, I would never be happy in marriage.",
+    "Because you did not finish playing the reed pipes for me, I am now on my way back to my mother's house",
+    "so we can return their livestock to fill their pens and repay their silver to fill their coffers, and I can once again be my mother and father's daughter.",
+    "Oh, Mutual Boar! Truly it is because our decrees of destiny from heaven above were meant for each other!",
+    "Let us go to my mother's house first, to return all their livestock and repay all their silver in full.",
+    "Then you shall marry me and I shall marry you, and the two of us will build a life together!\""
+   ]
+  },
+  {
+   "page": "book_024.png",
+   "hm": [
+    "Sis Loob thiaj li nrog Ntxawm Nkauj See mus tom nws niam tais thiab yawm txiv tsev.",
+    "Nkawd mus txog, niam tais yawm txiv thiaj li thim luag tsiaj puv luag nkuaj, thim luag txiaj puv luag nas tas.",
+    "Ces Sis Loob txawm mus yuav Ntxawm Nkauj See lawm lauj! Nkawd mus nrog niam tais thiab yawm txiv, nyob nyob tau peb xyoo.",
+    "Ntxawm Nkauj See thiab Nuj Sis Loob nkawd niaj hnub mus nthua taum pauv.",
+    "Sis Loob nco nco nws poj niam nyob ntuj Sua teb tom taug thiab nws tus me nyuam.",
+    "Sis Loob niaj hnub nce mus lawm pem roob toj siab, nws niaj hnub mus seev txog nws tus poj niam thiab nws tus me nyuam.",
+    "Mus seev mus quaj mus qw ov, mus tshuab nplooj, tshuab raj lauj!"
+   ],
+   "en": [
+    "So Mutual Boar went with Youngest Melody Maiden to his mother-in-law and father-in-law's house.",
+    "When they arrived, her parents returned all the former groom's livestock to fill their pens and repaid all their silver to fill their coffers.",
+    "Then Mutual Boar married Youngest Melody Maiden, and they lived with his mother-in-law and father-in-law for three whole years.",
+    "Every day Youngest Melody Maiden and Rich Mutual Boar went out to weed the soybean fields.",
+    "Yet Mutual Boar missed his wife down in Lower Converging Sky-Land and his little child terribly.",
+    "Every single day he climbed up to a high mountain ridge and sighed in longing for his wife and child.",
+    "He went there to sigh, to weep, to cry out, and to play tunes on a leaf and on his bamboo flute!"
+   ]
+  },
+  {
+   "page": "book_024.png",
+   "hm": [
+    "Ntxawm Nkauj See nkawd mus ua tau peb hnub teb, Sis Loob mus seev tau peb hnub.",
+    "Ces Sis Loob txawm hais rau nws poj niam Ntxawm Nkauj See tias:",
+    "\"Ab! Ntxawm Nkauj See lauj! Kuv tso kuv sev muam nkauj Ntsum rau ntuj Sua teb tom taug lawm",
+    "thiab kuv ib tug tub txawj luag ntxhawv ntxhi lawm mas. Kuv nco hwv!",
+    "Koj mus hais rau niam thiab txiv tias yog niam thiab txiv kam no,",
+    "ces kom nrhiav nus tij nus kwv, niam ntxawm txiv ntxawm thiab tso coj koj thiab."
+   ],
+   "en": [
+    "After Youngest Melody Maiden and he had worked three days in the fields, and Mutual Boar had gone up to sigh in longing for three days,",
+    "Mutual Boar said to his wife Youngest Melody Maiden:",
+    "\"Oh, Youngest Melody Maiden! I left my wife Sister Spirit Maiden down in Lower Converging Sky-Land,",
+    "along with my little son who was already old enough to laugh and giggle brightly. I miss them so terribly!",
+    "Go and tell your mother and father that if they agree,",
+    "they should gather your older and younger brothers and your younger aunt and uncle to escort you as well."
+   ]
+  },
+  {
+   "page": "book_025.png",
+   "hm": [
+    "Peb mus phim. Hos yog tias niam hlob zoo nkauj dua no, ces thim peb lub kauj toog nyiaj peb lub kauj toog kub rau koj tso,",
+    "xa koj rov qab, es kuv nrog kuv sev muam Nkauj Ntsum nyob.",
+    "Hos yog coj koj mus phim, yog koj zoo nkauj dua no, ces kuv ua ib siab nrog koj ua neej tso,",
+    "xa niam hlob rov mus nrog niam hlob neej nus nyob lauj yuad!\"",
+    "Ces Muam Nkauj See thiaj los hais rau nws niam nws txiv. Yawm txiv txawm hais tias:",
+    "\"Aub! Yog li ces ntshai tus vauv muaj niam hlob nyob tom tsev lawm tiag, es tus vauv thiaj li tsis zoo siab ua neej.",
+    "Ces yuav xa los sis cia nej xa kuv Ntxawm Nkauj See mus phim saib lauj.",
+    "Hais niam ntxawm txiv ntxawm tso. Tag kis, nej ua tshais noj ntxov ntxov es nej mus lauj!\""
+   ],
+   "en": [
+    "Let us go and compare beauty. If my first wife is more beautiful, then I will repay you three silver neck-rings and three gold neck-rings,",
+    "and send you back home, while I stay with my wife Sister Spirit Maiden.",
+    "On the other hand, when we bring you to compare, if you are more beautiful, then I will commit myself to living with you,",
+    "and send my first wife back to live with her own brothers and kin!\"",
+    "So Sister Melody Maiden went and told her mother and father, and her father said:",
+    "\"Oh! In that case, our son-in-law truly must already have a first wife at home, and that is why he is unhappy living here.",
+    "So go ahead and escort my Youngest Melody Maiden to go and compare them and see!",
+    "Inform her younger aunt and uncle first. Tomorrow morning, cook breakfast early, eat, and set out!\""
+   ]
+  },
+  {
+   "page": "book_025.png",
+   "hm": [
+    "Ces thiaj mus hu niam ntxawm txiv ntxawm niam hlob txiv hlob tuaj.",
+    "Hais rau niam ntxawm txiv ntxawm tas, ces tag kis ua tshais noj ntxov ntxov.",
+    "Niam ntxawm txiv ntxawm lawv txawm xa Muam Nkauj See tuaj ntag lauj! Tuaj tuaj ib hnub ob tog tsaus txawm tuaj txog ntag lauj!",
+    "Tuaj txog mas Nuj Sis Loob sev Muam Nkauj Ntsum niam quaj quaj, ncig me qab vag tsib taug mas du lug xwb lauj!",
+    "Niaj hnub nqa rab niag nrua zov zov Nuj Sis Loob pab npua."
+   ],
+   "en": [
+    "So they went and summoned her younger aunt and uncle and her elder aunt and uncle.",
+    "Once they had informed her younger aunt and uncle, the next morning they cooked breakfast and ate very early.",
+    "Her younger aunt and uncle and the relatives then escorted Sister Melody Maiden on the journey, and after traveling a day and two nights, they arrived!",
+    "When they approached, Rich Mutual Boar's wife Sister Spirit Maiden had been weeping endlessly, pacing around the yard and the grounds below the house until the earth was worn completely smooth!",
+    "Every single day she carried a big bamboo clapper, tending Rich Mutual Boar's herd of pigs."
+   ]
+  },
+  {
+   "page": "book_025.png",
+   "hm": [
+    "Sis Loob mus yuav txog ces nws txawm khiav khiav ua ntej lawm. Mus mus txog ntua, Muam Nkauj Ntsum mam hais tias:",
+    "\"Nim yai, Sis Loob! Kuv xav tias ntshai koj ua tsov qub tsov quav tas lawm no, es tav no koj mam los txog ntawm kod os Sis Loob?\"",
+    "Ces ob tug mas niam sib qawg quaj sib qawg quaj. Quaj quaj tas, Sis Loob mam piav tsuag tsuag rau nws poj niam tias:",
+    "\"Muam Nkauj Ntsum, kav tsij mus tu vaj tsev, cheb vaj cheb tsev ov. Luag yuav coj luag Ntxawm Nkauj See tuaj phim koj laiv mog!\"",
+    "Muam Nkauj Ntsum mas niam zoo zoo siab mus cheb vaj cheb tsev tsuag tsuag, ua hmo tos.",
+    "Cas ib ntsis yuav luag tsaus ntuj xwb, cov niam ntxawm txiv ntxawm luag coj Muam Nkauj See tuaj txog ntua lawm tiag lauj!"
+   ],
+   "en": [
+    "As Mutual Boar neared home, he ran on ahead of the others. When he reached the house, Sister Spirit Maiden cried out:",
+    "\"Oh my heavens, Mutual Boar! I thought surely you had been eaten by tigers and turned to tiger dung long ago—how is it that you are only now coming home, Mutual Boar?\"",
+    "The two of them threw their arms around each other, hugging and weeping together. When they finished crying, Mutual Boar quickly explained to his wife:",
+    "\"Sister Spirit Maiden, hurry up and tidy the house and sweep the yard and floors! They are bringing their Youngest Melody Maiden here to compare her beauty against yours!\"",
+    "Sister Spirit Maiden joyfully hurried to sweep the house and yard and cook supper to welcome them.",
+    "Just a short while later, nearly at dusk, the younger aunt and uncle and relatives actually arrived, bringing Sister Melody Maiden with them!"
+   ]
+  },
+  {
+   "page": "book_026.png",
+   "hm": [
+    "Tuaj txog, Muam Nkauj Ntsum txawm hais tias: \"Aub! Nej cov ua niam ua txiv, nej tuaj txog los zoo kawg nkaus li thiab.",
+    "Tiam sis mas Sis Loob nws ua txiv nws yuav tau wb ob leeg lawm los ob leeg nyob li ntag.",
+    "Txawm tias phim kuv zoo dua los ob leeg nyob. Ntxawm Nkauj See ho zoo dua los ob leeg nyob li ntag!",
+    "Ob leeg yuav Sis Loob, peb nyob ua ke li ntag!\"",
+    "Ces cov niam ntxawm txiv ntxawm lawv txawm hais tias:",
+    "\"Aub! Yog koj ua niam hlob, koj ho zoo siab npaum li koj hais, ces tsis phim los tau lawm. Tsuav nej ua neej sib hlub xwb.\"",
+    "Tus nus tij txawm hais tias: \"Tsis tau nawv! Kuv txiv yeej hais tias kom peb tuaj phim.",
+    "Yog tias leej twg zoo dua los peb mus thiaj yuav pom qab piav rau kuv txiv.",
+    "Yog peb ua li no, ces peb mus txog, yuav ua cas piav qhia kuv txiv nad?\"",
+    "Muam Nkauj Ntsum teb tias: \"Aws! Yog li ces yuav phim los phim.\""
+   ],
+   "en": [
+    "When they arrived, Sister Spirit Maiden said, \"Oh! All of you who are her elders and parents, it is truly wonderful that you have come.",
+    "However, since Mutual Boar is our husband and has already married both of us, both of us will stay right here.",
+    "Even if I prove fairer in the comparison, both of us will stay; and if Youngest Melody Maiden proves fairer, both of us will still stay!",
+    "Both of us are married to Mutual Boar, and we will live together!\"",
+    "Then the younger aunt and uncle and relatives said:",
+    "\"Oh! If you, as the first wife, are as gracious and willing as you say, then there is no need to compare them at all. All that matters is that you live together in love and harmony.\"",
+    "But her older brother spoke up, \"That won't do! My father specifically instructed us to come and compare them.",
+    "That way, whichever one is fairer, when we return we will know what to report to my father.",
+    "If we skip it like this, how on earth can we report back to my father when we get home?\"",
+    "Sister Spirit Maiden answered, \"Very well! If that's the case, if we must compare, then let us compare.\""
+   ]
+  },
+  {
+   "page": "book_026.png",
+   "hm": [
+    "Ces hmo ntawd ov, hnav zam ib hmo, tag kis tav tshais ces phim lauj!",
+    "Sev Muam Nkauj Ntsum ib ce paj nyiag paj kub tawg paj rhib ov!",
+    "Sev Muam Nkauj See ib ce niag paj toog qauj les xwb lauj! Twb tsis phim Sev Muam Nkauj Ntsum ib qho li lauj!",
+    "Ces cov niam ntxawm txiv ntxawm uas xa ntawd, lawv txawm hais zom zaws tias:",
+    "\"Aub! Niam hlob zoo dua, ces cia peb coj Ntxawm Nkauj See rov xwb lauj.\"",
+    "Muam Nkauj Ntsum txawm hais tias: \"Tsis laiv! Kuv yeej hais tias, txawm niam hlob zoo dua los ob leeg nyob,",
+    "niam yau zoo dua los ob leeg nyob. Sis Loob nws ua txiv, nws txawm ua tau li ntawd los ob leeg nyob no laiv!\"",
+    "Ces niam ntxawm txiv ntxawm uas tuaj ntawd lawv hais tias:",
+    "\"Aub! Yog koj ua niam hlob, koj hais li ntawd los tsuav phim tas, es peb ho pom qab mus piav rau Ntxawm Nkauj See txiv xwb.",
+    "Nej nyob nawd! Peb rov qab mus lawm.\"",
+    "Txij li ntawd los niam hlob thiab niam yau lawv txawm ua neej lawm lauj!",
+    "Ua neej, nyob nyob muaj ib hnub niam hlob thiab niam yau nkawd ob leeg nyuam qhuav leeg lub thoob",
+    "tawm plaws nram qhov rooj tag yuav mus ris dej,"
+   ],
+   "en": [
+    "So that night they spent the whole night dressing in their finest attire, and the next morning around breakfast time, they stood side by side to be compared!",
+    "Wife Sister Spirit Maiden shone from head to toe like silver and gold flowers bursting into radiant bloom!",
+    "Wife Sister Melody Maiden, beside her, looked like dull, faded copper flowers! She could not match Wife Sister Spirit Maiden in any respect at all!",
+    "Then the younger aunt and uncle who had escorted her all spoke up together:",
+    "\"Oh! The first wife is far more beautiful, so let us just take Youngest Melody Maiden back home with us!\"",
+    "Sister Spirit Maiden said, \"No indeed! I already said that even if the first wife is fairer, both of us stay,",
+    "and even if the second wife is fairer, both of us stay. Mutual Boar is our husband; since he has already brought things to this, both of us will live here together!\"",
+    "Then the younger aunt and uncle who had come said:",
+    "\"Oh! Since you, as the first wife, say so, it is enough that the comparison is done so we know what to report back to Youngest Melody Maiden's father.",
+    "Farewell to you all! We are heading back home.\"",
+    "From that day on, the first wife and the second wife lived together as a family!",
+    "As they lived together, one day the first wife and the second wife had just each taken a water bucket",
+    "and stepped out the doorway to go fetch water,"
+   ]
+  },
+  {
+   "page": "book_027.png",
+   "hm": [
+    "cas nkawd txawm pom ob tug npauj npaim tis ob txoj xov ntsuab ntsuab nqis puag nruab ntug los rau nram qab vag lawm,",
+    "txawm pom tawm plaws ob tug hluas nqas ib hwj cawv, niam hlob thiab niam yau nkawd txawm hais tias:",
+    "\"Vuad! Ntshai yog Hmoob yuav tuaj thov Sis Loob mus tshuab qeej ntag pob!",
+    "Wb khiav khiav mus ris dej los tso, wb tsis txhob pub Sis Loob mus yuad!\"",
+    "Ob tug niam hlob niam yau txawm khiav khiav mus ris dej los txog ntua tsev xwb, ciav tsis pom ob tug hluas Hmoob lawm.",
+    "Nkawd txawm nug tias: \"Sis Loob, ua cas tsis pom ob tug Hmoob lawm os?\""
+   ],
+   "en": [
+    "when suddenly they saw two butterflies descending on two bright green threads all the way from mid-sky down to the yard below the house,",
+    "and out stepped two young men carrying a jug of liquor! The first wife and second wife immediately said to each other:",
+    "\"Goodness! Surely these Hmong men have come to ask Mutual Boar to go play the reed pipes!",
+    "Let's hurry and fetch our water and get right back—we must not let Mutual Boar go!\"",
+    "The first wife and second wife hurried to fetch water, yet the moment they got back to the house, the two young Hmong men were already gone.",
+    "They asked, \"Mutual Boar, why are those two Hmong men no longer here?\""
+   ]
+  },
+  {
+   "page": "book_027.png",
+   "hm": [
+    "Sis Loob teb tias: \"Aub! Yog Ntxwg Nyoog tus ntxhais nyob qaum ntuj nws yuav txiv,",
+    "es nws kom nkawd tuaj hu kuv mus tshuab qeej xwb os, ces nkawd twb mus lawm.\"",
+    "Ob tug poj niam tias: \"Ua li, koj twb lees luag cawv haus lawm ntag los?\"",
+    "Sis Loob teb tias: \"Kuv twb lees luag lus thiab lees luag cawv haus tas lawm.\"",
+    "Ob niag poj niam txawm cem tias: \"Sis Loob lauj! Koj tsis tsim txiaj lauj! Cas koj yuav mus lees ua tus dab tsi?\"",
+    "Sis Loob txawm cem tias: \"Aub yauj! Poj niam dab tsi niam yuav hais ua luaj ne?",
+    "Luag mus luag niam tsis los lawm los ua cas nas? Luag mus luag sis yuav rov los thiab los mas niam yuav cem ua luaj!\"",
+    "Sis Loob tau hais rau luag tias, nyuj hli tim kaum tsib Sis Loob mam li mus no."
+   ],
+   "en": [
+    "Mutual Boar answered, \"Oh! It's just that the Demon King's daughter up in the upper sky is getting married,",
+    "so she sent those two to invite me to play the reed pipes, and they have already left.\"",
+    "The two wives said, \"What—you already accepted their liquor and drank it?\"",
+    "Mutual Boar answered, \"I have already given them my word and drunk their liquor.\"",
+    "Both wives scolded him, \"Oh, Mutual Boar! How foolish you are! Why on earth did you go and agree to that?\"",
+    "Mutual Boar scolded them right back, \"Oh come now! What kind of wives nag like this?",
+    "When a man goes off, do you think he never comes back or what? Of course a man comes back again—why all this scolding!\"",
+    "Mutual Boar had told the messengers that he would go on the fifteenth day of the Ox Month."
+   ]
+  },
+  {
+   "page": "book_027.png",
+   "hm": [
+    "Txog nyuj hli tim kaum tsib ces Sis Loob txawm muab tau ib daim lev los pua ntawm tag.",
+    "Sis Loob muab qeej los dai, muab ncas los dai rau ntawm nws ib sab. Sis Loob txawm pw ntawd tuag lawm lauj!",
+    "Tuag lwj lwj ua ib niag pag dub nciab lawm xwb.",
+    "Ob tug niam hlob niam yau nkawd zov zov ciav puv nkaus ib tsug kaum peb hnub,",
+    "cas rab ncas cia li nrov ntseeg nkaws, rab qeej cia li nrov ziag lauj!",
+    "Sis Loob txawm sib xab xeeb xab xaws, ciaj kiag nti nti lawm, Sis Loob txawm sawv rov los."
+   ],
+   "en": [
+    "When the fifteenth day of the Ox Month arrived, Mutual Boar took a woven sleeping mat and spread it out on the floor.",
+    "Mutual Boar hung up his reed pipes and hung up his jaw harp right beside him, and then he lay down there and died!",
+    "He lay dead, rotting away until his body became nothing but a big pitch-black pool.",
+    "The first wife and second wife kept vigil over him until a full thirteen days had passed,",
+    "when suddenly the jaw harp twanged sharply and the reed pipes rang out with a resonant hum!",
+    "Mutual Boar drew himself back together bit by bit, came right back to life stirring and moving, and stood back up."
+   ]
+  },
+  {
+   "page": "book_028.png",
+   "hm": [
+    "Sis Loob xeev los txog, nws txawm los hais rau nws ob tug poj niam hais tias:",
+    "\"Niam hlob thiab niam yau lauj! Luag qaum ntuj mas cas hluas nkauj yuav coob ua luaj li tiag lauj!",
+    "Luag mas ua npoj ntws ua npaim ua npog xwb. Kuv twb tsis xav los tas nrho.",
+    "Tiam sis yog kuv hlub neb hwv, kuv thiaj li lam los lawm xwb.\"",
+    "Sis Loob txawm rov los nyob nyob tau ib xyoo. Niam hlob thiab niam yau leeg twb muaj tug tub lawm."
+   ],
+   "en": [
+    "When Mutual Boar revived, he spoke to his two wives:",
+    "\"Oh, First Wife and Second Wife! Up in the upper sky, there are truly so many young maidens!",
+    "They flock in streaming crowds like fluttering butterflies everywhere! I did not even want to come back at all.",
+    "Only because I love the two of you so dearly did I force myself to return!\"",
+    "Mutual Boar lived back home for another year, and the first wife and the second wife now each had a son."
+   ]
+  },
+  {
+   "page": "book_028.png",
+   "hm": [
+    "Ob niag poj niam txawm rov leeg lub thoob mus ris dej no.",
+    "Cas tawm txog nram qab tsib taug, txawm pom ob tug npauj npaim tis ob txog xov ntsuab ntsuab los puag saum qaum ntuj los.",
+    "Cas los poob kiag rau ntawm qab vaj, txawm tawm plaws ob tug hluas Hmoob zoo nraug ntxiag los.",
+    "Ob tug poj niam txawm hais tias: \"Ab! Wb khiav khiav mus ris dej los tso,",
+    "ntshe yog luag yuav tuaj thov Sis Loob mus tshuab qeej qhov twg ntag lauj!",
+    "Wb mus kwv dej tsuag tsuag los tso, wb tsis txhob pub Sis Loob mus lauj!\"",
+    "Ob tug niam hlob niam yau txawm khiav khiav mus ris dej los txog ntua hauv tsev, ob tug hluas Hmoob twb rov lawm thiab.",
+    "Sis Loob twb txais luag cawv haus tas. Nws twb lees tias cia txog hnub ntawd nws mam tuaj."
+   ],
+   "en": [
+    "One day the two wives again each took a bucket to go fetch water.",
+    "Just as they stepped out below the house, they saw two butterflies trailing two bright green threads descending all the way from the upper sky.",
+    "They alighted right down in the lower yard, and out stepped two strikingly handsome young Hmong men.",
+    "The two wives cried, \"Oh! Let's hurry to fetch water and get right back—",
+    "surely they have come to ask Mutual Boar to go play the reed pipes somewhere again!",
+    "Let's carry the water back quickly so we won't let Mutual Boar go!\"",
+    "The first wife and second wife hurried to fetch water, yet the moment they reached home, the two young Hmong men had already left again.",
+    "Mutual Boar had already accepted and drunk their liquor, and he had promised that when the appointed day arrived, he would come."
+   ]
+  },
+  {
+   "page": "book_028.png",
+   "hm": [
+    "Ob tug poj niam cem cem Sis Loob. Ces txog hnub hli xiab kaum tsib, Sis Loob txawm pua tsuag tsuag tau ib lub chaw rau ntawm tag,",
+    "muab nws rab qeej los khuam rau ntawm ib sab, muab nws rab ncas los khuam rau ntawm ib sab",
+    "thiab hais kiag ib lauj kaub dej los txawb rau nram ko taw.",
+    "Ces Sis Loob txawm pw ntawd. Cas Sis Loob tuag, ntsej muag daj tseem lawm thiab lauj!",
+    "Ob niam hlob niam yau zov rawv os. Sis Loob tuag lawm ho tsis lwj.",
+    "Nws tuag tau ib tsug kaum peb hnub, cas Sis Loob lauj kaub dej nram ko taw cia li nchuav nthwv lauj!",
+    "Rab qeej ntiv hlauv kiag. Rab ncas dam daws lawm thiab lauj!",
+    "Ob tug poj niam mas niam quaj quaj ncig qab vag tsib taug los Sis Loob tsis los lawm tiag lauj!",
+    "Ob tug poj niam thiaj li mus nrhiav txiv qeej txiv nruas tuaj muab Sis Loob pam. Pam tag coj Sis Loob mus los tag."
+   ],
+   "en": [
+    "The two wives scolded Mutual Boar bitterly. When the fifteenth day of the waxing moon arrived, Mutual Boar quickly spread out a resting place on the floor,",
+    "hung his reed pipes on one side, hung his jaw harp on the other side,",
+    "and ladled a pot of water and set it down at his feet.",
+    "Then Mutual Boar lay down there, and at once Mutual Boar died, his face turning pale yellow!",
+    "The first wife and second wife kept steadfast vigil over him, yet though Mutual Boar was dead, his body did not decay.",
+    "After he had been dead for a full thirteen days, suddenly Mutual Boar's pot of water at his feet tipped over and spilled completely out!",
+    "The pipes of his reed pipes slipped loose and came apart, and his jaw harp snapped right in two!",
+    "The two wives wept and wailed, wandering round and round the yard and grounds, yet Mutual Boar truly never came back!",
+    "So the two wives went to summon the reed-pipe master and the drum master to hold Mutual Boar's funeral rites, and once the funeral was finished, they carried Mutual Boar out and laid him to rest."
+   ]
+  },
+  {
+   "page": "book_029.png",
+   "hm": [
+    "Ua cas nyob nyob tuaj ib tug niag poj qhev saum ntuj tuaj. Niag poj qhev ntawd tuaj yawm tshauv.",
+    "Nws txawm los thov ob niag niam hlob niam yau nkawd tias: \"Ob tug nyab, kuv yawm neb cov tshauv, es neb pua kam os?\"",
+    "Ob tug niam hlob niam yau ntawd txawm hais tias: \"Aub! Ntshai wb tsis kam lauj!",
+    "Wb tsis muaj txiv los txiav taws rau wb rauv. Ntshai wb yuav tsis kam os, niam pog.\"",
+    "Niag poj qhev ntawd txawm nug tias: \"Neb tsis muaj txiv. Ua li neb tus txiv dua qhov twg lawm?\"",
+    "Ob niam hlob niam yau tias: \"Wb txiv ces yog Sis Loob. Nws mus tshuab qeej dua qaum ntuj es nws tsis los lawm ne.\""
+   ],
+   "en": [
+    "Then one day, as time passed, an old servant woman came down from the sky to scoop up wood-ashes.",
+    "She came and asked the first wife and second wife, \"Daughters-in-law, may I scoop up your ashes—would the two of you allow it?\"",
+    "The first wife and second wife replied, \"Oh! We are afraid we cannot allow it!",
+    "We have no husband to chop firewood for us to burn, so we fear we cannot spare our ashes, Grandmother.\"",
+    "The old servant woman asked, \"You have no husband? Then where has your husband gone?\"",
+    "The first wife and second wife answered, \"Our husband is Mutual Boar. He went up to the upper sky to play the reed pipes, and he never came back.\""
+   ]
+  },
+  {
+   "page": "book_029.png",
+   "hm": [
+    "Poj qhev thiaj hais tias: \"Aub! Yog Sis Loob ntag los! Sis Loob ces nyob ntawm kuv tog tsev ntag los mas.\"",
+    "Ob tug poj niam tias: \"Tiag los niam pog! Yog li no, wb nrog koj mus puas tau?\"",
+    "Poj qhev hais tias: \"Aub! Yog neb xav mus mas tau xwb. Saib neb puas mus?\"",
+    "Ob tug poj niam hais tias: \"Mus xwb lauj! Niam pog lauj.",
+    "Koj yuav yuav tshauv npaum li cas los koj yawm tsuag tsuag tso, koj coj wb mus.\"",
+    "Ces poj qhev yawm tsuag tsuag tas. Sis Loob ob tug poj niam txawm tso nkawd ob tug me nyuam uas nyuam qhuav zaum taus tsaws tseg.",
+    "Nkawd txawm nrog poj qhev mus lawm ntag lauj!"
+   ],
+   "en": [
+    "The old servant woman exclaimed, \"Oh! You mean Mutual Boar! Why, Mutual Boar lives right next door to my house!\"",
+    "The two wives cried, \"Really, Grandmother? If so, may we go with you?\"",
+    "The old servant woman said, \"Oh! If you two wish to go, of course you may—it's up to whether you really want to go!\"",
+    "The two wives said, \"We will surely go! Oh, Grandmother,",
+    "however much ash you want, hurry up and scoop it all up first, and then lead us there!\"",
+    "So the old servant woman quickly finished scooping up the ashes, and Mutual Boar's two wives left behind their two little children who were only just able to sit up.",
+    "And the two of them set off with the old servant woman!"
+   ]
+  },
+  {
+   "page": "book_029.png",
+   "hm": [
+    "Poj qhev txawm hais tias: \"Ob tug nyab ov! Kuv tsuj twg mas neb tsuj twg xwb. Txhob tsuj tom tej. Nyob ntsis neb mus tsis taus nawd!\"",
+    "Ces poj qhev tsuj twg ob niag poj niam tsuj twg. Lawv txawm mus mus nto plaws rau puag saum qaum ntuj lawm lauj!",
+    "Poj qhev hais tias: \"Ob tug nyab, Sis Loob thiab Ntxwg Nyoog lawv lub tsev ces yog lub tod ntag.",
+    "Neb nrog kuv pw qhov no. Tag kis neb yeej yuav pom Sis Loob xwb ntag los mas.\"",
+    "Ces ob tug txawm nrog poj qhev pw ib hmo ntawd.",
+    "Tag kis kaj ntug ov, tsuas tias niag Ntxwg Nyoog mas ib tug nees ua ntej, Sis Loob niam rab qeej tsuas tias tawg lawv qab.",
+    "Mas niam muaj ib co npauj npaim, mas niam ya ib ntshuas rau tod ib ntshua rau tod."
+   ],
+   "en": [
+    "The old servant woman warned them, \"Daughters-in-law! Wherever I place my foot, you two must step in that exact spot. Do not step anywhere else, lest you be unable to make the journey!\"",
+    "So wherever the old servant woman stepped, the two wives stepped right after her, and they walked on and on until they broke right through up into the upper sky!",
+    "The old servant woman said, \"Daughters-in-law, that house over there is where Mutual Boar and the Demon King's household live.",
+    "Stay and sleep here with me tonight, and tomorrow morning you are sure to see Mutual Boar!\"",
+    "So the two wives slept at the old servant woman's house that night.",
+    "At dawn the next morning, out came the great Demon King riding a horse in front, with Mutual Boar's reed pipes ringing forth right behind.",
+    "And swirling all around them was a great swarm of butterflies, fluttering in waves this way and that."
+   ]
+  },
+  {
+   "page": "book_030.png",
+   "hm": [
+    "Ces Sis Loob ob niag poj niam, ib tug nyob qab ke ib tug nyob qaum kev, mas niam leeg rab nplawm.",
+    "Nplawm nplawm cov niag npauj npaim mas tuag los muaj, tu tis tu tw los muaj lauj!",
+    "Sis Loob thiaj li tsa loo qhov muag los ntsia, nws hais tias: \"Aub! Cas niam hlob thiab niam yau neb yuav tuaj ua dab tsi?\"",
+    "Ob tug poj niam tias: \"Sis Loob lauj! Koj ciaj los wb nrog koj ciaj, koj tuag los wb nrog koj tuag.",
+    "Tim koj wb thiaj li los nyob khuam ntab khuam ntuv li no. Wb yeej tsis ntshai li ntag nawv!\""
+   ],
+   "en": [
+    "Then Mutual Boar's two wives took their places—one on the lower side of the path and one on the upper side of the path—each holding a whipping switch.",
+    "They lashed and swatted at those swarms of butterflies until some fell dead and others had their wings and tails snapped off!",
+    "At that, Mutual Boar lifted his eyes to look and exclaimed, \"Oh! First Wife and Second Wife, whatever have you two come here for?\"",
+    "The two wives replied, \"Oh, Mutual Boar! If you live, we live with you; if you die, we die with you!",
+    "It is for your sake that we came here, caught between the two worlds like this. We are not afraid at all!\""
+   ]
+  },
+  {
+   "page": "book_030.png",
+   "hm": [
+    "Sis Loob thiaj hais tias: \"Neb yeej tsis ntshai li ntag los?\"",
+    "Ces Sis Loob xob zog luaj hauv toj, Sis Loob nug tias: \"Neb puas ntshai?\"",
+    "Nkawd hais tias: \"Hwb! Nyuag nyob li ntawd xwb wb yeej tsis ntshai.\"",
+    "Sis Loob rov luag nyav. Sis Loob xob luaj hauv pes, nug tias: \"Neb puas ntshai?\"",
+    "Ob tug poj niam teb hais tias: \"Hwb! Nyuag nyob li ntawd xwb, wb niam yuav ntshai hwv.\"",
+    "Sis Loob rov luag nyav. Ob tug poj niam nyob nyob. Sis Loob niaj hnub txhob kom ob tug poj niam rov qab lauj!",
+    "Sis Loob txhob npaum li cas los ob tug poj niam tsis rov li lawm lauj.",
+    "Sis Loob thiaj hais tias: \"Aub! Yog tias li cas los neb yeej tsis rov mus tsev li lawm no,",
+    "ces cia peb rov mus tu neb hlab chaub nyob ntiaj teb tso, peb mam li los ua ib siab nyob qaum ntuj lauj!\""
+   ],
+   "en": [
+    "Mutual Boar then asked, \"You truly aren't afraid at all?\"",
+    "Then Mutual Boar swelled up fiercely in spirit power as huge as a hill and asked, \"Are you afraid?\"",
+    "The two of them replied, \"Hmph! Just looking like that, we're not afraid at all!\"",
+    "Mutual Boar smiled again. Then he swelled up as huge as a mountain and asked, \"Are you afraid?\"",
+    "The two wives answered, \"Hmph! Just looking like that—as if we would ever be afraid!\"",
+    "Mutual Boar smiled again. The two wives stayed on and on, and every day Mutual Boar urged his two wives to go back home!",
+    "Yet no matter how much Mutual Boar urged them, the two wives refused to go back.",
+    "At last Mutual Boar said, \"Oh! If no matter what, the two of you truly will not go back home anymore,",
+    "then let us first go back to sever your mortal ties to the earth, and afterward we will live wholeheartedly together up in the upper sky!\""
+   ]
+  },
+  {
+   "page": "book_030.png",
+   "hm": [
+    "Ces Sis Loob coj nws ob tug poj niam mus tom tw tsua mus dawj ib lub pob zeb xauj xyuas ntiaj teb. Cas zoo ua luaj!",
+    "Sis Loob lub tsev mas qaib npua quaj zig qees.",
+    "Niam hlob thiab niam yau nkawd ob tug tub mas zaum lo tshauv li ntawm ntug cub xwb.",
+    "Ob tug poj niam nkawd tshua tshua nkawd ob tug tub ua luaj! Nkawd kuj tshua Sis Loob thiab.",
+    "Ces ob tug poj niam ib leeg quaj ib pluag tas, Sis Loob thiaj xais niam hlob thiab niam yau nkawd hlab chaub.",
+    "Ces ob tug poj niam nkawd thiaj li tau los nrog Sis Loob ua neej nyob qaum ntuj lawm lauj."
+   ],
+   "en": [
+    "So Mutual Boar led his two wives to the edge of the heavenly cliff, pried up a stone, and peered down at the earth below. How clear and vivid it looked!",
+    "Down at Mutual Boar's house, the chickens and pigs were crying and squealing noisily.",
+    "And the first wife's and second wife's two little sons were sitting all smeared with ashes right by the edge of the hearth.",
+    "The two wives longed so deeply for their two sons! Yet they also longed deeply for Mutual Boar.",
+    "So once each of the two wives had wept a full bout of tears, Mutual Boar pinched off and severed the mortal earthly cords of both the first wife and the second wife.",
+    "And so the two wives were able to live together as a family with Mutual Boar up in the upper sky forevermore."
+   ]
+  }
+ ]
+}
