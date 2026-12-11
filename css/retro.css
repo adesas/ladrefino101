@@ -515,3 +515,14 @@ html.dark .hm-line { color: #cfe4ff; }
 }
 :root:not(.dark) .illus-frame { background: #fff; }
 :root:not(.dark) .illus-frame img { filter: invert(1); }
+
+/* ---------- reader page: wider layout + story contrast ---------- */
+.page-wide { max-width: 1080px; }
+
+/* story text needs to stand out from the box background */
+:root .hm-line, :root .en-line { color: #4a3a09; }   /* dark brown on cream */
+html.dark .hm-line, html.dark .en-line { color: #d9e9ff; } /* bright blue-white on navy */
+:root .hm-line { font-style: italic; }
+:root .en-line { font-style: normal; }
+html.dark .hm-line, html.dark .en-line { font-size: .98rem; line-height: 1.55; }
+:root .hm-line, :root .en-line { font-size: .98rem; line-height: 1.55; }

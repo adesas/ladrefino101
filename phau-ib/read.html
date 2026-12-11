@@ -6,12 +6,18 @@
   <title>Reading a Zaj — Dab Neeg Phau Ib · ladrefino101</title>
   <meta name="description" content="Read a Dab Neeg Phau Ib story side-by-side in Hmong and English, with the narration playlist embedded to listen along.">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Read a Zaj — Dab Neeg Phau Ib">
+  <meta property="og:description" content="Side-by-side Hmong and English text with the narration video for each story.">
+  <meta property="og:image" content="https://ladrefino101.com/img/preview-phauib.png">
+  <meta property="og:url" content="https://ladrefino101.com/phau-ib/read.html">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="../css/retro.css">
   <script src="../js/theme.js"></script>
 </head>
 <body>
 
-<div class="page">
+<div class="page page-wide">
 
   <div class="site-banner">
     <h1 id="storyTitle">★ Dab Neeg Phau Ib ★</h1>
@@ -30,7 +36,7 @@
   <!-- ================= EMBEDDED NARRATION ================= -->
   <section id="narration">
     <h2>~*~ Listen along ~*~</h2>
-    <p style="text-align:center" id="narrNote">The full narrated collection (Hmong RPA subtitles + English subtitles) is on YouTube. Open the playlist and read along:</p>
+    <p style="text-align:center" id="narrNote">This is the narration for this Zaj (Hmong RPA subtitles + English subtitles). The playlist continues with the other stories:</p>
     <div class="video-embed">
       <iframe id="ytEmbed" src="" title="Dab Neeg Phau Ib narration playlist" loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
@@ -111,9 +117,19 @@
   illus.style.display = '';
   illusImg.addEventListener('error', function(){ illus.style.display = 'none'; });
 
-  /* embed the YouTube playlist (starts at the video for this Zaj when we can match it) */
+  /* embed the YouTube video for THIS Zaj; the playlist keeps playing after it */
+  var VIDEO_IDS = {
+    zaj01: 'oUdJ7wqVjZw', zaj02: 'zT5EwbuTP2o', zaj03: '9Z4rUech26w',
+    zaj04: 'FlT_0mlZiVo', zaj05: 'cYFfTPRm984', zaj06: 'qydEUE85TtY',
+    zaj07: 'lSDRnBevcHo', zaj08: '3WquZ9Of9HQ', zaj09: 'PrPoW6s9RgI',
+    zaj10: 'TiF8DIJiF6Q', zaj11: 'hrzQMBfT-98', zaj12: 'pkCdCRVHd9M'
+  };
   var embed = document.getElementById('ytEmbed');
-  embed.src = 'https://www.youtube.com/embed/videoseries?list=PLVk4ecSCC_-c&rel=0';
+  var vid = VIDEO_IDS[book.slug];
+  embed.src = vid
+    ? 'https://www.youtube.com/embed/' + vid + '?list=PLVk4ecSCC_-c&rel=0'
+    : 'https://www.youtube.com/embed/videoseries?list=PLVk4ecSCC_-c&rel=0';
+  embed.title = book.title_en + ' — narration';
 
   /* fetch the full Zaj JSON (has the actual text) */
   fetch('data/' + book.slug + '.json').then(function(r){ return r.json(); }).then(function(d){
