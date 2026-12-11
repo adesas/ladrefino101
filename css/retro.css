@@ -493,3 +493,25 @@ html.dark .hm-line { color: #cfe4ff; }
   .scene-cols { grid-template-columns: 1fr; }
   .scene-col + .scene-col { border-left: 0; border-top: 2px dotted var(--line); }
 }
+
+/* ---------- Zaj illustration (phau-ib/read.html) ----------
+   The source art is white-on-black (inverted for dark mode by default).
+   In light mode, invert() flips it to black-on-white.            */
+.illus-frame {
+  max-width: 480px;
+  margin: 0 auto;
+  border: 3px double var(--line);
+  box-shadow: 4px 4px 0 var(--shadow);
+  background: #000;
+  padding: 8px;
+  text-align: center;
+}
+.illus-frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+  /* dark mode: art is already white-on-black — show as-is */
+  filter: none;
+}
+:root:not(.dark) .illus-frame { background: #fff; }
+:root:not(.dark) .illus-frame img { filter: invert(1); }

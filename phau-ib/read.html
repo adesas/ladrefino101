@@ -43,6 +43,18 @@
 
   <hr>
 
+  <!-- ================= ILLUSTRATION ================= -->
+  <section id="illustration" style="display:none">
+    <h2>~*~ Illustration ~*~</h2>
+    <p style="text-align:center;font-size:.85rem">From the original book. The art is inverted automatically to match the page theme
+    (white-on-black for dark mode, black-on-white for light mode).</p>
+    <div class="illus-frame">
+      <img id="illusImg" src="" alt="Illustration from the original book">
+    </div>
+  </section>
+
+  <hr>
+
   <!-- ================= NAME KEY ================= -->
   <section id="nameKey" style="display:none">
     <h2>~*~ Name key ~*~</h2>
@@ -91,6 +103,13 @@
   var prev = document.getElementById('prevZaj'), next = document.getElementById('nextZaj');
   if (idx > 0) { prev.href = 'read.html?zaj=' + books[idx - 1].slug; } else { prev.style.opacity = .4; prev.style.pointerEvents = 'none'; }
   if (idx < books.length - 1) { next.href = 'read.html?zaj=' + books[idx + 1].slug; } else { next.style.opacity = .4; next.style.pointerEvents = 'none'; }
+
+  /* illustration: white-on-black art, inverted via CSS filter for light mode */
+  var illus = document.getElementById('illustration');
+  var illusImg = document.getElementById('illusImg');
+  illusImg.src = 'illustrations/' + book.slug + '/page_001.png';
+  illus.style.display = '';
+  illusImg.addEventListener('error', function(){ illus.style.display = 'none'; });
 
   /* embed the YouTube playlist (starts at the video for this Zaj when we can match it) */
   var embed = document.getElementById('ytEmbed');
