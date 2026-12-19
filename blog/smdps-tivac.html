@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Full Build Guide: DIY Smart MDPS Interceptor for the 2018 Kia Niro — ladrefino101</title>
+  <meta name="description" content="Everything needed to recreate the Smart MDPS CAN interceptor: project write-up, hardware build guide, wiring photos, troubleshooting, STLs, and firmware.">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Full Build Guide: DIY Smart MDPS Interceptor for the 2018 Kia Niro">
+  <meta property="og:image" content="https://ladrefino101.com/img/preview.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="../css/retro.css">
+  <script src="../js/theme.js"></script>
+</head>
+<body>
+
+<div class="page page-wide">
+
+  <div class="site-banner">
+    <h1>★ Full Build Guide ★</h1>
+    <div class="tagline">DIY Smart MDPS (SMDPS) CAN Interceptor — 2018 Kia Niro PHEV &times; comma four</div>
+    <div class="tagline"><a href="index.html">&laquo; back to the logbook</a></div>
+  </div>
+
+  <hr>
+
+  <section>
+    <div class="construction"><span>🛒 These harnesses will be for sale soon — build it yourself now, or grab a pre-built one later!</span></div>
+    <p style="text-align:center">This is the complete, reproducible build: project write-up, hardware &amp; wiring guide,
+    every build photo, troubleshooting notes, 3D-printable enclosure files, and the firmware — with a prebuilt
+    <span class="mono">firmware.bin</span> included. Everything lives in the GitHub repo:</p>
+    <p style="text-align:center">
+      <a class="btn btn-primary" href="https://github.com/adesas/smdps-tivac" target="_blank" rel="noopener">GitHub repo: adesas/smdps-tivac &nearr;</a>
+      <a class="btn" href="smdps-steer-to-zero-kia-niro.html">Original project post &gt;&gt;</a>
+    </p>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>~*~ Build photos ~*~</h2>
+    <p style="text-align:center">Harness in progress through the semi-finalized install. Click any photo for the full size.</p>
+    <div class="build-steps">
+      <figure><img src="smdps-tivac/docs/images/step1_harness.jpg" loading="lazy" alt="Harness in progress"><figcaption>Step 1 — the 8-pin Aptiv T-harness</figcaption></figure>
+      <figure><img src="smdps-tivac/docs/images/step2_electronics.jpg" loading="lazy" alt="Perfboard electronics"><figcaption>Step 2 — soldered perfboard assembly</figcaption></figure>
+      <figure><img src="smdps-tivac/docs/images/step3_install.jpg" loading="lazy" alt="Semi-finalized install"><figcaption>Step 3 — mounted under the dash</figcaption></figure>
+    </div>
+    <div class="photo-gallery">
+      <a href="smdps-tivac/docs/photos/01_aptiv_15420151_male_headers.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/01_aptiv_15420151_male_headers.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/02_sn65hvd230_3v3_transceiver.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/02_sn65hvd230_3v3_transceiver.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/03_tivac_breadboard_bottom.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/03_tivac_breadboard_bottom.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/04_tivac_cut_icdi_txd_rxd.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/04_tivac_cut_icdi_txd_rxd.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/05_hw688_buck_usb_end.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/05_hw688_buck_usb_end.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/06_hw688_buck_input_end.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/06_hw688_buck_input_end.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/07_tivac_breadboard_top.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/07_tivac_breadboard_top.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/08_hw688_buck_top_view.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/08_hw688_buck_top_view.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/09_aptiv_15401440_female_pins.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/09_aptiv_15401440_female_pins.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/10_donor_speaker_harness_full.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/10_donor_speaker_harness_full.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/11_mouser_label_15420151_male.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/11_mouser_label_15420151_male.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/12_mouser_label_15406142_female.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/12_mouser_label_15406142_female.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/13_donor_4pin_connectors_closeup.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/13_donor_4pin_connectors_closeup.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/14_mouser_label_15401440_pins.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/14_mouser_label_15401440_pins.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/15_donor_radio_plugs_closeup.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/15_donor_radio_plugs_closeup.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/16_niro_mdps_3wire_factory_plug.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/16_niro_mdps_3wire_factory_plug.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/17_assembled_harness_and_tivac_test.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/17_assembled_harness_and_tivac_test.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/18_measure_height_z.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/18_measure_height_z.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/19_measure_width_x.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/19_measure_width_x.jpg" loading="lazy" alt="Build photo"></a>
+      <a href="smdps-tivac/docs/photos/20_measure_length_y.jpg" target="_blank" rel="noopener"><img src="smdps-tivac/docs/photos/20_measure_length_y.jpg" loading="lazy" alt="Build photo"></a>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>~*~ Project write-up ~*~</h2>
+    <div class="prose">
+<h2>1. What We Accomplished</h2>
+<p>We designed, built, bench-verified, and road-tested a standalone hardware CAN Man-in-the-Middle (MITM) Smart MDPS (SMDPS) module that <strong>removes the factory 32 mph steering lockout</strong> on a <strong>2018 Kia Niro PHEV</strong> running <strong>sunnypilot</strong> on a <strong>comma four</strong>—unlocking active lateral steering down to <strong>0 mph</strong> with zero dash warning lights and clean vehicle fingerprinting.</p>
+<hr />
+<h2>2. How It Works (Verified Against <code>sunnypilot/opendbc</code> &amp; <code>escc-smdps</code>)</h2>
+<p>Two separate lockouts normally stop a 2018 Kia Niro PHEV from steering below 32 mph:
+1. <strong>Hardware Lockout (Kia MDPS ECU):</strong> The steering rack firmware reads cluster speed (<code>CLU11</code>, CAN ID <code>0x4F1</code>) from C-CAN and ignores <code>LKAS11</code> steering torque commands below ~32 mph (51–52 km/h).
+2. <strong>Software Lockout (<code>sunnypilot</code>):</strong> <code>KIA_NIRO_PHEV</code> carries <code>HyundaiFlags.MIN_STEER_32_MPH</code>, causing sunnypilot itself to stop sending torque below 32 mph unless it detects Smart MDPS during fingerprinting.</p>
+<p>Our standalone Tiva C module solves both inline on the steering column C-CAN bus (<code>500 kbps</code>):
+- <strong>Bidirectional Pass-Through (<code>&lt;10 µs</code> MCU latency):</strong> Forwards all frames <code>CAN1 (MDPS) → CAN0 (Car/comma)</code> unaltered (including <code>MDPS12</code> and UDS <code>0x7DC</code> firmware responses) and all frames <code>CAN0 → CAN1</code> unaltered except <code>0x4F1</code>.
+- <strong>Floor-Clamps <code>CLU11</code> (<code>0x4F1</code>, DLC 4):</strong>
+  - Reads <code>CF_Clu_SPEED_UNIT</code> (Byte 2, bit 1: <code>1 = MPH</code>, <code>0 = km/h</code>) and 9-bit <code>CF_Clu_Vanz</code> (<code>0.5</code> unit/LSB).
+  - If below cutoff, clamps upward to <strong>38.0 mph</strong> (<code>raw 76</code>) or <strong>60.0 km/h</strong> (<code>raw 120</code>), preserving <code>CF_Clu_AliveCnt1</code> and all cruise switch bits. Above cutoff, real speed passes through unmodified.
+  - Verified directly from <code>hyundai_can.dbc</code>: <strong><code>CLU11</code> has NO CRC-8 checksum byte.</strong>
+- <strong>Emits <code>0x2AA</code> Heartbeat on <code>CAN0</code>:</strong> Sends CAN ID <code>0x2AA</code> (<code>DLC 4</code>, <code>00 00 00 00</code>) at <code>CLU11</code> cadence (~50 Hz). <code>sunnypilot/opendbc</code> (<code>interface.py</code>) detects <code>0x2AA in fingerprint[0]</code>, clears <code>MIN_STEER_32_MPH</code>, and drops <code>minSteerSpeed</code> to <code>0.0</code>.</p>
+<hr />
+<h2>3. Verified 2018 Kia Niro PHEV Hardware &amp; Wiring Findings</h2>
+<h3>Factory 8-Pin MDPS Connector (Only 3 Wires Populated!)</h3>
+<p>The Niro's grey 8-pin Aptiv Micro 64 MDPS communication plug only populates <strong>3 cavities</strong> (main motor ground is on the separate heavy 2-pin motor power plug):</p>
+<table>
+<thead>
+<tr>
+<th>Factory Wire</th>
+<th>Verified Reading</th>
+<th>Signal</th>
+<th>Inline Harness Routing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Pink</strong></td>
+<td><code>12 V</code> (Ignition ON)</td>
+<td><code>+12V IGN</code></td>
+<td>1:1 pass-through (<code>15420151</code> ↔ <code>15406142</code>), Y-tapped via <strong>1 A inline fuse</strong> → <code>HW-688 IN+</code></td>
+</tr>
+<tr>
+<td><strong>White</strong></td>
+<td><code>2.70 V</code></td>
+<td><code>C-CAN High</code></td>
+<td>Split: Car side (<code>15420151</code>) → <code>SN65 #0 CANH</code>; MDPS side (<code>15406142</code>) → <code>SN65 #1 CANH</code></td>
+</tr>
+<tr>
+<td><strong>Brown</strong></td>
+<td><code>2.34 V</code></td>
+<td><code>C-CAN Low</code></td>
+<td>Split: Car side (<code>15420151</code>) → <code>SN65 #0 CANL</code>; MDPS side (<code>15406142</code>) → <code>SN65 #1 CANL</code></td>
+</tr>
+<tr>
+<td><em>(External)</em></td>
+<td><code>&lt; 1 Ω</code> to chassis</td>
+<td><code>GND</code></td>
+<td>Ring/fork terminal bolted to bare metal on the steel steering column / dash bracket</td>
+</tr>
+</tbody>
+</table>
+<h3>Prototype Bill of Materials Used</h3>
+<ul>
+<li><strong>MCU:</strong> TI <code>EK-TM4C123GXL</code> Tiva C LaunchPad (<code>TM4C123GH6PM</code> @ 80 MHz, 2× native CAN, ICDI UART0 traces cut to free <code>PA0</code>/<code>PA1</code> while keeping USB ICDI JTAG flashing intact).</li>
+<li><strong>CAN Transceivers:</strong> 2× <strong><code>3.3V</code> SN65HVD230</strong> blue breakout modules powered directly from LaunchPad <strong><code>+3.3V</code> (<code>J1.1</code>)</strong> (never 5V!):</li>
+<li><code>SN65 #0</code> (Car / <code>CAN0</code> on <code>PB4=RX, PB5=TX</code>): <strong>120 Ω SMD resistor removed</strong> (car C-CAN is already 60 Ω terminated).</li>
+<li><code>SN65 #1</code> (MDPS / <code>CAN1</code> on <code>PA0=RXD, PA1=TXD</code>): <strong>120 Ω SMD resistor kept</strong> (MDPS is an unterminated stub).</li>
+<li><strong>Power:</strong> <code>HW-688</code> automotive 12V→5V buck converter (50V input cap + reverse-polarity diode) feeding LaunchPad USB/VBUS.</li>
+<li><strong>OEM Connectors (Mouser):</strong> Aptiv Micro 64 8-pin Female (<code>15406142</code>), Female crimp pins (<code>15401440-L</code>), and 8-pin Male right-angle PCB header (<code>15420151</code>).</li>
+<li><strong>Quick-Disconnects &amp; Wire:</strong> Salvaged <strong>Black &amp; White 4-pin locking inline plugs</strong> (color-keyed: Black = CAN0/CAN1, White = Power/GND) and pre-twisted ~18–20 AWG wire pairs wrapped in Tesa black cloth harness tape.</li>
+</ul>
+<hr />
+<h2>4. Firmware &amp; Bench Verification Highlights</h2>
+<ul>
+<li><strong>Firmware (<code>src/main.cpp</code>):</strong> Built with PlatformIO (<code>titiva</code>), zero warnings (<code>7,136 B</code> Flash / <code>3,664 B</code> RAM).</li>
+<li>16-deep hardware RX FIFOs (Message Objects 1–16) + 64-entry TX ring queues with highest NVIC priority (<code>0x00</code>).</li>
+<li>500 ms hardware Watchdog Timer + automatic CAN Bus-Off recovery.</li>
+<li>Non-latching per-bus RGB LED diagnostics: <strong>Green</strong> = <code>CAN0</code> (Car) live, <strong>Blue</strong> = <code>CAN1</code> (MDPS) live (<strong>Cyan</strong> = both healthy!), <strong>Red</strong> = active CAN error/drop.</li>
+<li><strong>Protocol Unit Tests (<code>tests/test_protocol.py</code>):</strong> Verified exact bit equivalence against <code>sunnyhaibin/panda</code> <code>RDLR</code> masking for both MPH and km/h clusters, 9-bit speed values, and alive counter preservation.</li>
+<li><strong>Silicon-Level Bench Self-Test (<code>src/selftest.cpp</code> + OpenOCD):</strong></li>
+<li>Used TM4C123's hardware <code>CAN_TST</code> register + live 500 kbps loopback across both SN65HVD230 transceivers to confirm <code>TXD</code> = <code>PA1</code> (<code>CAN1Tx</code>), <code>RXD</code> = <code>PA0</code> (<code>CAN1Rx</code>), catch a loose breadboard <code>3.3V</code> jumper, and verify bidirectional <code>0x4F1</code> / <code>0x251</code> frame exchange (<code>RXOK</code>/<code>TXOK</code>, 0 errors) before installing in the car.</li>
+</ul>
+<hr />
+<h2>5. Notes on Occasional <code>"Steering assist temporarily unavailable"</code> at Very Low Speed</h2>
+<ol>
+<li><strong>Solder off the breadboard first:</strong> Even a 20 ms micro-dropout on a loose breadboard jumper can make <code>MDPS12.CF_Mdps_ToiUnavail</code> blink once and trigger that alert. Moving to soldered perfboard or a custom PCB will likely eliminate most or all occurrences.</li>
+<li><strong>Dry-steering torque limit:</strong> At 0–5 mph, turning stationary tires requires peak torque; the Niro's stock MDPS torque/rate limit (<code>STEER_MAX = 255</code>) can briefly trip temporary fault if torque saturates on tight parking-lot turns.</li>
+<li><strong>Optional threshold bump:</strong> If it still flickers occasionally right around standstill after soldering, bump <code>SMDPS_CUTOFF_RAW_MPH</code> in <code>include/smdps_config.h</code> from <code>76</code> (38 mph) to <code>80</code> (40 mph) to give extra margin above the MDPS hysteresis band.</li>
+</ol>
+<hr />
+<h2>6. Scaling Up: Cheaper Dual-CAN MCUs &amp; Small-Batch Productization</h2>
+<h3>Recommended Lower-Cost Dual-CAN MCUs (Replacing the ~$25–$30 Tiva C)</h3>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>MCU / Board</th>
+<th>Native CAN</th>
+<th>Est. Cost</th>
+<th>Best For</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Best for Custom PCB (JLCPCB SMT)</strong></td>
+<td><strong>STM32G0B1CBT6</strong> (48-pin LQFP)</td>
+<td><strong>2× FDCAN</strong> (Classic + CAN-FD)</td>
+<td><strong>~$2.00–$2.50</strong> chip (~$12–$18 assembled PCB in qty 10–20)</td>
+<td>Cleanest, smallest, zero hand-soldering, future-proof</td>
+</tr>
+<tr>
+<td><strong>Proven Panda Family</strong></td>
+<td><strong>STM32F405RGT6</strong> or <strong>STM32F105RCT6</strong></td>
+<td><strong>2× bxCAN</strong></td>
+<td><strong>~$3–$5</strong> chip / <strong>$6–$10</strong> dev board</td>
+<td>Same chip family as comma Black/White Panda</td>
+</tr>
+<tr>
+<td><strong>Off-the-Shelf Dev Board</strong></td>
+<td><strong>WeAct STM32G474 / STM32F405</strong> mini board</td>
+<td><strong>2× Native CAN</strong></td>
+<td><strong>~$7–$10</strong></td>
+<td>Small batch (2–5 units) without spinning a PCB</td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Avoid</strong> software/SPI CAN workarounds (e.g., <code>RP2040</code> PIO CAN or <code>MCP2515</code> SPI chips) on steering-critical units you sell—stick to <strong>native hardware dual-CAN</strong> controllers.</p>
+</blockquote>
+<h3>Strongly Recommended Upgrade Before Selling to Others</h3>
+<ul>
+<li><strong>Add the NC DPDT Failsafe Signal Relay</strong> (<code>ENABLE_FAILSAFE_RELAY 1</code> is already hooked up in <code>include/smdps_config.h</code> &amp; <code>src/main.cpp</code>!). If a customer's buck converter fails or MCU resets, the relay drops back to Normally-Closed and physically bridges stock C-CAN straight to their MDPS so they never lose stock steering communication on the highway.</li>
+<li><strong>Connector Compatibility:</strong> The <strong>firmware (<code>0x4F1</code> clamp + <code>0x2AA</code> heartbeat)</strong> works across most classic-CAN <code>MIN_STEER_32_MPH</code> HKG cars (2018–19 Niro HEV/PHEV, 2017–19 Ioniq, 2018 Optima PHEV, 2017–20 Elantra / Elantra GT). However, <strong>MDPS connector housings vary by model</strong>, so ask Optima/Elantra buyers for a photo of their unplugged MDPS plug (or offer a bare-wire universal kit).</li>
+</ul>
+<h3>Suggested Community Pricing</h3>
+<ul>
+<li><strong>Bench-Tested Plug-and-Play Kit</strong> (ASA/ABS enclosure + soldered/PCB module + failsafe relay + OEM Aptiv 8-pin T-harness + 1 A fuse): <strong><code>$95 – $125 + shipping</code></strong></li>
+<li><em>Context:</em> Comparable to discontinued Mr. One SmartMDPS/ESCC units and Toyota SDSU plug-and-play harnesses (<code>$90–$140</code>), covers ~$30–$45 BOM + Mouser shipping/lead times + crimping/testing labor.</li>
+<li><strong>Universal / Bare-Wire Kit</strong> (module in ASA box + color-keyed 4-pin pigtails for cars with different MDPS plugs): <strong><code>$65 – $85 + shipping</code></strong>.</li>
+<li><strong>Disclaimer:</strong> Always test every unit with the 500 kbps loopback self-test before shipping and include a standard experimental/DIY off-road disclaimer.</li>
+</ul>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>~*~ Hardware build &amp; wiring guide ~*~</h2>
+    <div class="prose">
+<blockquote>
+<p><strong>CRITICAL:</strong> Your blue CAN breakout boards are <strong><code>3.3V</code> SN65HVD230</strong> transceivers—<strong>NOT</strong> 5V TJA1050s! Power them ONLY from the LaunchPad's <strong><code>+3.3V</code> (<code>J1.1</code>)</strong> pin, never from the <code>HW-688</code> 5V output.</p>
+</blockquote>
+<h2>Visual Overview</h2>
+<ul>
+<li>Step 1 (Harness Flat-Lay): <code>docs/images/step1_harness.jpg</code></li>
+<li>Step 2 (Soldered Perfboard Stack): <code>docs/images/step2_electronics.jpg</code></li>
+<li>Step 3 (Under-Dash Install): <code>docs/images/step3_install.jpg</code></li>
+</ul>
+<hr />
+<h2>1. System Wiring Diagram (Updated for SN65HVD230 + HW-688 + Aptiv 8-Pin)</h2>
+<pre><code class="language-mermaid">flowchart LR
+  subgraph HARNESS[&quot;Aptiv Micro 64 8-Pin T-Harness (Tesa 51608 Wrapped)&quot;]
+    CAR[&quot;Car Side: 15420151 Male&lt;br/&gt;8-pin PCB header + heat-shrink&quot;]
+    MDPS[&quot;MDPS Side: 15406142 Female&lt;br/&gt;8-pin + 15401440-L pins&quot;]
+    CAR --&gt;|&quot;All non-CAN wires (1:1 pass-through, 12-15 cm)&quot;| MDPS
+  end
+
+  subgraph PLUGS[&quot;Salvaged Color-Keyed 4-Pin Plugs&quot;]
+    W1[&quot;WHITE Pin 1: +12V IGN&quot;]
+    W2[&quot;WHITE Pin 2: GND&quot;]
+    B1[&quot;BLACK Pin 1: CAN0_H (Green)&quot;]
+    B2[&quot;BLACK Pin 2: CAN0_L (Grn/Blk)&quot;]
+    B3[&quot;BLACK Pin 3: CAN1_H (Purple)&quot;]
+    B4[&quot;BLACK Pin 4: CAN1_L (Purp/Blk)&quot;]
+  end
+
+  CAR --&gt;|&quot;+12V tap + 1A Inline Fuse&quot;| W1
+  CAR --&gt;|&quot;GND tap&quot;| W2
+  CAR --&gt;|&quot;C-CAN_H (twisted)&quot;| B1
+  CAR --&gt;|&quot;C-CAN_L (twisted)&quot;| B2
+  B3 --&gt;|&quot;MDPS CAN_H (twisted)&quot;| MDPS
+  B4 --&gt;|&quot;MDPS CAN_L (twisted)&quot;| MDPS
+
+  subgraph BOX[&quot;ASA/ABS 3D-Printed Box (Soldered Perfboard)&quot;]
+    BUCK[&quot;HW-688 12V-&gt;5V Buck&lt;br/&gt;50V input cap + rev diode&quot;]
+    SN0[&quot;SN65HVD230 #0 (Car Side)&lt;br/&gt;3.3V ONLY | 120 ohm jumper OFF&quot;]
+    SN1[&quot;SN65HVD230 #1 (MDPS Side)&lt;br/&gt;3.3V ONLY | 120 ohm jumper ON if stub&quot;]
+    TIVA[&quot;EK-TM4C123GXL @ 80 MHz&lt;br/&gt;PWR SELECT = DEVICE&lt;br/&gt;VBUS=J3.1 | +3.3V=J1.1 | GND=J3.2&quot;]
+
+    W1 --&gt; BUCK
+    W2 --&gt; BUCK
+    BUCK --&gt;|&quot;+5V -&gt; VBUS (or USB-A to DEVICE)&quot;| TIVA
+    TIVA --&gt;|&quot;+3.3V (J1.1) -&gt; BOTH SN65s&quot;| SN0
+    TIVA --&gt;|&quot;+3.3V (J1.1) -&gt; BOTH SN65s&quot;| SN1
+
+    B1 --- SN0
+    B2 --- SN0
+    SN0 --&gt;|&quot;CAN RX -&gt; PB4 (J1.7)&quot;| TIVA
+    TIVA --&gt;|&quot;PB5 (J1.2) -&gt; CAN TX&quot;| SN0
+
+    B3 --- SN1
+    B4 --- SN1
+    SN1 --&gt;|&quot;CAN RX -&gt; PA0 (Cut-ICDI RXD)&quot;| TIVA
+    TIVA --&gt;|&quot;PA1 (Cut-ICDI TXD) -&gt; CAN TX&quot;| SN1
+  end
+</code></pre>
+<hr />
+<h2>2. Exact EK-TM4C123GXL Pin Mapping</h2>
+<p>Verified directly against <code>variants/EK-TM4C123GXL/pins_energia.h</code>:</p>
+<table>
+<thead>
+<tr>
+<th>Signal</th>
+<th>MCU Pin</th>
+<th>LaunchPad Location</th>
+<th>Connects To</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>+5V In</code></td>
+<td><code>VBUS</code></td>
+<td><strong><code>J3.1</code></strong> <em>(or <code>DEVICE</code> Micro-USB)</em></td>
+<td><code>HW-688</code> <code>5V OUT+</code> (set <code>PWR SELECT</code> = <strong><code>DEVICE</code></strong>)</td>
+</tr>
+<tr>
+<td><code>+3.3V Out</code></td>
+<td><code>+3.3V</code></td>
+<td><strong><code>J1.1</code></strong> (Left outer, pin 1)</td>
+<td><strong>BOTH</strong> <code>SN65HVD230</code> <code>3.3V</code> pins <em>(never 5V!)</em></td>
+</tr>
+<tr>
+<td><code>Ground</code></td>
+<td><code>GND</code></td>
+<td><strong><code>J3.2</code></strong> &amp; <strong><code>J2.1</code></strong></td>
+<td><code>HW-688</code> <code>OUT-</code>, both <code>SN65HVD230</code> <code>GND</code>s</td>
+</tr>
+<tr>
+<td><code>CAN0Rx</code> (Car)</td>
+<td><code>PB4</code></td>
+<td><strong><code>J1.7</code></strong> (Left outer, pin 7)</td>
+<td><code>SN65HVD230 #0</code> <code>CAN RX</code></td>
+</tr>
+<tr>
+<td><code>CAN0Tx</code> (Car)</td>
+<td><code>PB5</code></td>
+<td><strong><code>J1.2</code></strong> (Left outer, pin 2)</td>
+<td><code>SN65HVD230 #0</code> <code>CAN TX</code></td>
+</tr>
+<tr>
+<td><code>CAN1Rx</code> (MDPS)</td>
+<td><code>PA0</code></td>
+<td><strong>Cut-ICDI <code>RXD</code> pad</strong></td>
+<td><code>SN65HVD230 #1</code> <code>CAN RX</code></td>
+</tr>
+<tr>
+<td><code>CAN1Tx</code> (MDPS)</td>
+<td><code>PA1</code></td>
+<td><strong>Cut-ICDI <code>TXD</code> pad</strong></td>
+<td><code>SN65HVD230 #1</code> <code>CAN TX</code></td>
+</tr>
+<tr>
+<td><code>Status RGB LED</code></td>
+<td><code>PF1</code>/<code>PF2</code>/<code>PF3</code></td>
+<td>Onboard LaunchPad LED</td>
+<td>Pinhole in lid: Green=Bridging, Cyan=Spoofing, Red=Error</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2>3. Quick Steps (Zero-Overthinking Checklist)</h2>
+<ol>
+<li><strong>Multimeter check at Niro 8-pin MDPS plug:</strong></li>
+<li>Unplugged ECU CAN_H/L Ohms: open/high-kΩ → <code>SN65 #1</code> 120 Ω jumper <strong>ON</strong>; ~120 Ω → jumper <strong>OFF</strong>. (<code>SN65 #0</code> always <strong>OFF</strong>.)</li>
+<li>Ignition ON on car-side plug: confirm C-CAN H (~2.6V), C-CAN L (~2.4V), +12V IGN (12V only when IG ON), GND (0 Ω to chassis).</li>
+<li><strong>Build 8-pin Aptiv T-harness (<code>docs/images/step1_harness.jpg</code>):</strong></li>
+<li>12–15 cm pass-through wires between <code>15406142</code> (Female + <code>15401440-L</code> pins) and <code>15420151</code> (Male right-angle PCB header).</li>
+<li>40 cm trunk wrapped in <strong>Tesa 51608</strong>: Green/Grn-Blk (Car CAN0) + Purple/Purp-Blk (MDPS CAN1) → <strong>Black 4-pin plug</strong>; Red (+ <strong>1 A inline fuse</strong>) + Black → <strong>White 4-pin plug</strong>.</li>
+<li>Seal back pins of <code>15420151</code> with adhesive heat-shrink or neutral-cure RTV silicone.</li>
+<li><strong>Solder perfboard (<code>docs/images/step2_electronics.jpg</code>):</strong></li>
+<li>Ditch the breadboard &amp; duct tape; mount LaunchPad + 2× <code>SN65HVD230</code> + <code>HW-688</code> on a ~70×90 mm perfboard.</li>
+<li>Set LaunchPad <code>PWR SELECT</code> = <strong><code>DEVICE</code></strong>. (Always unplug White 4-pin power plug before flipping to <code>DEBUG</code> to reflash over USB!)</li>
+<li><strong>Mount under dash (<code>docs/images/step3_install.jpg</code>):</strong></li>
+<li>Put in a matte-black <strong>ASA/ABS</strong> box (~105×75×42 mm, never PLA) and zip-tie to the stationary steel dash cross-beam clear of steering u-joint, pedals, and knee airbag.</li>
+<li>Start car in Park → confirm <strong>Cyan/Green</strong> status LED, zero dash warnings, and low-speed steering unlocked in sunnypilot.</li>
+</ol>
+    </div>
+  </section>
+
+  <hr>
+
+  <section>
+    <h2>~*~ Recreating it — quick checklist ~*~</h2>
+    <div class="prose">
+      <ol>
+        <li><b>Get the code:</b> clone <a href="https://github.com/adesas/smdps-tivac" target="_blank" rel="noopener">adesas/smdps-tivac</a>
+        (firmware source, protocol tests, enclosure STLs, and a prebuilt <span class="mono">firmware.bin</span>).</li>
+        <li><b>Buy the parts:</b> the bill of materials is in the write-up above — Tiva C LaunchPad, 2&times; SN65HVD230
+        (3.3 V!), HW-688 buck, Aptiv Micro 64 connectors from Mouser (part numbers included), salvaged speaker-harness plugs.</li>
+        <li><b>Crimp the T-harness</b> exactly as in the photos — the factory plug only populates 3 cavities, and the
+        multimeter checks in the guide tell you how to set the 120 &Omega; termination jumpers for your car.</li>
+        <li><b>Flash &amp; verify:</b> PlatformIO or LM Flash Programmer; run the bench checklist at the end of the write-up
+        before installing in the car.</li>
+        <li><b>Troubleshooting:</b> the &ldquo;steering assist temporarily unavailable&rdquo; notes in the write-up cover
+        breadboard dropouts, dry-steering torque limits, and the cutoff-threshold tweak.</li>
+      </ol>
+      <p><b>Want one already built?</b> I&rsquo;m planning to sell these harnesses (pre-crimped, tested, with firmware flashed)
+      — watch this page or the <a href="index.html">logbook</a> for the announcement. 🛒</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="foot-name">KO6ITO &middot; EIT &middot; garage permanent resident</div>
+    <div class="fine">&copy; <span data-year>2026</span> ladrefino101 &middot; <a href="https://github.com/adesas/smdps-tivac" target="_blank" rel="noopener">adesas/smdps-tivac</a></div>
+  </footer>
+
+</div>
+
+<script src="../js/main.js"></script>
+</body>
+</html>

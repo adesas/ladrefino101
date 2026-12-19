@@ -8,6 +8,13 @@
    ============================================================ */
 window.BLOG_POSTS = [
   {
+    file: 'smdps-tivac.html',
+    title: 'Full Build Guide: DIY Smart MDPS Interceptor (2018 Kia Niro)',
+    date: '2026-12-18',
+    tags: ['engineering', 'garage'],
+    excerpt: 'The complete reproducible build: write-up, hardware & wiring guide, all 20 build photos, troubleshooting, STLs, firmware — code at github.com/adesas/smdps-tivac. Pre-built harnesses coming soon!'
+  },
+  {
     file: 'smdps-steer-to-zero-kia-niro.html',
     title: 'Steering to Zero: Smart MDPS on a 2018 Kia Niro PHEV',
     date: '2026-06-21',
