@@ -539,3 +539,18 @@ html.dark .build-steps figcaption { color: var(--head); }
 .photo-gallery a { display: block; border: 2px solid var(--line); background: var(--box); padding: 3px; }
 .photo-gallery img { display: block; width: 100%; height: 120px; object-fit: cover; }
 @media (max-width: 700px) { .photo-gallery { grid-template-columns: repeat(2, 1fr); } }
+
+/* ---------- wiring diagram (blog/smdps-tivac.html) ---------- */
+.diagram-frame {
+  border: 3px double var(--line);
+  background: #fff;
+  box-shadow: 4px 4px 0 var(--shadow);
+  padding: 10px;
+  margin: 14px 0;
+  overflow-x: auto;
+}
+.diagram-frame img { display: block; max-width: 100%; height: auto; margin: 0 auto; }
+.diagram-frame details { margin-top: 8px; }
+.diagram-frame summary { font-family: "Courier New", monospace; font-size: .75rem; color: var(--head2); cursor: pointer; }
+html.dark .diagram-frame summary { color: var(--head); }
+.diagram-src { font-size: .72rem; overflow-x: auto; background: var(--box2); padding: 8px; }

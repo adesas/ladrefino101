@@ -228,52 +228,57 @@
 </ul>
 <hr />
 <h2>1. System Wiring Diagram (Updated for SN65HVD230 + HW-688 + Aptiv 8-Pin)</h2>
-<pre><code class="language-mermaid">flowchart LR
-  subgraph HARNESS[&quot;Aptiv Micro 64 8-Pin T-Harness (Tesa 51608 Wrapped)&quot;]
-    CAR[&quot;Car Side: 15420151 Male&lt;br/&gt;8-pin PCB header + heat-shrink&quot;]
-    MDPS[&quot;MDPS Side: 15406142 Female&lt;br/&gt;8-pin + 15401440-L pins&quot;]
-    CAR --&gt;|&quot;All non-CAN wires (1:1 pass-through, 12-15 cm)&quot;| MDPS
+<div class="diagram-frame">
+      <img src="smdps-tivac/docs/images/wiring-diagram.svg" alt="System wiring diagram: Aptiv T-harness, color-keyed 4-pin plugs, HW-688 buck, Tiva C, and both SN65HVD230 transceivers" loading="lazy">
+      <details><summary>view diagram source (mermaid)</summary>
+      <pre class="diagram-src"><code>flowchart LR
+  subgraph HARNESS[&amp;quot;Aptiv Micro 64 8-Pin T-Harness (Tesa 51608 Wrapped)&amp;quot;]
+    CAR[&amp;quot;Car Side: 15420151 Male&amp;lt;br/&amp;gt;8-pin PCB header + heat-shrink&amp;quot;]
+    MDPS[&amp;quot;MDPS Side: 15406142 Female&amp;lt;br/&amp;gt;8-pin + 15401440-L pins&amp;quot;]
+    CAR --&amp;gt;|&amp;quot;All non-CAN wires (1:1 pass-through, 12-15 cm)&amp;quot;| MDPS
   end
 
-  subgraph PLUGS[&quot;Salvaged Color-Keyed 4-Pin Plugs&quot;]
-    W1[&quot;WHITE Pin 1: +12V IGN&quot;]
-    W2[&quot;WHITE Pin 2: GND&quot;]
-    B1[&quot;BLACK Pin 1: CAN0_H (Green)&quot;]
-    B2[&quot;BLACK Pin 2: CAN0_L (Grn/Blk)&quot;]
-    B3[&quot;BLACK Pin 3: CAN1_H (Purple)&quot;]
-    B4[&quot;BLACK Pin 4: CAN1_L (Purp/Blk)&quot;]
+  subgraph PLUGS[&amp;quot;Salvaged Color-Keyed 4-Pin Plugs&amp;quot;]
+    W1[&amp;quot;WHITE Pin 1: +12V IGN&amp;quot;]
+    W2[&amp;quot;WHITE Pin 2: GND&amp;quot;]
+    B1[&amp;quot;BLACK Pin 1: CAN0_H (Green)&amp;quot;]
+    B2[&amp;quot;BLACK Pin 2: CAN0_L (Grn/Blk)&amp;quot;]
+    B3[&amp;quot;BLACK Pin 3: CAN1_H (Purple)&amp;quot;]
+    B4[&amp;quot;BLACK Pin 4: CAN1_L (Purp/Blk)&amp;quot;]
   end
 
-  CAR --&gt;|&quot;+12V tap + 1A Inline Fuse&quot;| W1
-  CAR --&gt;|&quot;GND tap&quot;| W2
-  CAR --&gt;|&quot;C-CAN_H (twisted)&quot;| B1
-  CAR --&gt;|&quot;C-CAN_L (twisted)&quot;| B2
-  B3 --&gt;|&quot;MDPS CAN_H (twisted)&quot;| MDPS
-  B4 --&gt;|&quot;MDPS CAN_L (twisted)&quot;| MDPS
+  CAR --&amp;gt;|&amp;quot;+12V tap + 1A Inline Fuse&amp;quot;| W1
+  CAR --&amp;gt;|&amp;quot;GND tap&amp;quot;| W2
+  CAR --&amp;gt;|&amp;quot;C-CAN_H (twisted)&amp;quot;| B1
+  CAR --&amp;gt;|&amp;quot;C-CAN_L (twisted)&amp;quot;| B2
+  B3 --&amp;gt;|&amp;quot;MDPS CAN_H (twisted)&amp;quot;| MDPS
+  B4 --&amp;gt;|&amp;quot;MDPS CAN_L (twisted)&amp;quot;| MDPS
 
-  subgraph BOX[&quot;ASA/ABS 3D-Printed Box (Soldered Perfboard)&quot;]
-    BUCK[&quot;HW-688 12V-&gt;5V Buck&lt;br/&gt;50V input cap + rev diode&quot;]
-    SN0[&quot;SN65HVD230 #0 (Car Side)&lt;br/&gt;3.3V ONLY | 120 ohm jumper OFF&quot;]
-    SN1[&quot;SN65HVD230 #1 (MDPS Side)&lt;br/&gt;3.3V ONLY | 120 ohm jumper ON if stub&quot;]
-    TIVA[&quot;EK-TM4C123GXL @ 80 MHz&lt;br/&gt;PWR SELECT = DEVICE&lt;br/&gt;VBUS=J3.1 | +3.3V=J1.1 | GND=J3.2&quot;]
+  subgraph BOX[&amp;quot;ASA/ABS 3D-Printed Box (Soldered Perfboard)&amp;quot;]
+    BUCK[&amp;quot;HW-688 12V-&amp;gt;5V Buck&amp;lt;br/&amp;gt;50V input cap + rev diode&amp;quot;]
+    SN0[&amp;quot;SN65HVD230 #0 (Car Side)&amp;lt;br/&amp;gt;3.3V ONLY | 120 ohm jumper OFF&amp;quot;]
+    SN1[&amp;quot;SN65HVD230 #1 (MDPS Side)&amp;lt;br/&amp;gt;3.3V ONLY | 120 ohm jumper ON if stub&amp;quot;]
+    TIVA[&amp;quot;EK-TM4C123GXL @ 80 MHz&amp;lt;br/&amp;gt;PWR SELECT = DEVICE&amp;lt;br/&amp;gt;VBUS=J3.1 | +3.3V=J1.1 | GND=J3.2&amp;quot;]
 
-    W1 --&gt; BUCK
-    W2 --&gt; BUCK
-    BUCK --&gt;|&quot;+5V -&gt; VBUS (or USB-A to DEVICE)&quot;| TIVA
-    TIVA --&gt;|&quot;+3.3V (J1.1) -&gt; BOTH SN65s&quot;| SN0
-    TIVA --&gt;|&quot;+3.3V (J1.1) -&gt; BOTH SN65s&quot;| SN1
+    W1 --&amp;gt; BUCK
+    W2 --&amp;gt; BUCK
+    BUCK --&amp;gt;|&amp;quot;+5V -&amp;gt; VBUS (or USB-A to DEVICE)&amp;quot;| TIVA
+    TIVA --&amp;gt;|&amp;quot;+3.3V (J1.1) -&amp;gt; BOTH SN65s&amp;quot;| SN0
+    TIVA --&amp;gt;|&amp;quot;+3.3V (J1.1) -&amp;gt; BOTH SN65s&amp;quot;| SN1
 
     B1 --- SN0
     B2 --- SN0
-    SN0 --&gt;|&quot;CAN RX -&gt; PB4 (J1.7)&quot;| TIVA
-    TIVA --&gt;|&quot;PB5 (J1.2) -&gt; CAN TX&quot;| SN0
+    SN0 --&amp;gt;|&amp;quot;CAN RX -&amp;gt; PB4 (J1.7)&amp;quot;| TIVA
+    TIVA --&amp;gt;|&amp;quot;PB5 (J1.2) -&amp;gt; CAN TX&amp;quot;| SN0
 
     B3 --- SN1
     B4 --- SN1
-    SN1 --&gt;|&quot;CAN RX -&gt; PA0 (Cut-ICDI RXD)&quot;| TIVA
-    TIVA --&gt;|&quot;PA1 (Cut-ICDI TXD) -&gt; CAN TX&quot;| SN1
+    SN1 --&amp;gt;|&amp;quot;CAN RX -&amp;gt; PA0 (Cut-ICDI RXD)&amp;quot;| TIVA
+    TIVA --&amp;gt;|&amp;quot;PA1 (Cut-ICDI TXD) -&amp;gt; CAN TX&amp;quot;| SN1
   end
 </code></pre>
+      </details>
+    </div>
 <hr />
 <h2>2. Exact EK-TM4C123GXL Pin Mapping</h2>
 <p>Verified directly against <code>variants/EK-TM4C123GXL/pins_energia.h</code>:</p>
