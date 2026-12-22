@@ -57,9 +57,9 @@
       li.className = 'track' + (i === ti ? ' playing' : '');
       li.innerHTML = `<span class="num">${String(i + 1).padStart(2, '0')}</span>
         <span class="tt">${t.title}</span>${t.bonus ? '<span class="bonus-badge">BONUS</span>' : ''}
-        <a class="dl" href="${t.file}" download title="Download .mp3">⬇</a>
-        <span class="dur">${fmt(t.dur)}</span>`;
-      li.addEventListener('click', e => { if (!e.target.closest('.dl')) playTrack(i); });
+        <span class="dur">${fmt(t.dur)}</span>
+        <a class="dl-btn" href="${t.file}" download title="Download ${t.title} (.mp3)">⬇ download</a>`;
+      li.addEventListener('click', e => { if (!e.target.closest('.dl-btn')) playTrack(i); });
       tracklist.appendChild(li);
     });
   }

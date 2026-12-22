@@ -383,6 +383,20 @@ input[type=range] { accent-color: var(--accent); }
 .track .tt { flex: 1; }
 .track .dur { color: var(--muted); }
 .track .dl { color: var(--link); }
+.track .dl-btn {
+  font-family: "Courier New", monospace;
+  font-size: .72rem;
+  font-weight: bold;
+  padding: 2px 8px;
+  border: 2px outset var(--line);
+  background: var(--box2);
+  color: var(--link);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.track .dl-btn:hover { color: var(--hlink); text-decoration: underline; }
+.track .dl-btn:active { border-style: inset; }
+html.dark .track .dl-btn { background: var(--box); color: var(--link); }
 .track.playing { background: var(--banner1); }
 html.dark .track.playing { background: #000099; }
 .bonus-badge {
